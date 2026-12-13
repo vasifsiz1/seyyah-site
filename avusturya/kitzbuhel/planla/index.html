@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="description" content="Kitzbühel rota planlayıcı: yerleri seç, kaldığın bölgeye göre günlere bölünsün. Konaklama, havalimanı, toplu taşıma ve yerel ipuçları.">
 <link rel="canonical" href="https://vasifsiz1.github.io/seyyah-site/avusturya/kitzbuhel/planla/">
+
 <meta name="robots" content="noindex,nofollow">
 <style>body{margin:0}[hidden]{display:none!important}img{max-width:100%}</style>
 <title>Kitzbühel rota planlayıcı · Road is Life</title>
@@ -86,8 +87,8 @@ button{font:inherit;color:inherit}
 .proto{font-family:var(--f-mono);font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;border:1px dashed var(--muted);color:var(--muted);padding:3px 8px}
 
 /* hero */
-.hero{position:relative;color:var(--on-photo);background:linear-gradient(100deg,rgba(16,11,6,.88) 0%,rgba(16,11,6,.6) 42%,rgba(16,11,6,.15) 100%),url(/seyyah-site/varlik/img/kitzbuhel/hero.jpg) center 45%/cover no-repeat,#1C1813}
-@media (max-width:900px){.hero{background:linear-gradient(180deg,rgba(16,11,6,.45) 0%,rgba(16,11,6,.88) 50%),url(/seyyah-site/varlik/img/kitzbuhel/hero.jpg) center top/cover no-repeat,#1C1813}}
+.hero{position:relative;color:var(--on-photo);background:linear-gradient(100deg,rgba(16,11,6,.88) 0%,rgba(16,11,6,.6) 42%,rgba(16,11,6,.15) 100%),url(https://foto.roadislife.com/kitzbuhel/hero.jpg) center 45%/cover no-repeat,#1C1813}
+@media (max-width:900px){.hero{background:linear-gradient(180deg,rgba(16,11,6,.45) 0%,rgba(16,11,6,.88) 50%),url(https://foto.roadislife.com/kitzbuhel/hero.jpg) center top/cover no-repeat,#1C1813}}
 .hero-in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(24px,4vw,56px);padding-block:clamp(40px,7vw,96px);align-items:center}
 @media (max-width:900px){.hero-in{grid-template-columns:minmax(0,1fr)}}
 .hero .lab{color:var(--on-photo-2)}
@@ -187,6 +188,13 @@ h4.mini{font-family:var(--f-mono);font-size:.72rem;letter-spacing:.09em;text-tra
 .tab[aria-selected="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
 
 /* vize */
+.pf[hidden],.btn[hidden]{display:none!important}
+.plan-tercih{margin:12px 0 22px;max-width:28rem}
+.plan-tercih summary{font-weight:800;cursor:pointer}
+.plan-tercih details>label{display:grid;gap:4px;margin-top:8px;font-weight:700}
+.plan-tercih [data-tercih-ikamet],.plan-tercih [data-tercih-kalkis]{padding:6px 9px;font:inherit;border:1px solid var(--rule);background:var(--paper);color:var(--ink);border-radius:6px;min-width:0}
+.plan-pasaport{grid-template-columns:repeat(auto-fit,minmax(min(100%,11rem),1fr));margin:8px 0 12px;box-shadow:none}
+.plan-pasaport .pf-wide{border-top:0}
 .vp{display:grid;grid-template-columns:auto minmax(0,1fr);gap:28px;align-items:center;padding:22px 24px;border:1px solid var(--ink);background:var(--card);margin-top:28px}
 @media (max-width:640px){.vp{grid-template-columns:minmax(0,1fr)}}
 .vp .stamp{position:static;transform:rotate(-6deg);align-self:center;justify-self:start;box-shadow:inset 0 0 0 3px var(--card),inset 0 0 0 5px currentColor}
@@ -497,6 +505,7 @@ body{font-size:16.5px}
   -webkit-mask:linear-gradient(#000 0 0) 0 0/100% 12px no-repeat,radial-gradient(circle 20px at 20px 0,#000 97%,transparent 100%) 0 100%/40px 18px repeat-x;
   mask:linear-gradient(#000 0 0) 0 0/100% 12px no-repeat,radial-gradient(circle 20px at 20px 0,#000 97%,transparent 100%) 0 100%/40px 18px repeat-x}
 .top{padding-block:12px 14px;flex-wrap:wrap;row-gap:8px}
+.top .dil-sec{font-weight:700;text-decoration:underline;text-underline-offset:.2em}
 .brand{flex-wrap:wrap;row-gap:0}
 .top .geri{display:inline-flex;align-items:center;min-height:36px;padding:6px 14px;border-radius:999px;border:2px solid var(--ink);background:var(--paper,#fff);color:var(--ink);font-weight:700;font-size:.9rem;text-decoration:none;box-shadow:2px 2px 0 var(--ink)}
 .top .geri:hover{background:var(--ochre-soft)}
@@ -507,7 +516,7 @@ body{font-size:16.5px}
 .proto{font-family:var(--f-body);font-weight:700;border:0;background:var(--ochre-soft);color:var(--ink);border-radius:999px;padding:5px 12px}
 
 /* kapak */
-.hero{isolation:isolate;overflow:hidden;background:linear-gradient(180deg,rgba(8,22,48,.22),rgba(8,22,48,0) 35%),url(/seyyah-site/varlik/img/kitzbuhel/hero.jpg) center 42%/cover no-repeat,var(--hero-bg)}
+.hero{isolation:isolate;overflow:hidden;background:linear-gradient(180deg,rgba(8,22,48,.22),rgba(8,22,48,0) 35%),url(https://foto.roadislife.com/kitzbuhel/hero.jpg) center 42%/cover no-repeat,var(--hero-bg)}
 .hero{-webkit-mask:linear-gradient(#000 0 0) top/100% calc(100% - 23px) no-repeat,url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 24'%3E%3Cpath d='M0 0H96V12Q72 24 48 12T0 12Z'/%3E%3C/svg%3E") left bottom/96px 24px repeat-x;mask:linear-gradient(#000 0 0) top/100% calc(100% - 23px) no-repeat,url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 24'%3E%3Cpath d='M0 0H96V12Q72 24 48 12T0 12Z'/%3E%3C/svg%3E") left bottom/96px 24px repeat-x} /* alt kenar dalgalı ve saydam: arkadaki zemin kesintisiz görünür */
 .hero-in{padding-block:clamp(30px,5vw,64px) clamp(52px,7vw,84px)}
 @media (max-width:900px){.hero-in{padding-top:150px}}
@@ -668,6 +677,29 @@ footer{border-top:0;background:var(--paper-2);border-radius:28px 28px 0 0;margin
 .rleg .sw.far{background:repeating-linear-gradient(90deg,var(--c) 0 5px,transparent 5px 9px)}
 .rleg .hs{width:14px;height:14px;border-radius:4px;background:var(--ink)}
 .rleg .mt{width:22px;height:4px;border-radius:2px;background:linear-gradient(90deg,var(--line-a) 0 33%,var(--line-b) 33% 66%,var(--line-c) 66%);opacity:.5}
+/* Şehir menüsü (22 Kas 2026): şehir sayfası, gezilecek yerler, yer sayfaları, yeme içme ve planlayıcıda aynı 6 bölüm + Rotam.
+   Sitede site.css'e (build.ts), planlayıcıda (tek dosya) şablonun <style>'ına eklenir (planlayici/uret.ts). Belirteçler iki yerde de aynı adlı. */
+.smenu{position:sticky;top:env(safe-area-inset-top,0px);z-index:60;background:color-mix(in srgb,var(--paper) 92%,transparent);-webkit-backdrop-filter:saturate(1.4) blur(12px);backdrop-filter:saturate(1.4) blur(12px);border-bottom:1px solid var(--rule)}
+.smenu-in{display:flex;align-items:center;gap:10px;padding-block:8px}
+.smenu-sehir{flex:none;font:800 1.02rem/1 var(--f-display);color:var(--ink);text-decoration:none;padding:9px 14px 9px 0;border-right:2px solid var(--rule)}
+.smenu-sehir:hover,.smenu-sehir[aria-current="page"]{color:var(--aperol-ink)}
+.smenu ol{position:relative;display:flex;gap:4px;list-style:none;margin:0;padding:0;flex:1;min-width:0;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.smenu ol::-webkit-scrollbar{display:none}
+.smenu li{flex:none;margin:0;padding:0}
+.smenu li::before{content:none}
+.smenu .sm{display:block;padding:9px 13px;border-radius:999px;font:700 .9rem/1.1 var(--f-body);color:var(--ink);text-decoration:none;white-space:nowrap}
+.smenu .sm:hover{background:var(--paper-2)}
+.smenu .sm[aria-current="page"]{background:var(--ink);color:var(--paper)}
+.smenu .sm-rota{flex:none;display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;background:var(--sun);color:var(--navy);border:2px solid var(--ink);box-shadow:2px 2px 0 var(--ink);font:800 .9rem/1 var(--f-body);text-decoration:none;white-space:nowrap}
+.smenu .sm-rota:hover{transform:translate(-1px,-1px);box-shadow:3px 3px 0 var(--ink)}
+.smenu .sm-rota b{min-width:22px;padding:3px 7px;border-radius:999px;background:var(--ink);color:var(--paper);font-size:.8rem;text-align:center}
+.smenu .sm-rota b[hidden]{display:none}
+/* Sayfa içi çapalar (#mutfak, #gezginler) yapışkan menünün altında kalmasın */
+html:has(.smenu){scroll-padding-top:76px}
+@media (max-width:700px){.smenu-sehir{display:none}.smenu-in{gap:6px}.smenu .sm{padding:8px 11px;font-size:.86rem}.smenu .sm-rota{padding:7px 11px}
+  /* sağ kenar soluk: menünün kaydırılabildiği görünsün */
+  .smenu ol{padding-right:24px;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 26px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 26px),transparent)}}
+@media print{.smenu{display:none}}
 /* Avusturya teması: avusturya/ altındaki sayfalarda <body class="at-tema">. Bayrağın kırmızı-beyaz-kırmızısı,
    Alp ormanı yeşili ve buzul mavisi. Planlayıcıda (tek dosya) seçici ':root' yapılarak eklenir (planlayici/uret.ts).
    Fotoğrafı henüz gelmemiş şehirlerde kapak ve kartlar fotoğrafsız: kırmızı zemin, ortada beyaz bayrak şeridi. */
@@ -707,8 +739,9 @@ footer{border-top:0;background:var(--paper-2);border-radius:28px 28px 0 0;margin
   <a class="brand" href="/seyyah-site/"><b>Road is Life</b><span class="lab">seyahat dosyaları</span></a>
   <a class="geri" href="/seyyah-site/avusturya/kitzbuhel/" onclick="try{if(document.referrer&&new URL(document.referrer).origin===location.origin&&history.length>1){event.preventDefault();history.back()}}catch(x){}">← Geri<span class="gizli"> · Kitzbühel</span></a><span class="proto">Kitzbühel dosyası</span>
 </header>
+<nav class="smenu" aria-label="Kitzbühel rehberi"><div class="wrap smenu-in"><a class="smenu-sehir" href="/seyyah-site/avusturya/kitzbuhel/">Kitzbühel</a><ol id="metroIn"><li><a class="sm" href="/seyyah-site/avusturya/kitzbuhel/gezilecek-yerler/" data-nav="gezilecek">Gezilecek yerler</a></li><li><a class="sm" href="/seyyah-site/avusturya/kitzbuhel/mekanlar/" data-nav="yeme">Yeme içme ve gece</a></li><li><a class="sm" href="/seyyah-site/avusturya/kitzbuhel/nerede-kalinir/" data-nav="konaklama">Nerede kalınır</a></li><li><a class="sm" href="/seyyah-site/avusturya/kitzbuhel/ulasim/" data-nav="ulasim">Ulaşım</a></li><li><a class="sm" href="/seyyah-site/avusturya/kitzbuhel/planla/#planla" data-nav="planla">Rotanı planla</a></li><li><a class="sm" href="/seyyah-site/avusturya/kitzbuhel/planla/#bilgi" data-nav="bilgi">Bilmen gerekenler</a></li></ol><a class="sm-rota" href="/seyyah-site/avusturya/kitzbuhel/planla/#rotam" data-nav="rotam">Rotam <b id="navBadge" data-rotam-say="kitzbuhel" hidden>0</b></a></div></nav>
 
-<section class="hero" aria-label="Kitzbühel dosyası">
+<section class="hero" aria-label="Kitzbühel dosyası" hidden>
   <div class="wrap hero-in">
     <div>
       <p class="lab">Seyahat dosyası · Avusturya · Tirol eyaleti, Kitzbüheler Alpen</p>
@@ -718,21 +751,16 @@ footer{border-top:0;background:var(--paper-2);border-radius:28px 28px 0 0;margin
       <p class="h-lead">Kitzbühel ve Kitzbüheler Alpen için gereken her şey tek dosyada: Hahnenkamm ve Streif, Kitzbüheler Horn, KitzSki kayak alanı, teleferik biletleri ve KitzCard, nerede kalınır, Salzburg'dan, Innsbruck'tan ve Münih'ten nasıl gelinir.</p>
       <p class="now" id="romeNow"><span>Kitzbühel'de saat <b id="rnT">--:--</b></span><span id="rnV">Kışın İstanbul'dan 2 saat geri</span><span>Gün batımı <b id="rnS">--:--</b></span></p>
       <div class="pfields" role="group" aria-label="Pasaport bilgileri">
-        <div class="pf"><label for="nat">Uyruğu <i>/ Nationality</i></label><div class="sel"><select id="nat">
-          <option value="TR" selected>Türkiye</option>
-          <option value="EU">AB ülkesi vatandaşı</option>
-          <option value="AZ">Azerbaycan</option>
-          <option value="XX">Diğer ülkeler</option>
-        </select></div></div>
-        <div class="pf"><label for="ptype">Pasaport türü <i>/ Type</i></label><div class="sel"><select id="ptype">
-          <option value="bordo" selected>Bordo · umuma mahsus</option>
-          <option value="yesil">Yeşil · hususi</option>
-          <option value="gri">Gri · hizmet</option>
-          <option value="siyah">Siyah · diplomatik</option>
-        </select></div></div>
+        <div class="pf"><label for="nat">Pasaportun</label><div class="sel"><select id="nat">
+  <optgroup label="Türkiye, Birleşik Krallık ve Kuzey Amerika"><option value="TR" data-pasaport-kod="TR" selected>Türkiye</option><option value="GB" data-pasaport-kod="GB">Birleşik Krallık · British citizen</option><option value="US" data-pasaport-kod="US">Amerika Birleşik Devletleri</option><option value="CA" data-pasaport-kod="CA">Kanada</option></optgroup><optgroup label="Avrupa Birliği ülkeleri"><option value="DE" data-pasaport-kod="DE">Almanya</option><option value="AT" data-pasaport-kod="AT">Avusturya</option><option value="BE" data-pasaport-kod="BE">Belçika</option><option value="BG" data-pasaport-kod="BG">Bulgaristan</option><option value="CZ" data-pasaport-kod="CZ">Çekya</option><option value="DK" data-pasaport-kod="DK">Danimarka</option><option value="EE" data-pasaport-kod="EE">Estonya</option><option value="FI" data-pasaport-kod="FI">Finlandiya</option><option value="FR" data-pasaport-kod="FR">Fransa</option><option value="HR" data-pasaport-kod="HR">Hırvatistan</option><option value="NL" data-pasaport-kod="NL">Hollanda</option><option value="IE" data-pasaport-kod="IE">İrlanda</option><option value="ES" data-pasaport-kod="ES">İspanya</option><option value="SE" data-pasaport-kod="SE">İsveç</option><option value="IT" data-pasaport-kod="IT">İtalya</option><option value="CY" data-pasaport-kod="CY">Kıbrıs Cumhuriyeti</option><option value="LV" data-pasaport-kod="LV">Letonya</option><option value="LT" data-pasaport-kod="LT">Litvanya</option><option value="LU" data-pasaport-kod="LU">Lüksemburg</option><option value="HU" data-pasaport-kod="HU">Macaristan</option><option value="MT" data-pasaport-kod="MT">Malta</option><option value="PL" data-pasaport-kod="PL">Polonya</option><option value="PT" data-pasaport-kod="PT">Portekiz</option><option value="RO" data-pasaport-kod="RO">Romanya</option><option value="SK" data-pasaport-kod="SK">Slovakya</option><option value="SI" data-pasaport-kod="SI">Slovenya</option><option value="GR" data-pasaport-kod="GR">Yunanistan</option></optgroup><optgroup label="Batı Balkan ülkeleri"><option value="AL" data-pasaport-kod="AL">Arnavutluk</option><option value="BA" data-pasaport-kod="BA">Bosna-Hersek</option><option value="ME" data-pasaport-kod="ME">Karadağ</option><option value="XK" data-pasaport-kod="XK">Kosova</option><option value="MK" data-pasaport-kod="MK">Kuzey Makedonya</option><option value="RS" data-pasaport-kod="RS">Sırbistan</option></optgroup>
+  <option value="AZ">Azerbaycan</option><option value="XX">Diğer ülkeler</option>
+</select></div></div><div class="pf"><label for="ptype">Pasaport türü</label><div class="sel"><select id="ptype">
+  <option value="bordo">Bordo · umuma mahsus</option><option value="yesil">Yeşil · hususi</option>
+  <option value="gri">Gri · hizmet</option><option value="siyah">Siyah · diplomatik</option>
+</select></div></div>
         <div class="pf pf-wide"><label for="dest">Varış <i>/ Destination</i></label>
           <input id="dest" list="cities" value="Kitzbühel, Avusturya" autocomplete="off" spellcheck="false">
-          <datalist id="cities"><option value="Viyana, Avusturya"><option value="Wachau, Avusturya"><option value="Salzburg, Avusturya"><option value="Hallstatt, Avusturya"><option value="Innsbruck, Avusturya"><option value="Kitzbühel, Avusturya"><option value="Zell am See ve Kaprun, Avusturya"><option value="Graz, Avusturya"><option value="Klagenfurt, Avusturya"><option value="Paris, Fransa"><option value="Barselona, İspanya"><option value="Amsterdam, Hollanda"><option value="Prag, Çekya"><option value="Viyana, Avusturya"><option value="Atina, Yunanistan"><option value="Londra, Birleşik Krallık"><option value="Belgrad, Sırbistan"><option value="Tokyo, Japonya"><option value="New York, ABD"></datalist>
+          <datalist id="cities"><option value="Viyana, Avusturya"><option value="Wachau, Avusturya"><option value="Salzburg, Avusturya"><option value="Hallstatt, Avusturya"><option value="Innsbruck, Avusturya"><option value="Kitzbühel, Avusturya"><option value="Zell am See ve Kaprun, Avusturya"><option value="Graz, Avusturya"><option value="Klagenfurt, Avusturya"><option value="Paris, Fransa"><option value="Barcelona, İspanya"><option value="Amsterdam, Hollanda"><option value="Prag, Çekya"><option value="Viyana, Avusturya"><option value="Atina, Yunanistan"><option value="Londra, Birleşik Krallık"><option value="Belgrad, Sırbistan"><option value="Tokyo, Japonya"><option value="New York, ABD"></datalist>
         </div>
       </div>
     </div>
@@ -741,13 +769,13 @@ footer{border-top:0;background:var(--paper-2);border-radius:28px 28px 0 0;margin
         <svg id="world" viewBox="0 -61 900 562.5" role="img" aria-label="Dünya haritası. Avusturya işaretli, İstanbul'dan Kitzbühel'e uçuş rotası çizili."></svg>
         <p id="mapFallback" class="mapfb" hidden></p>
         <button class="maptoggle" id="mapToggle" type="button">Dünyayı gör</button>
-        <div class="stamp" id="stamp" aria-live="polite"><span class="s1">Avusturya · Schengen</span><span class="s2">Vize gerekli</span><span class="s3">C tipi</span></div>
+        <div class="stamp" id="stamp" aria-live="polite"><span class="s1">Avusturya</span><span class="s2">Schengen vizesi gerekir</span><span class="s3">Turistik seyahat</span></div>
       </div>
       <p class="mapcap" id="mapCap" aria-live="polite">İstanbul → Kitzbühel · uçuş ≈ 2 sa 35 dk · haritada bir ülkeye dokun</p>
     </div>
   </div>
 </section>
-<div class="wrap"><div class="facts">
+<div class="wrap" hidden><div class="facts">
       <div class="fact"><span class="lab">Uçuş</span><b>İstanbul – Salzburg ≈ 2 sa 35 dk</b><small>Salzburg Havalimanı'ndan Kitzbühel'e araçla yaklaşık 1 sa 15 dk.</small></div>
       <div class="fact"><span class="lab">Saat farkı</span><b>Türkiye'den 2 sa geri</b><small>Yazın 1 saat geri</small></div>
       <div class="fact"><span class="lab">Para</span><b>Euro (€)</b></div>
@@ -756,41 +784,10 @@ footer{border-top:0;background:var(--paper-2);border-radius:28px 28px 0 0;margin
       <div class="fact"><span class="lab">Acil</span><b>112</b></div>
     </div></div>
 
-<nav class="nav" aria-label="Kitzbühel dosyası bölümleri">
-  <div class="wrap nav-in" id="metroIn">
-    <ol>
-      <li><a href="#vize" data-nav="vize">Vize ve giriş</a></li>
-      <li><a href="#kesfet" data-nav="kesfet">Keşfet</a></li>
-      <li><a href="#planla" data-nav="planla">Planla</a></li>
-      <li><a href="#konaklama" data-nav="konaklama">Konaklama</a></li>
-      <li><a href="#havalimani" data-nav="havalimani">Havalimanı</a></li>
-      <li><a href="#ulasim" data-nav="ulasim">Ulaşım</a></li>
-      <li><a href="#yerel" data-nav="yerel">Yerel yaşam</a></li>
-      <li><a href="#bilgi" data-nav="bilgi">Bilmen gerekenler</a></li>
-      <li class="mine"><a href="#rotam" data-nav="rotam">Benim Kitzbühel'im <span class="badge" id="navBadge">0</span></a></li>
-    </ol>
-  </div>
-</nav>
-
 <main id="chapters">
 
 <!-- 01 VİZE -->
-<section class="ch wrap" data-sec="vize" aria-labelledby="h-vize">
-  <header class="ch-head"><div><p class="lab">Vize ve giriş</p><h2 id="h-vize">Kitzbühel'e giriş izni</h2><p class="ch-lead">Uyruğunu ve pasaport türünü yukarıdaki pasaport alanından seç. Bu bölüm sana göre değişir.</p></div></header>
-  <div class="vp" id="visaPanel"></div>
-
-  <div id="visaProc" hidden><div id="docTabs"></div><ul id="docCommon"></ul><h4 id="docProfTitle"></h4><ul id="docProf"></ul></div>
-  <div class="sub"><h3>Başvuru</h3><p class="sub-lead">Başvuru merkezi, belgeler, ücretler ve istatistikler Avusturya vize rehberinde.</p><p><a class="btn ikinci" href="../../vize/">Avusturya vize rehberini aç →</a></p></div>
-
-  <div class="sub"><h3>Pasaport ve sınırda giriş</h3><p class="sub-lead">Vize gereksin ya da gerekmesin, sınırda bunlar geçerli.</p>
-    <ul class="ticks">
-      <li>Pasaport son 10 yıl içinde verilmiş, Schengen'den çıkış tarihinden sonra en az 3 ay geçerli olmalı ve en az 2 boş sayfası bulunmalı.</li>
-      <li>Schengen sınırlarında artık pasaporta damga basılmıyor. Yeni giriş-çıkış sistemi (EES) ilk girişte parmak izini ve yüz fotoğrafını kaydediyor. İlk seferde pasaport sırasına fazladan zaman ayır.</li>
-      <li>Polis dönüş biletini, otel rezervasyonunu, sigortayı ve yeterli parayı sorabilir. Çıktılarını el bagajında tut.</li>
-      <li>90/180 kuralını aşmak sonraki vize başvurularını yakar. Kalış günlerini kendin say.</li>
-    </ul>
-  </div>
-</section>
+<div hidden><div class="vp" id="visaPanel"></div><div id="visaProc"><div id="docTabs"></div><ul id="docCommon"></ul><h4 id="docProfTitle"></h4><ul id="docProf"></ul></div></div>
 
 <!-- 02 KEŞFET -->
 <section class="ch wrap" data-sec="kesfet" aria-labelledby="h-kesfet" hidden>
@@ -804,7 +801,7 @@ footer{border-top:0;background:var(--paper-2);border-radius:28px 28px 0 0;margin
 
 <!-- 03 PLANLA -->
 <section class="ch wrap" data-sec="planla" aria-labelledby="h-planla" hidden>
-  <header class="ch-head"><div><p class="lab">Seyahatini planla</p><h2 id="h-planla">Ne zaman, kaç gün, ne kadara</h2><p class="ch-lead">Mevsim, gün sayısı, hazır planlar, bütçe ve etkinlikler.</p></div></header>
+  <header class="ch-head"><div><p class="lab">Rotanı planla</p><h2 id="h-planla">Ne zaman, kaç gün, ne kadara</h2><p class="ch-lead">Mevsim, gün sayısı, hazır planlar, bütçe ve etkinlikler.</p></div></header>
 
   <div class="sub"><h3>Kitzbühel kaç günde gezilir?</h3>
     <div class="howlong">
@@ -829,12 +826,17 @@ footer{border-top:0;background:var(--paper-2);border-radius:28px 28px 0 0;margin
     <div class="btnrow"><button class="btn" type="button" id="tripAdd">Bu planı rotama ekle</button><span class="toast" id="tripToast" aria-live="polite"></span></div>
   </div>
 
+  <div class="sub" id="biletler"><h3>Biletler ve rezervasyon</h3>
+    <div id="biletTbl"></div>
+  </div>
+
   <div class="sub"><h3>Seyahat tarzına göre</h3>
     <div class="tabs" role="tablist" aria-label="Seyahat tarzı" id="typeTabs"></div>
     <div id="typeBody"></div>
   </div>
 
-  <div class="sub"><h3>Günlük bütçe</h3><p class="sub-lead">Uçak bileti hariç tahmini harcama, Euro olarak.</p>
+  <div class="sub"><h3>Günlük bütçe</h3><p class="sub-lead">Uçak bileti hariç tahmini harcama, Euro olarak.</p><p class="note"><a id="planKur" target="_blank" rel="noopener" hidden></a></p>
+    
     <div class="g2">
       <div>
         <div class="calcf">
@@ -881,7 +883,7 @@ footer{border-top:0;background:var(--paper-2);border-radius:28px 28px 0 0;margin
       <li>Yazın dağa ince kıyafetle çıkma. Tepede hava vadiden çok daha serindir, öğleden sonra fırtına sıktır.</li>
       <li>Pistlerde ve patikalarda işaretli yolların dışına çıkma. Çığ ve düşme tehlikesi vardır.</li>
     </ul>
-    <p class="note">Tam liste: <a href="#bilgi">Bilmen gerekenler → Dolandırıcılıklar ve turist tuzakları</a></p>
+    <p class="note">Tam liste: <a href="#scams">Bilmen gerekenler → Dolandırıcılıklar ve turist tuzakları</a></p>
   </div>
 </section>
 
@@ -975,10 +977,12 @@ footer{border-top:0;background:var(--paper-2);border-radius:28px 28px 0 0;margin
       </dl>
     </div>
   </div>
+<script src="/seyyah-site/varlik/vize-rotalari.js"></script><script src="/seyyah-site/varlik/seyahat-tercih.js"></script>
   <div class="sub g2" id="biletAra">
     <div><h3>Uçak bileti ara</h3>
       <p class="note">Kalkış şehrini ve havalimanını seç, uçuşlar ve fiyatlar Google Flights'ta yeni sekmede açılır.</p>
       <label class="lab">Nereden<select id="baK" style="display:block;width:100%;margin:4px 0 12px;padding:8px;font:inherit;font-size:1rem;font-weight:400;text-transform:none;letter-spacing:normal;border:1.5px solid var(--ink);border-radius:2px;background:transparent;color:inherit"><option value="Istanbul">İstanbul</option><option value="Ankara">Ankara</option><option value="Izmir">İzmir</option><option value="Antalya">Antalya</option></select></label>
+      
       <label class="lab">Nereye<select id="baV" style="display:block;width:100%;margin:4px 0 12px;padding:8px;font:inherit;font-size:1rem;font-weight:400;text-transform:none;letter-spacing:normal;border:1.5px solid var(--ink);border-radius:2px;background:transparent;color:inherit"><option value="SZG">Salzburg Havalimanı (SZG)</option><option value="INN">Innsbruck Havalimanı (INN)</option><option value="MUC">Münih Havalimanı (MUC)</option></select></label>
       <a class="btn" id="baU" href="https://www.google.com/travel/flights?hl=tr&amp;q=Flights%20from%20Istanbul%20to%20SZG" target="_blank" rel="noopener">Uçuşları gör ↗</a>
     </div>
@@ -989,10 +993,55 @@ footer{border-top:0;background:var(--paper-2);border-radius:28px 28px 0 0;margin
       <p style="margin-top:12px"><a class="btn ghost" href="https://www.oebb.at" target="_blank" rel="noopener" style="margin:0 8px 8px 0">ÖBB ↗</a><a class="btn ghost" href="https://westbahn.at" target="_blank" rel="noopener" style="margin:0 8px 8px 0">Westbahn ↗</a></p>
     </div>
   </div>
-  <script>(function(){var g=function(i){return document.getElementById(i)};
-  function u(){g("baU").href="https://www.google.com/travel/flights?hl=tr&q="+encodeURIComponent("Flights from "+g("baK").value+" to "+g("baV").value);
-  if(g("baT"))g("baTr").href="https://www.google.com/maps/dir/?api=1&hl=tr&travelmode=transit&origin="+encodeURIComponent("Kitzbühel, Avusturya")+"&destination="+encodeURIComponent(g("baT").value+", "+"Avusturya");}
-  ["baK","baV","baT"].forEach(function(i){if(g(i))g(i).addEventListener("change",u);});})();</script>
+  <script>(function(){
+    var lang=document.documentElement.lang;
+    var kalkis=document.getElementById("baK"), varis=document.getElementById("baV"), ucus=document.getElementById("baU");
+    var trenVaris=document.getElementById("baT"), tren=document.getElementById("baTr");
+    if((lang==="en"||lang==="it")&&kalkis.tagName==="SELECT"){
+      var input=document.createElement("input");
+      input.id=kalkis.id;
+      input.style.cssText=kalkis.style.cssText;
+      input.placeholder="Kalkış şehri";
+      input.maxLength=80;
+      input.autocomplete="off";
+      kalkis.replaceWith(input);
+      kalkis=input;
+    }
+    function u(){
+      var origin=kalkis.value.trim();
+      if(origin){
+        var flights=new URL("https://www.google.com/travel/flights");
+        flights.searchParams.set("hl",lang);
+        flights.searchParams.set("q","Flights from "+origin+" to "+varis.value);
+        ucus.href=flights.href;
+        ucus.removeAttribute("aria-disabled");
+      }else{
+        ucus.removeAttribute("href");
+        ucus.setAttribute("aria-disabled","true");
+      }
+      if(trenVaris){
+        var rail=new URL("https://www.google.com/maps/dir/");
+        rail.searchParams.set("api","1");
+        rail.searchParams.set("hl",lang);
+        rail.searchParams.set("travelmode","transit");
+        rail.searchParams.set("origin","Kitzbühel, Avusturya");
+        rail.searchParams.set("destination",trenVaris.value+", "+"Avusturya");
+        tren.href=rail.href;
+      }
+    }
+    function tercih(){
+      var c=window.seyyahTercih?.kalkisSehri();
+      kalkis.value=c?c.ad:"";
+      u();
+    }
+    [kalkis,varis,trenVaris].forEach(function(field){if(field)field.addEventListener("change",u);});
+    if(kalkis.tagName==="INPUT"){
+      document.addEventListener("seyyah:seyahat-tercih",tercih);
+      kalkis.addEventListener("input",u);
+      tercih();
+    }
+  })();</script>
+
 </section>
 
 <!-- 06 ULAŞIM -->
@@ -1080,108 +1129,10 @@ footer{border-top:0;background:var(--paper-2);border-radius:28px 28px 0 0;margin
   </div>
 </section>
 
-<!-- 07 YEREL YAŞAM -->
-<section class="ch wrap" data-sec="yerel" aria-labelledby="h-yerel" hidden>
-  <header class="ch-head"><div><p class="lab">Yerel yaşam</p><h2 id="h-yerel">Kitzbühelli gibi yaşamak</h2><p class="ch-lead">Kitzbühel'i bir dağ evinin terasında Kaiserschmarrn yiyerek, Eski Şehir'de akşam yürüyüşüyle ve kışın pistten sonra après-ski kalabalığına karışarak tanırsın.</p></div></header>
-
-  <div class="sub"><h3>Dağ evleri, Gröstl ve Kaiserschmarrn</h3><p class="sub-lead">Tirol mutfağı dağ çiftçilerinin doyurucu yemeklerinden doğar. Patates, peynir, füme et ve hamur işleri her menüde yer alır, Kitzbühel'in lüks restoranları bu yemekleri incelikli yorumlarla sunar.</p>
-    <div class="pasta">
-      <div><h4>Tiroler Gröstl</h4><p>Tavada patates, soğan ve et kavurması, üstünde sahanda yumurtayla gelir.</p><span class="pork safe">Et</span></div>
-      <div><h4>Kasspatzln</h4><p>Peynirli küçük hamur parçaları, üstünde kızarmış soğanla sunulur.</p><span class="pork safe">Et içermez</span></div>
-      <div><h4>Knödel</h4><p>Ekmekten yapılan büyük köfteler, peynirli (Kaspressknödel) ya da füme etli (Speckknödel) olur, çorbada ya da salatayla gelir.</p><span class="pork safe">Et</span></div>
-      <div><h4>Kaiserschmarrn</h4><p>Parçalanmış, şekerlenmiş kalın krep, erik kompostosuyla gelir. Dağ evlerinin en çok sipariş edilen tatlısıdır.</p><span class="pork safe">Et içermez</span></div>
-      <div><h4>Tiroler Speck</h4><p>Tütsülenmiş ve kurutulmuş Tirol jambonu, ekmek ve peynirle soğuk tabak olarak sunulur.</p><span class="pork safe">Domuz</span></div>
-    </div>
-    <p class="note">Avusturya mutfağında domuz eti yaygındır, Speck, Knödel ve Gröstl'de de olabilir. Sipariş verirken sor.</p>
-  </div>
-
-  <div class="sub g2">
-    <div><h3 style="font-family:var(--f-display);font-weight:600;font-size:1.7rem;margin-bottom:12px">Restoranda</h3>
-      <ul class="ticks">
-        <li>Öğle için “Mittagsmenü” (günün menüsü) hem ucuz hem doyurucudur.</li>
-        <li>Musluk suyu içilir. Restoranda “Leitungswasser” iste.</li>
-        <li>Hesap sen istemeden gelmez. “Zahlen, bitte” de.</li>
-        <li>Kışın ve yarış haftasında restoranlar için yer ayırt.</li>
-        <li>Dağ evlerinin bazıları yalnız nakit kabul eder, yanında nakit taşı.</li>
-      </ul>
-    </div>
-    <div><h3 style="font-family:var(--f-display);font-weight:600;font-size:1.7rem;margin-bottom:12px">Kahve kültürü</h3>
-      <ul class="ticks">
-        <li>Kahvenin yanında genellikle bir bardak su gelir.</li>
-        <li>Melange sütlü bir kahvedir, kapuçinoya benzer.</li>
-        <li>Öğleden sonra kahve ve pasta saati bir gelenektir.</li>
-        <li>Garson seni acele ettirmez, hesabı sen istersin.</li>
-      </ul>
-      <h4 class="mini" style="margin-top:22px">Bahşiş</h4>
-      <ul class="ticks"><li>Bahşiş zorunlu değildir ama beklenir. Hesabı yüzde 5–10 yuvarlamak yaygındır. Ödeme sırasında tutarı söylersin ya da “Stimmt so” (kalanı sende kalsın) dersin.</li></ul>
-    </div>
-  </div>
-
-  <div class="sub g3">
-    <div><h4 class="mini">Kayak kasabası</h4><ul class="ticks">
-        <li>Kitzbühel'in kayak geçmişi 1893'te Franz Reisch'ın Kitzbüheler Horn'dan kayakla inişiyle başlar.</li>
-        <li>Kasaba “Gamsstadt” (dağ keçisi kasabası) diye anılır. Hahnenkamm inişini kazananların adları Hahnenkammbahn'ın kabinlerine yazılır.</li>
-        <li>Toni Sailer gibi kasabadan çıkan kayakçılar burada efsanedir.</li>
-      </ul></div>
-    <div><h4 class="mini">Après-ski</h4><ul class="ticks">
-        <li>Kışın pistler kapanınca kayakçılar merkezdeki barlara iner, après-ski öğleden sonra başlar.</li>
-        <li>Hinterstadt ve Eski Şehir'in kenarındaki barlar en kalabalık yerlerdir.</li>
-        <li>Kayak ayakkabısıyla bara girmek olağandır ama buzlu kaldırımlarda dikkatli ol.</li>
-      </ul></div>
-    <div><h4 class="mini">Günlük hayat</h4><ul class="ticks">
-        <li>Pazar günü dükkânlar ve marketler kapalıdır.</li>
-        <li>Selam için “Grüß Gott” kullanılır.</li>
-        <li>Geleneksel giysiler (Dirndl ve Lederhose) bayramlarda ve şenliklerde hâlâ giyilir.</li>
-      </ul></div>
-  </div>
-
-  <div class="sub"><h3>Gece hayatı</h3>
-    <div class="g3">
-      <div><h4 class="mini">Hinterstadt</h4><p>Bar ve gece kulüpleri en çok burada.</p></div>
-      <div><h4 class="mini">Eski Şehir'in kenarı</h4><p>Kışın après-ski barları.</p></div>
-      <div><h4 class="mini">Casino Kitzbühel</h4><p>Eski Şehir'de bir kumarhane.</p></div>
-      <div><h4 class="mini">Schwarzsee</h4><p>Yazın akşam göl kıyısında yürüyüş.</p></div>
-    </div>
-  </div>
-
-  <div class="sub"><h3>Nerede yenir, nerede içilir?</h3><p class="sub-lead">Yıllardır açık olan ve yerlilerin de gittiği yerleri seçtik. Mekânlar kapanabilir ya da saatlerini değiştirebilir. Gitmeden önce adına dokunup haritada güncel saatlerine bak.</p>
-    <div class="g3">
-      <div><h4 class="mini">Yemek</h4><ul class="ticks"><li><b><a href="https://www.google.com/maps/search/?api=1&query=Huberbr%C3%A4u-St%C3%BCberl%2C%20Kitzb%C3%BChel" target="_blank" rel="noopener">Huberbräu-Stüberl</a></b> · <span class="muted">Vorderstadt 18 · Kitzbühel</span><br>Eski Şehir'in ortasında köklü bir gasthaus. Tirol ve Avusturya mutfağının doyurucu yemeklerini sunar.</li><li><b><a href="https://www.google.com/maps/search/?api=1&query=Chizzo%2C%20Kitzb%C3%BChel" target="_blank" rel="noopener">Chizzo</a></b> · <span class="muted">Josef-Herold-Straße 2 · Kitzbühel</span><br>Eski Şehir'in kenarında, Tirol mutfağı sunan tanınmış bir restoran. Kasım 2026'da geçici olarak kapalı görünüyor, gitmeden kontrol et.</li><li><b><a href="https://www.google.com/maps/search/?api=1&query=Rasmushof%2C%20Kitzb%C3%BChel" target="_blank" rel="noopener">Rasmushof</a></b> · <span class="muted">Hermann-Reisch-Weg 15 · Kitzbühel</span><br>Streif'in bitiş alanının yanındaki otelin restoranı. Terasından parkurun son bölümü görünür.</li><li><b><a href="https://www.google.com/maps/search/?api=1&query=Seidlalm%2C%20Kitzb%C3%BChel" target="_blank" rel="noopener">Seidlalm</a></b> · <span class="muted">Hahnenkamm · Kitzbühel</span><br>Hahnenkamm'ın yamacında, Streif'e yakın tarihi bir dağ evi. Kasım 2026'da sezon arası nedeniyle geçici olarak kapalı.</li><li><b><a href="https://www.google.com/maps/search/?api=1&query=Alpenhaus%20Kitzb%C3%BCheler%20Horn%2C%20Kitzb%C3%BChel" target="_blank" rel="noopener">Alpenhaus Kitzbüheler Horn</a></b> · <span class="muted">Kitzbüheler Horn</span><br>Horn'un yamacında, Alpenblumengarten'ın yakınında manzaralı bir dağ restoranı.</li><li><b><a href="https://www.google.com/maps/search/?api=1&query=Hallerwirt%2C%20Kitzb%C3%BChel" target="_blank" rel="noopener">Hallerwirt</a></b> · <span class="muted">Oberaurach 4 · Aurach bei Kitzbühel</span><br>Aurach'ta eski bir çiftlik evinde yöresel yemekler sunan gasthaus. Wildpark'tan dönerken uğrarsın.</li></ul></div>
-      <div><h4 class="mini">Kahve ve tatlı</h4><ul class="ticks"><li><b><a href="https://www.google.com/maps/search/?api=1&query=Kortschak%20Caf%C3%A9%20%26%20Wein%2C%20Kitzb%C3%BChel" target="_blank" rel="noopener">Kortschak Café & Wein</a></b> · <span class="muted">Hinterstadt 26 · Kitzbühel</span><br>Hinterstadt'ta kahve, pasta ve şarap sunan bir kafe.</li></ul></div>
-      <div><h4 class="mini">Akşam ve gece</h4><ul class="ticks"><li><b><a href="https://www.google.com/maps/search/?api=1&query=The%20Londoner%2C%20Kitzb%C3%BChel" target="_blank" rel="noopener">The Londoner</a></b> · <span class="muted">Franz-Reisch-Straße 4 · Kitzbühel</span><br>Kasabanın en bilinen barlarından biri. Kışın après-ski kalabalığı burada toplanır.</li><li><b><a href="https://www.google.com/maps/search/?api=1&query=Jimmy's%20Dinner%20%26%20Club%2C%20Kitzb%C3%BChel" target="_blank" rel="noopener">Jimmy's Dinner & Club</a></b> · <span class="muted">Hinterstadt 22 · Kitzbühel</span><br>Hinterstadt'ta akşam yemeğinden sonra gece kulübüne dönen bir mekân.</li></ul></div>
-    </div>
-    <p class="note"><a href="../mekanlar/">Mekânların tam listesi ve gezginlerin notları →</a></p>
-  </div>
-  <div class="sub"><h3>Fotoğraf için en güzel yerler</h3><p class="sub-lead">Manzara, gün batımı ve kalabalıksız kareler için nereye, hangi saatte gidileceği.</p>
-    <div class="g3">
-      <div><h4 class="mini">Vorderstadt</h4><p><b>Sabah</b></p><p>Renkli cepheleri dağlarla birlikte çekersin.</p></div>
-      <div><h4 class="mini">Hahnenkamm Bergstation</h4><p><b>Öğleden önce</b></p><p>Kasabayı ve Kitzbüheler Horn'u çekersin.</p></div>
-      <div><h4 class="mini">Mausefalle</h4><p><b>Yazın, açık bir gün</b></p><p>Streif'in dikliğini ve aşağıdaki vadiyi çekersin.</p></div>
-      <div><h4 class="mini">Kitzbüheler Horn zirvesi</h4><p><b>Gün doğumu</b></p><p>Hohe Tauern'in karlı zirvelerini çekersin.</p></div>
-      <div><h4 class="mini">Schwarzsee</h4><p><b>Akşamüstü</b></p><p>Wilder Kaiser'ın sudaki yansımasını çekersin.</p></div>
-      <div><h4 class="mini">Hintersteiner See</h4><p><b>Rüzgârsız bir sabah</b></p><p>Kayalıkların göldeki yansımasını çekersin.</p></div>
-    </div>
-  </div>
-  <div class="sub"><h3>Temel İtalyanca</h3>
-    <div class="tbl"><table class="phr">
-      <tbody>
-        <tr><td>Buongiorno</td><td>buonciorno</td><td>Günaydın, iyi günler</td></tr>
-        <tr><td>Buonasera</td><td>buonasera</td><td>İyi akşamlar</td></tr>
-        <tr><td>Grazie</td><td>gratsiye</td><td>Teşekkürler</td></tr>
-        <tr><td>Per favore</td><td>per favore</td><td>Lütfen</td></tr>
-        <tr><td>Scusi</td><td>skuzi</td><td>Affedersiniz</td></tr>
-        <tr><td>Quanto costa?</td><td>kuanto kosta</td><td>Ne kadar?</td></tr>
-        <tr><td>Il conto, per favore</td><td>il konto per favore</td><td>Hesap lütfen</td></tr>
-        <tr><td>Un caffè</td><td>un kaffe</td><td>Bir espresso</td></tr>
-        <tr><td>Senza carne di maiale</td><td>senza karne di mayale</td><td>Domuz eti olmadan</td></tr>
-        <tr><td>Einen Kaiserschmarrn, bitte</td><td>aynın kayzırşmarn, bitte</td><td>Bir Kaiserschmarrn, lütfen.</td></tr>
-      </tbody></table></div>
-  </div>
-</section>
-
 <!-- 08 BİLGİ -->
 <section class="ch wrap" data-sec="bilgi" aria-labelledby="h-bilgi" hidden>
   <header class="ch-head"><div><p class="lab">Bilmen gerekenler</p><h2 id="h-bilgi">Yola çıkmadan</h2><p class="ch-lead">İnternete nasıl bağlanacaksın, kartla her yerde ödeyebilecek misin, başın sıkışırsa kimi arayacaksın? Hepsinin cevabı, bavul listesiyle birlikte burada.</p></div></header>
+  <div class="sub"><p class="sub-lead" style="margin:0">Vize ve sınırda giriş kuralları Avusturya vize rehberinde. <a data-plan-vize href="../../vize/">Avusturya vize rehberini aç →</a></p></div>
   <div class="sub"><h3>Acil numaralar</h3>
     <div class="emg">
       <div><span class="lab">Tek acil numara</span><b>112</b><span class="muted">Polis, ambulans, itfaiye</span></div>
@@ -1260,10 +1211,53 @@ footer{border-top:0;background:var(--paper-2);border-radius:28px 28px 0 0;margin
   </div>
 </section>
 
+<!-- 07 YEREL YAŞAM -->
+<section class="ch wrap" data-sec="yerel" aria-labelledby="h-yerel" hidden>
+  <header class="ch-head"><div><p class="lab">Yerel yaşam</p><h2 id="h-yerel">Kitzbühelli gibi yaşamak</h2><p class="ch-lead">Günlük hayatın ritmi, bahşiş ve işine yarayacak birkaç kelime. Ne yiyip içeceğin <a href="../mekanlar/">Yeme içme ve gece</a> sayfasında.</p></div></header>
+
+  <div class="sub g3">
+    <div><h4 class="mini">Kayak kasabası</h4><ul class="ticks">
+        <li>Kitzbühel'in kayak geçmişi 1893'te Franz Reisch'ın Kitzbüheler Horn'dan kayakla inişiyle başlar.</li>
+        <li>Kasaba “Gamsstadt” (dağ keçisi kasabası) diye anılır. Hahnenkamm inişini kazananların adları Hahnenkammbahn'ın kabinlerine yazılır.</li>
+        <li>Toni Sailer gibi kasabadan çıkan kayakçılar burada efsanedir.</li>
+      </ul></div>
+    <div><h4 class="mini">Après-ski</h4><ul class="ticks">
+        <li>Kışın pistler kapanınca kayakçılar merkezdeki barlara iner, après-ski öğleden sonra başlar.</li>
+        <li>Hinterstadt ve Eski Şehir'in kenarındaki barlar en kalabalık yerlerdir.</li>
+        <li>Kayak ayakkabısıyla bara girmek olağandır ama buzlu kaldırımlarda dikkatli ol.</li>
+      </ul></div>
+    <div><h4 class="mini">Günlük hayat</h4><ul class="ticks">
+        <li>Pazar günü dükkânlar ve marketler kapalıdır.</li>
+        <li>Selam için “Grüß Gott” kullanılır.</li>
+        <li>Geleneksel giysiler (Dirndl ve Lederhose) bayramlarda ve şenliklerde hâlâ giyilir.</li>
+      </ul></div>
+    <div><h4 class="mini">Bahşiş</h4><ul class="ticks">
+        <li>Bahşiş zorunlu değildir ama beklenir. Hesabı yüzde 5–10 yuvarlamak yaygındır. Ödeme sırasında tutarı söylersin ya da “Stimmt so” (kalanı sende kalsın) dersin.</li>
+      </ul></div>
+  </div>
+
+  <div class="sub"><h3>Temel Almanca</h3>
+    <div class="tbl"><table class="phr">
+      <tbody>
+        <tr><td>Guten Tag / Grüß Gott</td><td>guten tak / grüs got</td><td>İyi günler (Avusturya'da "Grüß Gott" yaygın)</td></tr>
+        <tr><td>Guten Abend</td><td>guten abent</td><td>İyi akşamlar</td></tr>
+        <tr><td>Danke</td><td>danke</td><td>Teşekkürler</td></tr>
+        <tr><td>Bitte</td><td>bite</td><td>Lütfen, rica ederim</td></tr>
+        <tr><td>Entschuldigung</td><td>entşuldigung</td><td>Affedersiniz</td></tr>
+        <tr><td>Wie viel kostet das?</td><td>vi fil kostet das</td><td>Ne kadar?</td></tr>
+        <tr><td>Zahlen, bitte</td><td>tsalen bite</td><td>Hesap lütfen</td></tr>
+        <tr><td>Einen Kaffee</td><td>aynen kafe</td><td>Bir kahve</td></tr>
+        <tr><td>Ohne Schweinefleisch</td><td>one şvaynefleyş</td><td>Domuz eti olmadan</td></tr>
+        <tr><td>Einen Kaiserschmarrn, bitte</td><td>aynın kayzırşmarn, bitte</td><td>Bir Kaiserschmarrn, lütfen.</td></tr>
+      </tbody></table></div>
+  </div>
+</section>
+
 <!-- CAPOLINEA: KİŞİSEL ROTA -->
 <section class="ch wrap" data-sec="rotam" aria-labelledby="h-rotam" hidden>
   <header class="ch-head"><div><p class="lab">Kişisel rota</p><h2 id="h-rotam">Benim Kitzbühel'im</h2><p class="ch-lead">Kaydettiğin yerler, konaklama bölgene göre en kısa sırayla günlere bölündü. Gittiğin yeri işaretle.</p></div></header>
   <div class="rsum" id="rsum"></div>
+  <div id="sepet"></div>
   <div class="calcf" style="margin-top:18px;max-width:640px">
     <div class="fld"><label for="baseSel">Konakladığım bölge</label><select id="baseSel"></select></div>
     <div class="fld" style="align-self:end"><button class="btn ghost" type="button" id="clearPlan">Rotayı temizle</button></div>
@@ -1281,7 +1275,7 @@ footer{border-top:0;background:var(--paper-2);border-radius:28px 28px 0 0;margin
 <footer class="wrap">
   <p><b>Road is Life</b> · Kitzbühel dosyası · <i>“The road is life.”</i> Jack Kerouac</p>
   <p>Fiyatlar, saatler ve kurallar yaklaşık değerlerdir. Son kontrol 7 Kasım 2026. Yola çıkmadan önce resmi sitelerden teyit et.</p>
-  <details class="credits"><summary>Fotoğraf künyeleri</summary><p></p></details>
+  <details class="credits"><summary>Fotoğraf künyeleri</summary><p><span translate="no"><a href="https://commons.wikimedia.org/wiki/File:Kitzbuehel-Rathaus.JPG" target="_blank" rel="noopener">Kitzbuehel-Rathaus</a>: Leitzsche, <a href="https://creativecommons.org/publicdomain/zero/1.0/" rel="license noopener">CC0</a> · <a href="https://commons.wikimedia.org/wiki/File:Vorderstadt_Kitzb%C3%BChel_S%C3%BCdteil.jpg" target="_blank" rel="noopener">Vorderstadt Kitzbühel Südteil</a>: Ricardalovesmonuments, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Kitzb%C3%BChel_Kirchen_01.JPG" target="_blank" rel="noopener">Kitzbühel Kirchen 01</a>: Uoaei1, <a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="license noopener">CC BY-SA 3.0</a> · <a href="https://commons.wikimedia.org/wiki/File:J35_644_Wilder_Kaiser.jpg" target="_blank" rel="noopener">J35 644 Wilder Kaiser</a>: Falk2, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Kitzb%C3%BChel,_aus_der_Hahnenkammbahn,_1.jpg" target="_blank" rel="noopener">Kitzbühel, aus der Hahnenkammbahn, 1</a>: Aisano, <a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="license noopener">CC BY-SA 3.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Christmas_in_Kitzbuhel_-_panoramio.jpg" target="_blank" rel="noopener">Christmas in Kitzbuhel - panoramio</a>: Michael Paraskevas, <a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="license noopener">CC BY-SA 3.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Kitzb%C3%BChel-Hinterstadt_4.jpg" target="_blank" rel="noopener">Kitzbühel-Hinterstadt 4</a>: WOKRIE, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Innsbruck_Airport.jpg" target="_blank" rel="noopener">Innsbruck Airport</a>: Stephan Mosel, <a href="https://creativecommons.org/licenses/by/2.0/" rel="license noopener">CC BY 2.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Kitzb%C3%BChel_-_Casino_001.JPG" target="_blank" rel="noopener">Kitzbühel - Casino 001</a>: JoJan, <a href="https://creativecommons.org/licenses/by/3.0/" rel="license noopener">CC BY 3.0</a> · <a href="https://commons.wikimedia.org/wiki/File:AUT_%E2%80%94_Tirol_%E2%80%94_KB_%E2%80%94_Kitzb%C3%BChel_%E2%80%94_Hinterstadt_%E2%80%94_Hinterstadt_4_(Informationstafel)_2024-08-31_Mattes.jpg" target="_blank" rel="noopener">AUT — Tirol — KB — Kitzbühel — Hinterstadt — Hinterstadt 4 (Informationstafel) 2024-08-31 Mattes</a>: User:Mateus2019, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Kitzb%C3%BChel_Hinterstadt_Nord.jpg" target="_blank" rel="noopener">Kitzbühel Hinterstadt Nord</a>: Ricardalovesmonuments, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Vorderstadt_Kitzb%C3%BChel_Nordteil.jpg" target="_blank" rel="noopener">Vorderstadt Kitzbühel Nordteil</a>: Ricardalovesmonuments, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Kitzb%C3%BChel-Hahnenkamm_Bahnsteige.JPG" target="_blank" rel="noopener">Kitzbühel-Hahnenkamm Bahnsteige</a>: Linie29, <a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="license noopener">CC BY-SA 3.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Stadtmuseum_Kitzb%C3%BChel_Masken-Ausstellung.jpg" target="_blank" rel="noopener">Stadtmuseum Kitzbühel Masken-Ausstellung</a>: Ricardalovesmonuments, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Kitzb%C3%BChl,_Tirol,_im_Hintergrund_der_Hahnenkamm_(Streif)_(11540575696).jpg" target="_blank" rel="noopener">Kitzbühl, Tirol, im Hintergrund der Hahnenkamm (Streif) (11540575696)</a>: Heribert Pohl --- Thanks for half  a million clicks! from Germering bei München,, <a href="https://creativecommons.org/licenses/by-sa/2.0/" rel="license noopener">CC BY-SA 2.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Kitzb%C3%BChel,_links_die_Katholische_Pfarrkirche_Sankt_Andreas_Dm64400_rechts_die_Liebfrauenkirche_Dm110107_foto92017-08-03_11.05.jpg" target="_blank" rel="noopener">Kitzbühel, links die Katholische Pfarrkirche Sankt Andreas Dm64400 rechts die Liebfrauenkirche Dm110107 foto92017-08-03 11.05</a>: Michielverbeek, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Bahnhof_Kitzb%C3%BChel_Bahnsteige_02.jpg" target="_blank" rel="noopener">Bahnhof Kitzbühel Bahnsteige 02</a>: Simon Legner (User:simon04), <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Kaiserschmarrn_und_Apfelmus.jpg" target="_blank" rel="noopener">Kaiserschmarrn und Apfelmus</a>: Ich, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Flughafen_Wien_Schwechat_August_2012_003.jpg" target="_blank" rel="noopener">Flughafen Wien Schwechat August 2012 003</a>: DALIBRI, <a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="license noopener">CC BY-SA 3.0</a> · <a href="https://commons.wikimedia.org/wiki/File:View_towards_the_north_from_Hahnenkamm,_Kitzb%C3%BChel,_2003.jpg" target="_blank" rel="noopener">View towards the north from Hahnenkamm, Kitzbühel, 2003</a>: DimiTalen, <a href="https://creativecommons.org/publicdomain/zero/1.0/" rel="license noopener">CC0</a> · <a href="https://commons.wikimedia.org/wiki/File:Kitzb%C3%BChel,_die_Stra%C3%9Fe_Hinterstadt.jpg" target="_blank" rel="noopener">Kitzbühel, die Straße Hinterstadt</a>: Dguendel, <a href="https://creativecommons.org/licenses/by/4.0/" rel="license noopener">CC BY 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Hahnenkammbahn_(19247946548).jpg" target="_blank" rel="noopener">Hahnenkammbahn (19247946548)</a>: Kim Skipper Eriksen, <a href="https://creativecommons.org/licenses/by/2.0/" rel="license noopener">CC BY 2.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Kitzb%C3%BChel_Hinterstadt_S%C3%BCd.jpg" target="_blank" rel="noopener">Kitzbühel Hinterstadt Süd</a>: Ricardalovesmonuments, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Kitzb%C3%BChel._Katharinenkirche,_Innenraum.jpg" target="_blank" rel="noopener">Kitzbühel. Katharinenkirche, Innenraum</a>: Turko Wilhelm, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Stadtmuseum_Kitzb%C3%BChel_Wintersportgeschichte.jpg" target="_blank" rel="noopener">Stadtmuseum Kitzbühel Wintersportgeschichte</a>: Ricardalovesmonuments, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Kitzb%C3%BChel_Hahnenkamm.jpg" target="_blank" rel="noopener">Kitzbühel Hahnenkamm</a>: Lada89, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Kitzb%C3%BChel_Kirchen_Hahnenkamm.JPG" target="_blank" rel="noopener">Kitzbühel Kirchen Hahnenkamm</a>: Uoaei1, <a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="license noopener">CC BY-SA 3.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Panoramabahn_Kitzb%C3%BCheler_Alpen.JPG" target="_blank" rel="noopener">Panoramabahn Kitzbüheler Alpen</a>: Wald1siedel, <a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="license noopener">CC BY-SA 3.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Pengelstein-Ost-von-Jochberg.jpg" target="_blank" rel="noopener">Pengelstein-Ost-von-Jochberg</a>: Kuhni74, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:AUT_%E2%80%94_Tirol_%E2%80%94_KB_%E2%80%94_Kitzb%C3%BChel_%E2%80%94_Hornweg_23a_(Horngipfelbahn_%C2%B7_Bergstation)_2024-08-31_Mattes.jpg" target="_blank" rel="noopener">AUT — Tirol — KB — Kitzbühel — Hornweg 23a (Horngipfelbahn · Bergstation) 2024-08-31 Mattes</a>: User:Mateus2019, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Kitzb%C3%BCheler_Horn,_das_Alpenhaus.jpg" target="_blank" rel="noopener">Kitzbüheler Horn, das Alpenhaus</a>: Dguendel, <a href="https://creativecommons.org/licenses/by/4.0/" rel="license noopener">CC BY 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Bauernhausmuseum_Kitzb%C3%BChel,_Bild_1.jpg" target="_blank" rel="noopener">Bauernhausmuseum Kitzbühel, Bild 1</a>: Dguendel, <a href="https://creativecommons.org/licenses/by/4.0/" rel="license noopener">CC BY 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Aurach_bei_Kitzb%C3%BChel,_Wildpark,_Blick_zum_Staffkogel.jpg" target="_blank" rel="noopener">Aurach bei Kitzbühel, Wildpark, Blick zum Staffkogel</a>: Dguendel, <a href="https://creativecommons.org/licenses/by/4.0/" rel="license noopener">CC BY 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Going_am_Wilden_Kaiser_Panorama_2011-01-29.jpg" target="_blank" rel="noopener">Going am Wilden Kaiser Panorama 2011-01-29</a>: Bernie Kohl (talk · contribs), Public domain · <a href="https://commons.wikimedia.org/wiki/File:AUT_%E2%80%93_Land_Tirol_%E2%80%93_Bezirk_Kitzb%C3%BChel_%E2%80%94_Gemeinde_St._Johann_in_Tirol_%E2%80%94_St._Johann_in_Tirol_Dorf_%E2%80%94_Hornweg_21a_(Harschbichlbahn,_Talstation)_2020.jpg" target="_blank" rel="noopener">AUT – Land Tirol – Bezirk Kitzbühel — Gemeinde St. Johann in Tirol — St. Johann in Tirol Dorf — Hornweg 21a (Harschbichlbahn, Talstation) 2020</a>: User:Mateus2019, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Kitzb%C3%BChel_Pfarrkirche_Altar_01.JPG" target="_blank" rel="noopener">Kitzbühel Pfarrkirche Altar 01</a>: Uoaei1, <a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="license noopener">CC BY-SA 3.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Mountain_peak_in_a_lake_(Unsplash).jpg" target="_blank" rel="noopener">Mountain peak in a lake (Unsplash)</a>: Orlova Maria orlovamaria, <a href="https://creativecommons.org/publicdomain/zero/1.0/" rel="license noopener">CC0</a> · <a href="https://commons.wikimedia.org/wiki/File:Kitzbuhel_Schwarzsee_1.jpg" target="_blank" rel="noopener">Kitzbuhel Schwarzsee 1</a>: MartinPutz, <a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="license noopener">CC BY-SA 3.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Kitzbuehel-Kapuzinerkloster.JPG" target="_blank" rel="noopener">Kitzbuehel-Kapuzinerkloster</a>: Leitzsche, <a href="https://creativecommons.org/publicdomain/zero/1.0/" rel="license noopener">CC0</a></span></p></details>
 </footer>
 
 <script>window.jsVectorMap={addMap:function(n,d){window.__WORLD=d;}};</script>
@@ -1303,14 +1297,14 @@ var CATS=[["tarihi","Tarihi yerler ve anıtlar"],["muze","Müzeler ve galeriler"
 var CIMG={"meydan":"meydan","tarihi":"tarihi","muze":"muze","mimari":"mimari","dini":"dini","gizli":"gizli","doga":"doga","moda":"moda","spor":"spor","gece":"gece","foto":"foto","mahalle":"mahalle","bilet":"hero"};
 var SIMG={"vize":"vize","kesfet":"tarihi","planla":"planla","konaklama":"konaklama","havalimani":"havalimani","ulasim":"ulasim","yerel":"yerel","bilgi":"bilgi","rotam":"rotam"};
 var BGIMG={"vize":"hero","kesfet":"foto","planla":"mimari","konaklama":"mahalle","havalimani":"doga","ulasim":"hero","yerel":"gece","bilgi":"foto","rotam":"doga"};
-var TK={"sart":"Rezervasyon şart","oner":"Online önerilir","gise":"Gişede","free":"Ücretsiz"};
-var TKNOT={"sart":"Bileti mutlaka internetten, günler önceden al. Giriş saatli ve kontenjanlı, gişede aynı gün için bilet çoğu zaman kalmıyor.","oner":"Bileti internetten almak daha avantajlı. Saatli bilet gişe sırasını atlatır. Yoğun saatlerde gişe kuyruğu uzun olabiliyor. İnternetten alırken küçük bir rezervasyon ücreti eklenebilir.","gise":"Bileti gişeden almak yeterli. Sıra genelde kısa, önceden internetten almanın belirgin bir avantajı yok.","free":"Giriş ücretsiz, bilet gerekmez."};
+var TK={"sart":"Rezervasyon şart","oner":"Online önerilir","gise":"Gişede","free":"Ücretsiz","etkinlik":"Programa göre"};
+var TKNOT={"sart":"Bileti mutlaka internetten, günler önceden al. Giriş saatli ve kontenjanlı, gişede aynı gün için bilet çoğu zaman kalmıyor.","oner":"Bileti internetten almak daha avantajlı. Saatli bilet gişe sırasını atlatır. Yoğun saatlerde gişe kuyruğu uzun olabiliyor. İnternetten alırken küçük bir rezervasyon ücreti eklenebilir.","gise":"Bileti gişeden almak yeterli. Sıra genelde kısa, önceden internetten almanın belirgin bir avantajı yok.","free":"Giriş ücretsiz, bilet gerekmez.","etkinlik":"Açık ziyaret, ücret ve bilet koşullarını gitmeden önce mekânın programından kontrol et."};
 var ATAGS=[["all","Hepsi"],["butce","Bütçe dostu"],["lux","Lüks"],["butik","Butik"],["aile","Aileler için"],["cift","Çiftler için"],["havalimani","Havalimanına yakın"]];
 var MAB=["Oca","Şub","Mar","Nis","May","Haz","Tem","Ağu","Eyl","Eki","Kas","Ara"];
 var LEVEL=["","çok az","az","orta","yüksek","en yüksek"];
 var BLAB={"konak":["Konaklama","var(--stamp)"],"yemek":["Yeme içme","var(--ochre)"],"ulasim":["Şehir içi ulaşım","var(--line-b)"],"giris":["Müze ve girişler","var(--line-c)"],"vergi":["Konaklama vergisi","var(--muted)"]};
 var BAG=[["Belgeler",["Pasaport ve vize","Sigorta poliçesi çıktısı","Uçak ve otel rezervasyonları","Kimlik kartı","Yurt dışı çıkış harcı ödendi"]],["Elektronik",["Küçük priz çevirici (bazı eski prizler üç delikli L tipi)","Powerbank (el bagajında)","eSIM yüklendi ve denendi","Kulaklık"]],["Giyim",["Rahat yürüyüş ayakkabısı","Omuz ve dizi kapatan kıyafet","Şal ya da ince hırka"]],["Pratik",["Matara","Önde taşınacak küçük çanta","Biraz nakit euro","İlaçlar ve reçeteleri"]]];
-var PLACES=[{"id":"altstadt","n":"Eski Şehir (Vorderstadt ve Hinterstadt)","it":"Vorderstadt · Hinterstadt · Jochberger Tor · Rathaus","t":["tarihi","meydan","moda","foto"],"la":47.44721,"lo":12.39061,"h":1.5,"tk":"free","p":"Ücretsiz","best":"Sabah ya da akşamüstü","acik":"Kitzbühel, 1271'de Bavyera Dükü II. Ludwig'den kent hakları aldı ve 1504'e kadar Bavyera'ya bağlı kaldı, sonra Tirol'e geçti. 15. ve 16. yüzyılda çevredeki gümüş ve bakır madenleri kasabayı zenginleştirdi. Eski Şehir iki paralel caddeden oluşur. Vorderstadt'ta renkli cepheli, sivri çatılı ve tahta saçaklı evler sıralanır, Hinterstadt eski sur duvarının iç tarafını izler. Kasabanın eski kapılarından bugün yalnız Jochberger Tor ayakta kalır. Caddelerde lüks moda dükkânları, kafeler ve otellerin yanında yüzyıllık gasthaus'lar durur.","tip":"Eski Şehir araç trafiğine büyük ölçüde kapalıdır, rahatça yürürsün. Kitzbühel Tourismus haftada birkaç gün ücretsiz şehir turu düzenler, konuk kartın (KitzCard) varsa kayıt gerekmez. Pazar günü dükkânlar kapalıdır.","ph":"Vorderstadt'ın renkli cephelerini caddenin ucundan, arkadaki dağlarla birlikte çekersin.","s":"eski-sehir-vorderstadt-ve-hinterstadt"},{"id":"pfarrkirche","n":"Stadtpfarrkirche St. Andreas ve Liebfrauenkirche","it":"Stadtpfarrkirche zum Hl. Andreas · Liebfrauenkirche · Friedhof","t":["dini","tarihi","foto"],"la":47.44806,"lo":12.38931,"h":0.7,"tk":"free","p":"Ücretsiz · bağış","best":"Öğleden önce","acik":"Kasabanın kuzey ucundaki küçük tepede yan yana iki kilise durur. Büyük olan St. Andreas Kilisesi 15. yüzyılda gotik üslupta yapıldı, içi 17. ve 18. yüzyılda barok süslemelerle yenilendi. Yanındaki Liebfrauenkirche iki katlı küçük bir gotik kilisedir ve kulesinde kasabanın büyük çanları asılıdır. İki kiliseyi kasabanın eski mezarlığı çevreler.","tip":"Kiliseler ayin saatlerinde gezilmez, sessiz ol. Mezarlığın kenarından Eski Şehir'in çatıları ve Kitzbüheler Horn görünür.","ph":"Mezarlığın duvarından Eski Şehir'in çatılarını ve Horn'u çekersin.","s":"stadtpfarrkirche-st-andreas-ve-liebfrauenkirche"},{"id":"katharinen","n":"Katharinenkirche","it":"Katharinenkirche · Glockenspiel","t":["dini","tarihi","gizli"],"la":47.44616,"lo":12.39112,"h":0.3,"tk":"free","p":"Ücretsiz","best":"Öğle saatinde, çan çalarken","acik":"Eski Şehir'in ortasındaki Katharinenkirche, 14. yüzyılın ikinci yarısında yapılan küçük bir gotik kilisedir. Kulesindeki çan takımı (Glockenspiel) günün belirli saatlerinde ezgi çalar. Kilisede iki dünya savaşında ölen Kitzbühellileri anan bir anıt bulunduğu anlatılır.","tip":"Kilise küçük olduğu için birkaç dakikada gezilir. Çan takımının çalma saatlerini kilisenin önündeki tabeladan öğrenirsin.","ph":"Kilisenin kulesini Vorderstadt'ın renkli evleriyle birlikte çekersin.","s":"katharinenkirche"},{"id":"museum","n":"Museum Kitzbühel (Alfons Walde Koleksiyonu)","it":"Museum Kitzbühel · Sammlung Alfons Walde · Hinterstadt 32","t":["muze","tarihi","sanat"],"la":47.44556,"lo":12.3914,"h":1.5,"tk":"gise","p":"9 € · 18 yaş altı ücretsiz","url":"https://www.museum-kitzbuehel.at","best":"Yağmurlu bir gün","acik":"Kasaba müzesi, Hinterstadt'ta eski sur duvarına yaslanan tarihi bir binadadır. Alt katlarda kasabanın tarih öncesi bakır madenciliğinden orta çağ ticaretine kadar geçmişi anlatılır. Bir bölüm kayak tarihine ayrılmıştır. Franz Reisch 1893'te Kitzbüheler Horn'dan kayakla inen ilk kişi olarak anılır, Toni Sailer 1956 Cortina d'Ampezzo Kış Olimpiyatları'nda üç altın madalya kazandı. Üst katlarda Kitzbühelli ressam Alfons Walde'nin (1891 – 1958) karlı dağ köylerini ve kayakçıları parlak renklerle gösteren tabloları sergilenir. Walde'nin resimleri Kitzbühel'in bugünkü imajını büyük ölçüde şekillendirdi.","tip":"Saatler mevsime göre değişir. 25 Ekim – 20 Kasım 2026 arasında müze yalnız randevulu gruplara açıktır. 21 Kasım 2026 – 27 Mart 2027 arasında salı – pazar 14:00 – 18:00, cumartesi 10:00 – 18:00 açıktır, pazartesi kapalıdır. 2026 yazında 19 Temmuz – 13 Eylül arasında her gün 10:00 – 17:00, perşembe 20:00'ye kadar açıktı, ilkbahar ve sonbaharda yalnız salı – cuma öğleden önce ve cumartesi açılır. Hearonymus uygulamasında ücretsiz sesli rehberi vardır. Bileti Kitzbühel Tourismus'un internet dükkânından önceden de alabilirsin.","ph":"Müzenin içinde fotoğraf kuralını girişte sor.","s":"museum-kitzbuhel-alfons-walde-koleksiyonu"},{"id":"hahnenkamm","n":"Hahnenkamm ve Hahnenkammbahn","it":"Hahnenkammbahn · Hahnenkamm · Bergstation · Ehrenbachhöhe","t":["doga","foto","tarihi"],"la":47.42379,"lo":12.36492,"h":3,"tk":"gise","p":"KitzSki yaz yürüyüş bileti 1 gün 50 € · 15–17 yaş 37,50 € · 6–14 yaş 25 €","url":"https://www.kitzski.at","best":"Açık bir günde, öğleden önce","acik":"Hahnenkamm, Kitzbühel'in güneybatısında yükselen ve kasabanın adını dünyaya duyuran dağdır. Eski Şehir'in hemen kenarından kalkan Hahnenkammbahn, ilk kez 1928'de açıldı ve Avusturya'nın ilk büyük yolcu teleferiklerinden biri olarak anılır. Bugünkü kabinli teleferik seni yaklaşık 1.700 metreye çıkarır. Tepeden Kitzbüheler Horn, Wilder Kaiser'ın kayalık sırtı ve açık havada Hohe Tauern'in karlı zirveleri görünür. Yazın tepeden çok sayıda işaretli yürüyüş yolu başlar, kışın burası KitzSki kayak alanının merkezidir.","tip":"Yaz sezonunda teleferik genellikle mayıs sonundan ekim ortasına kadar çalışır, kışın kayak sezonunda yeniden açılır. KitzCard'ın varsa mayıs, haziran, eylül ve ekimde açık yaz teleferiklerinde günde bir gidiş dönüş ücretsizdir. Tepede hava vadiden çok daha serindir, yazın da ceket al.","ph":"Bergstation'ın terasından Kitzbühel'i ve Kitzbüheler Horn'u çekersin.","s":"hahnenkamm-ve-hahnenkammbahn"},{"id":"streif","n":"Streif ve Mausefalle","it":"Streif · Starthaus · Mausefalle · Steilhang · Zielschuss","t":["foto","tarihi","doga"],"la":47.4278,"lo":12.37023,"h":2.5,"tk":"free","p":"Patika ücretsiz · iniş için teleferik bileti","best":"Yazın, kuru bir günde","acik":"Streif, Hahnenkamm'ın tepesinden kasabanın kenarına inen ve dünyanın en zor kayak inişi parkurlarından biri sayılan pisttir. Parkur yaklaşık 3,3 kilometre uzunluğundadır. Başlangıçtan kısa süre sonra gelen Mausefalle (fare kapanı) bölümünde eğim yüzde 85'e varır ve kayakçılar burada havaya sıçrayarak onlarca metre uçar. Hahnenkamm yarışları 1931'den beri yapılır ve her ocak on binlerce seyirciyi kasabaya çeker. Yarışçılar bitiş çizgisine saatte 140 kilometreyi aşan hızlarla gelir.","tip":"Yazın Streif'in parkurunu bilgi tabelalarıyla işaretlenmiş bir patikadan yürüyerek inebilirsin. Hahnenkammbahn'la çık, başlangıç kulübesinden aşağı in. Mausefalle'nin dikliğini yürürken ancak hissedersin, sağlam ayakkabı giy ve ıslak çimde dikkatli ol. Bütün parkuru inmek birkaç saat sürer ve dizleri yorar.","ph":"Mausefalle'nin üstünden aşağıdaki dikliği ve Kitzbühel'i çekersin.","s":"streif-ve-mausefalle"},{"id":"kitzski","n":"KitzSki kayak alanı","it":"KitzSki · Hahnenkamm · Pengelstein · Jochberg · Pass Thurn · Resterhöhe","t":["doga","foto"],"la":47.41891,"lo":12.35887,"h":6,"tk":"gise","p":"Kayak günlük kartı ≈ 83 € (2026/27 yüksek sezon)","url":"https://www.kitzski.at","best":"Ocak sonundan mart ortasına","acik":"KitzSki, Kitzbühel, Kirchberg, Jochberg ve Pass Thurn'u birbirine bağlayan, Alplerin en tanınmış kayak alanlarından biridir. Pistlerin çoğu orta zorluktadır, ormanlık yamaçlar ve geniş sırtlar arasından iner. Hahnenkamm ve Kitzbüheler Horn kasabanın iki yanındaki ayrı kayak dağlarıdır. Güneydeki Resterhöhe ve Pass Thurn daha yüksektir, karı daha uzun tutar ve Hohe Tauern'in zirvelerine bakar.","tip":"Sezon yüksekteki pistlerde çoğu yıl ekimde açılır, bütün alan aralıktan nisana kadar çalışır. Açılış tarihlerini ve kar durumunu resmî sitede kontrol et. Kayak kartıyla kayak otobüsleri ücretsizdir. Hahnenkamm yarış haftasında Streif ve çevresindeki bazı pistler kapanır.","ph":"Ehrenbachhöhe'den Wilder Kaiser'a ve vadiye bakan pistleri çekersin.","s":"kitzski-kayak-alani"},{"id":"dreis","n":"3S-Bahn (Pengelstein – Wurzhöhe)","it":"3S Umlaufbahn · Pengelstein · Wurzhöhe · Saukaser","t":["doga","foto","gizli"],"la":47.38,"lo":12.367,"h":1,"tk":"gise","p":"KitzSki yaz yürüyüş biletiyle ya da kayak kartıyla","url":"https://www.kitzski.at","best":"Açık bir günde","acik":"3S-Bahn, 2004'te açılan ve KitzSki'nin iki yakasını, Kirchberg ve Kitzbühel tarafındaki Pengelstein'ı Jochberg tarafındaki Wurzhöhe'ye bağlayan üç halatlı bir teleferiktir. Kabinler Saukasergraben vadisinin üstünden geçer, vadinin ortasında yerden yaklaşık 400 metre yükseklikte süzülür. Bu yükseklik onu dünyanın yere en uzak teleferiklerinden biri yapar. Yolculuk birkaç dakika sürer ama aşağıdaki ormanlık vadi ve uzaktaki zirveler unutulmaz bir manzara verir.","tip":"Teleferik kışın kayak alanının bir parçasıdır, yazın da belirli dönemlerde çalışır. Yaz çalışma günlerini KitzSki'nin tarifesinden kontrol et. Pengelstein'a Hahnenkamm'dan yürüyerek ya da teleferiklerle varırsın.","ph":"Kabinin camından aşağıdaki derin vadiyi çekersin.","s":"3s-bahn-pengelstein-wurzhohe"},{"id":"horn","n":"Kitzbüheler Horn","it":"Kitzbüheler Horn · Hornbahn · Horngipfelbahn · Gipfelhaus · Alpenhaus","t":["doga","foto"],"la":47.47612,"lo":12.42979,"h":3,"tk":"gise","p":"KitzSki yaz yürüyüş biletiyle · tek sefer ve gidiş dönüş bileti de var","url":"https://www.kitzski.at","best":"Gün doğumu ya da açık bir öğleden önce","acik":"Kitzbüheler Horn, kasabanın doğusunda yükselen ve 1.996 metreye varan tek başına bir dağdır. Konumu sayesinde tepesinden dört yöne açık bir manzara görünür. Güneyde Hohe Tauern'in buzullu zirveleri, Großglockner ve Großvenediger, kuzeybatıda Wilder Kaiser'ın kayalık duvarları, aşağıda Kitzbühel ve Schwarzsee uzanır. Zirvenin yanında bir yayın kulesi ve bir dağ evi durur. Kasabadan kalkan Hornbahn ve üstteki Horngipfelbahn seni zirveye çıkarır. Dağın yamacından bisikletçiler arasında ünlü, dik bir paralı dağ yolu da Alpenhaus'a kadar tırmanır.","tip":"Horn teleferikleri 2026'da yaz sezonunda 23 Mayıs – 11 Ekim arasında çalıştı, kışın kayak sezonunda yeniden açılır. Zirveden Alpenhaus'a ve Alpenblumengarten'a hafif inişli bir yolla yürüyebilirsin. Hahnenkamm'dan daha az kalabalıktır, sakin bir manzara için burayı seç.","ph":"Zirveden Hohe Tauern'in karlı zirvelerini ve aşağıdaki Kitzbühel'i çekersin.","s":"kitzbuheler-horn"},{"id":"alpenblumen","n":"Alpenblumengarten Kitzbüheler Horn","it":"Alpenblumengarten · Alpenblumenweg · Alpenhaus","t":["doga","foto","gizli"],"la":47.4685,"lo":12.4302,"h":1,"tk":"oner","p":"Bahçe ücretsiz · teleferik bileti ayrı","best":"Haziran sonundan temmuz sonuna, çiçekler açarken","acik":"Kitzbüheler Horn'un yamacında, yaklaşık 1.900 metre yükseklikte kurulan Alpenblumengarten, Alplerin yüzlerce yabani çiçek türünü bir arada gösteren bir dağ bahçesidir. Kayaların ve küçük göletlerin arasından geçen patikalar boyunca dağ gülleri, edelvayslar ve çan çiçekleri gibi bitkiler adlarını taşıyan tabelalarla sergilenir. Bahçeden Alpenhaus'a inen yaklaşık iki kilometrelik yol, yaklaşık bir saatlik kolay bir yürüyüştür.","tip":"Çiçekler yalnız yazın, kar eridikten sonra açar, en renkli dönem haziran sonu ile temmuzdur. Hangi çiçeklerin açtığını Hornbahn'ın alt istasyonunda sorabilirsin. Bitkileri koparma, bahçe korunan bir alandır.","ph":"Çiçeklerin arkasında Hohe Tauern'in zirvelerini çekersin.","s":"alpenblumengarten-kitzbuheler-horn"},{"id":"schwarzsee","n":"Schwarzsee","it":"Schwarzsee · Städtisches Freibad Schwarzsee · Seebichl","t":["doga","foto"],"la":47.45771,"lo":12.3697,"h":2,"tk":"gise","p":"Göl çevresi ücretsiz · belediye yüzme alanı ≈ 5 €","best":"Akşamüstü, Wilder Kaiser'a ışık vururken","acik":"Schwarzsee, Kitzbühel'in kuzeybatısında, sazlıklar ve çayırlarla çevrili küçük bir turbalık gölüdür. Turbalık suyu koyu renkli gösterir ve gölün adı (Kara Göl) buradan gelir. Bu tür sığ göller yazın hızla ısındığı için Schwarzsee Tirol'ün en sıcak yüzme göllerinden biri olarak anılır. Gölün çevresinde düz bir yürüyüş yolu dolaşır, kuzey kıyısından Wilder Kaiser'ın kayalık sırtı görünür. Kışın göl donar ve üstünde kayak yürüyüşü yolları açılır.","tip":"Belediyenin yüzme alanı 2026'da 31 Mayıs – 6 Eylül arasında her gün 09:00 – 18:00 açıktı, KitzCard'la 1 € indirim alırsın. Göle Kitzbühel'den yürüyerek yaklaşık 30 dakikada ya da trenle Kitzbühel Schwarzsee durağına inerek gidersin. Göl çevresindeki yol çocuk arabasına uygundur.","ph":"Gölün kuzey kıyısından Wilder Kaiser'ın sudaki yansımasını çekersin.","s":"schwarzsee"},{"id":"bauernhaus","n":"Bauernhausmuseum Hinterobernau","it":"Bauernhausmuseum Hinterobernau · Römerweg","t":["muze","tarihi","gizli"],"la":47.46398,"lo":12.39172,"h":1,"tk":"gise","p":"≈ 6–8 € · KitzCard'la yüzde 25 indirim","best":"Yazın öğleden sonra","acik":"Bauernhausmuseum Hinterobernau, Kitzbühel'in kuzeyindeki yamaçta, yüzyıllar öncesinden kalma eski bir Tirol çiftlik evidir. Evin ahşap odalarında köylülerin mutfağı, yatak odaları, aletleri ve kıyafetleri ilk günkü düzeniyle korunur. Ahırda ve samanlıkta dağ çiftçiliğinin araçları sergilenir. Müze, kayak ve lüks otellerden önceki Kitzbühel'in nasıl yaşadığını gösterir.","tip":"Müze yalnız yaz sezonunda belirli günlerde açıktır, gitmeden Kitzbühel Tourismus'tan açılış günlerini sor. Kasabadan yürüyerek yaklaşık 30 dakikada varırsın, yol hafif yokuştur.","ph":"Ahşap evin cephesini ve çiçekli balkonlarını çekersin.","s":"bauernhausmuseum-hinterobernau"},{"id":"aquarena","n":"Aquarena Kitzbühel","it":"Aquarena · Hallenbad · Sauna · Klostergasse 2","t":["aile","gizli"],"la":47.44489,"lo":12.38913,"h":2,"tk":"gise","p":"≈ 10–15 € · KitzCard'la bazı aylarda yüzde 50 indirim","best":"Yağmurlu ya da çok soğuk bir gün","acik":"Aquarena, Eski Şehir'in hemen yanındaki kapalı yüzme havuzu ve saunadır. İçeride yüzme havuzu, çocuk havuzu, kaydırak ve sauna bölümü vardır. Kötü havada ya da kayaktan sonra dinlenmek için kasabanın en kolay seçeneğidir.","tip":"KitzCard'ın varsa mayıs, haziran, eylül ve ekimde günlük bilette yüzde 50 indirim alırsın. Saunalar Avusturya'da genellikle çıplak kullanılır ve bazı günler kadınlara ayrılır, kuralları girişte sor.","ph":"Havuzun içinde fotoğraf çekme, başkalarının görüntüsü kare içine girer.","s":"aquarena-kitzbuhel"},{"id":"wildpark","n":"Wildpark Aurach","it":"Wildpark Tirol · Aurach bei Kitzbühel","t":["aile","doga"],"la":47.41319,"lo":12.45451,"h":2.5,"tk":"gise","p":"14 € · 6–16 yaş 8 € · 5 yaş altı ücretsiz","url":"https://www.wildpark-tirol.at","best":"Öğleden sonra 14:30, besleme saatinde","acik":"Wildpark Aurach, Kitzbühel'in güneydoğusunda, yaklaşık 1.100 metre yükseklikte bir dağ yamacına kurulmuş bir yaban hayatı parkıdır. Ormanlık ve çayırlık alanlarda kızıl geyikler, alageyikler, muflonlar, cüce keçiler ve başka hayvanlar geniş çitlerin içinde yaşar. Yamaçtaki patikalardan hayvanları yakından görür, aynı anda Kitzbüheler Alpen'in manzarasını izlersin.","tip":"Park yıl boyu çarşamba – pazar 10:00 – 17:00 arasında açıktır, pazartesi ve salı kapalıdır. Her gün 14:30'da girişe iki dakika uzaklıktaki besleme alanında geyikler, muflonlar ve cüce keçiler beslenir. Çiftleşme döneminde, eylül ortasından kasım ortasına kadar besleme güvenlik nedeniyle yapılmaz. Patikalar yokuşludur ama çocuk arabasıyla gezilir. Araçla Kitzbühel'den yaklaşık 15 dakikadır, kasabadan bazı günler servis düzenlenir.","ph":"Geyikleri ve muflonları arkadaki dağlarla birlikte çekersin.","s":"wildpark-aurach"},{"id":"hintersteiner","n":"Hintersteiner See ve Wilder Kaiser","it":"Hintersteiner See · Scheffau am Wilden Kaiser · Wilder Kaiser","t":["doga","foto","gizli"],"la":47.54103,"lo":12.21439,"h":3,"tk":"free","p":"Göl ücretsiz · otopark ücretli","best":"Rüzgârsız bir sabah","acik":"Wilder Kaiser, Kitzbühel'in kuzeybatısında birden yükselen sarp kireçtaşı kayalıklarından oluşan bir dağ sırasıdır ve Kuzey Kireçtaşı Alpleri'nin en gösterişli dağlarından biri sayılır. Sıranın batı ucundaki Hintersteiner See, Wilder Kaiser'ın kayalıklarının dibinde, berrak ve yeşil sulu bir dağ gölüdür. Rüzgârsız bir sabahta kayalıkların yansıması gölün yüzeyinde görünür. Gölün çevresinde ormanlık bir yol dolaşır, yazın kıyısında yüzülür.","tip":"Göl Kitzbühel'den araçla yaklaşık 40 – 45 dakikadır, toplu taşımayla aktarmalı gidersin. Gölün çevresini yürümek yaklaşık bir buçuk saat sürer. Yolda Ellmau ve Going gibi Wilder Kaiser'ın eteğindeki köylerden geçersin.","ph":"Gölün kıyısından Wilder Kaiser'ın kayalıklarını ve sudaki yansımasını çekersin.","s":"hintersteiner-see-ve-wilder-kaiser"},{"id":"stjohann","n":"St. Johann in Tirol","it":"St. Johann in Tirol · Dekanatspfarrkirche Mariä Himmelfahrt · Speckbacherstraße","t":["mahalle","tarihi","foto"],"la":47.52241,"lo":12.42868,"h":1.5,"tk":"free","p":"Ücretsiz","best":"Öğleden sonra","acik":"St. Johann in Tirol, Kitzbühel'in kuzeyinde, Wilder Kaiser'ın doğu eteğinde bir pazar kasabasıdır. Merkezde cepheleri resimlerle süslü evler ve iki kuleli barok bölge kilisesi durur. Kasaba Kitzbühel'den daha sakin ve uygun fiyatlıdır, çevresindeki geniş vadi yürüyüşe ve bisiklete elverişlidir. Kışın Kitzbüheler Horn'un arka yamacındaki kayak alanı ve kayaklı koşu parkurlarıyla bilinir.","tip":"Kitzbühel'den trenle yaklaşık 10 dakikadır. Kasabada kalırsan Kitzbühel'e trenle kolayca gidip gelirsin, konaklama genellikle daha ucuzdur.","ph":"Kilisenin iki kulesini resimli cepheli evlerle birlikte çekersin.","s":"st-johann-in-tirol"}];
+var PLACES=[{"id":"altstadt","n":"Eski Şehir (Vorderstadt ve Hinterstadt)","it":"Vorderstadt · Hinterstadt · Jochberger Tor · Rathaus","t":["tarihi","meydan","moda","foto"],"la":47.44721,"lo":12.39061,"h":1.5,"tk":"free","p":"Ücretsiz","best":"Sabah ya da akşamüstü","acik":"Kitzbühel, 1271'de Bavyera Dükü II. Ludwig'den kent hakları aldı ve 1504'e kadar Bavyera'ya bağlı kaldı, sonra Tirol'e geçti. 15. ve 16. yüzyılda çevredeki gümüş ve bakır madenleri kasabayı zenginleştirdi. Eski Şehir iki paralel caddeden oluşur. Vorderstadt'ta renkli cepheli, sivri çatılı ve tahta saçaklı evler sıralanır, Hinterstadt eski sur duvarının iç tarafını izler. Kasabanın eski kapılarından bugün yalnız Jochberger Tor ayakta kalır. Caddelerde lüks moda dükkânları, kafeler ve otellerin yanında yüzyıllık gasthaus'lar durur.","tip":"Eski Şehir araç trafiğine büyük ölçüde kapalıdır, rahatça yürürsün. Kitzbühel Tourismus haftada birkaç gün ücretsiz şehir turu düzenler, konuk kartın (KitzCard) varsa kayıt gerekmez. Pazar günü dükkânlar kapalıdır.","ph":"Vorderstadt'ın renkli cephelerini caddenin ucundan, arkadaki dağlarla birlikte çekersin.","s":"eski-sehir-vorderstadt-ve-hinterstadt","f":1},{"id":"pfarrkirche","n":"Stadtpfarrkirche St. Andreas ve Liebfrauenkirche","it":"Stadtpfarrkirche zum Hl. Andreas · Liebfrauenkirche · Friedhof","t":["dini","tarihi","foto"],"la":47.44806,"lo":12.38931,"h":0.7,"tk":"free","p":"Ücretsiz · bağış","best":"Öğleden önce","acik":"Kasabanın kuzey ucundaki küçük tepede yan yana iki kilise durur. Büyük olan St. Andreas Kilisesi 15. yüzyılda gotik üslupta yapıldı, içi 17. ve 18. yüzyılda barok süslemelerle yenilendi. Yanındaki Liebfrauenkirche iki katlı küçük bir gotik kilisedir ve kulesinde kasabanın büyük çanları asılıdır. İki kiliseyi kasabanın eski mezarlığı çevreler.","tip":"Kiliseler ayin saatlerinde gezilmez, sessiz ol. Mezarlığın kenarından Eski Şehir'in çatıları ve Kitzbüheler Horn görünür.","ph":"Mezarlığın duvarından Eski Şehir'in çatılarını ve Horn'u çekersin.","s":"stadtpfarrkirche-st-andreas-ve-liebfrauenkirche","f":1},{"id":"katharinen","n":"Katharinenkirche","it":"Katharinenkirche · Glockenspiel","t":["dini","tarihi","gizli"],"la":47.44616,"lo":12.39112,"h":0.3,"tk":"free","p":"Ücretsiz","best":"Öğle saatinde, çan çalarken","acik":"Eski Şehir'in ortasındaki Katharinenkirche, 14. yüzyılın ikinci yarısında yapılan küçük bir gotik kilisedir. Kulesindeki çan takımı (Glockenspiel) günün belirli saatlerinde ezgi çalar. Kilisede iki dünya savaşında ölen Kitzbühellileri anan bir anıt bulunduğu anlatılır.","tip":"Kilise küçük olduğu için birkaç dakikada gezilir. Çan takımının çalma saatlerini kilisenin önündeki tabeladan öğrenirsin.","ph":"Kilisenin kulesini Vorderstadt'ın renkli evleriyle birlikte çekersin.","s":"katharinenkirche","f":1},{"id":"museum","n":"Museum Kitzbühel (Alfons Walde Koleksiyonu)","it":"Museum Kitzbühel · Sammlung Alfons Walde · Hinterstadt 32","t":["muze","tarihi","sanat"],"la":47.44556,"lo":12.3914,"h":1.5,"tk":"gise","p":"9 € · 18 yaş altı ücretsiz","url":"https://www.museum-kitzbuehel.at","best":"Yağmurlu bir gün","acik":"Kasaba müzesi, Hinterstadt'ta eski sur duvarına yaslanan tarihi bir binadadır. Alt katlarda kasabanın tarih öncesi bakır madenciliğinden orta çağ ticaretine kadar geçmişi anlatılır. Bir bölüm kayak tarihine ayrılmıştır. Franz Reisch 1893'te Kitzbüheler Horn'dan kayakla inen ilk kişi olarak anılır, Toni Sailer 1956 Cortina d'Ampezzo Kış Olimpiyatları'nda üç altın madalya kazandı. Üst katlarda Kitzbühelli ressam Alfons Walde'nin (1891 – 1958) karlı dağ köylerini ve kayakçıları parlak renklerle gösteren tabloları sergilenir. Walde'nin resimleri Kitzbühel'in bugünkü imajını büyük ölçüde şekillendirdi.","tip":"Saatler mevsime göre değişir. 25 Ekim – 20 Kasım 2026 arasında müze yalnız randevulu gruplara açıktır. 21 Kasım 2026 – 27 Mart 2027 arasında salı – pazar 14:00 – 18:00, cumartesi 10:00 – 18:00 açıktır, pazartesi kapalıdır. 2026 yazında 19 Temmuz – 13 Eylül arasında her gün 10:00 – 17:00, perşembe 20:00'ye kadar açıktı, ilkbahar ve sonbaharda yalnız salı – cuma öğleden önce ve cumartesi açılır. Hearonymus uygulamasında ücretsiz sesli rehberi vardır. Bileti Kitzbühel Tourismus'un internet dükkânından önceden de alabilirsin.","ph":"Müzenin içinde fotoğraf kuralını girişte sor.","s":"museum-kitzbuhel-alfons-walde-koleksiyonu","f":1},{"id":"hahnenkamm","n":"Hahnenkamm ve Hahnenkammbahn","it":"Hahnenkammbahn · Hahnenkamm · Bergstation · Ehrenbachhöhe","t":["doga","foto","tarihi"],"la":47.42379,"lo":12.36492,"h":3,"tk":"gise","p":"KitzSki yaz yürüyüş bileti 1 gün 50 € · 15–17 yaş 37,50 € · 6–14 yaş 25 €","url":"https://www.kitzski.at","best":"Açık bir günde, öğleden önce","acik":"Hahnenkamm, Kitzbühel'in güneybatısında yükselen ve kasabanın adını dünyaya duyuran dağdır. Eski Şehir'in hemen kenarından kalkan Hahnenkammbahn, ilk kez 1928'de açıldı ve Avusturya'nın ilk büyük yolcu teleferiklerinden biri olarak anılır. Bugünkü kabinli teleferik seni yaklaşık 1.700 metreye çıkarır. Tepeden Kitzbüheler Horn, Wilder Kaiser'ın kayalık sırtı ve açık havada Hohe Tauern'in karlı zirveleri görünür. Yazın tepeden çok sayıda işaretli yürüyüş yolu başlar, kışın burası KitzSki kayak alanının merkezidir.","tip":"Yaz sezonunda teleferik genellikle mayıs sonundan ekim ortasına kadar çalışır, kışın kayak sezonunda yeniden açılır. KitzCard'ın varsa mayıs, haziran, eylül ve ekimde açık yaz teleferiklerinde günde bir gidiş dönüş ücretsizdir. Tepede hava vadiden çok daha serindir, yazın da ceket al.","ph":"Bergstation'ın terasından Kitzbühel'i ve Kitzbüheler Horn'u çekersin.","s":"hahnenkamm-ve-hahnenkammbahn","f":1},{"id":"streif","n":"Streif ve Mausefalle","it":"Streif · Starthaus · Mausefalle · Steilhang · Zielschuss","t":["foto","tarihi","doga"],"la":47.4278,"lo":12.37023,"h":2.5,"tk":"free","p":"Patika ücretsiz · iniş için teleferik bileti","best":"Yazın, kuru bir günde","acik":"Streif, Hahnenkamm'ın tepesinden kasabanın kenarına inen ve dünyanın en zor kayak inişi parkurlarından biri sayılan pisttir. Parkur yaklaşık 3,3 kilometre uzunluğundadır. Başlangıçtan kısa süre sonra gelen Mausefalle (fare kapanı) bölümünde eğim yüzde 85'e varır ve kayakçılar burada havaya sıçrayarak onlarca metre uçar. Hahnenkamm yarışları 1931'den beri yapılır ve her ocak on binlerce seyirciyi kasabaya çeker. Yarışçılar bitiş çizgisine saatte 140 kilometreyi aşan hızlarla gelir.","tip":"Yazın Streif'in parkurunu bilgi tabelalarıyla işaretlenmiş bir patikadan yürüyerek inebilirsin. Hahnenkammbahn'la çık, başlangıç kulübesinden aşağı in. Mausefalle'nin dikliğini yürürken ancak hissedersin, sağlam ayakkabı giy ve ıslak çimde dikkatli ol. Bütün parkuru inmek birkaç saat sürer ve dizleri yorar.","ph":"Mausefalle'nin üstünden aşağıdaki dikliği ve Kitzbühel'i çekersin.","s":"streif-ve-mausefalle","f":1},{"id":"kitzski","n":"KitzSki kayak alanı","it":"KitzSki · Hahnenkamm · Pengelstein · Jochberg · Pass Thurn · Resterhöhe","t":["doga","foto"],"la":47.41891,"lo":12.35887,"h":6,"tk":"gise","p":"Kayak günlük kartı ≈ 83 € (2026/27 yüksek sezon)","url":"https://www.kitzski.at","best":"Ocak sonundan mart ortasına","acik":"KitzSki, Kitzbühel, Kirchberg, Jochberg ve Pass Thurn'u birbirine bağlayan, Alplerin en tanınmış kayak alanlarından biridir. Pistlerin çoğu orta zorluktadır, ormanlık yamaçlar ve geniş sırtlar arasından iner. Hahnenkamm ve Kitzbüheler Horn kasabanın iki yanındaki ayrı kayak dağlarıdır. Güneydeki Resterhöhe ve Pass Thurn daha yüksektir, karı daha uzun tutar ve Hohe Tauern'in zirvelerine bakar.","tip":"Sezon yüksekteki pistlerde çoğu yıl ekimde açılır, bütün alan aralıktan nisana kadar çalışır. Açılış tarihlerini ve kar durumunu resmî sitede kontrol et. Kayak kartıyla kayak otobüsleri ücretsizdir. Hahnenkamm yarış haftasında Streif ve çevresindeki bazı pistler kapanır.","ph":"Ehrenbachhöhe'den Wilder Kaiser'a ve vadiye bakan pistleri çekersin.","s":"kitzski-kayak-alani","f":1},{"id":"dreis","n":"3S-Bahn (Pengelstein – Wurzhöhe)","it":"3S Umlaufbahn · Pengelstein · Wurzhöhe · Saukaser","t":["doga","foto","gizli"],"la":47.38,"lo":12.367,"h":1,"tk":"gise","p":"KitzSki yaz yürüyüş biletiyle ya da kayak kartıyla","url":"https://www.kitzski.at","best":"Açık bir günde","acik":"3S-Bahn, 2004'te açılan ve KitzSki'nin iki yakasını, Kirchberg ve Kitzbühel tarafındaki Pengelstein'ı Jochberg tarafındaki Wurzhöhe'ye bağlayan üç halatlı bir teleferiktir. Kabinler Saukasergraben vadisinin üstünden geçer, vadinin ortasında yerden yaklaşık 400 metre yükseklikte süzülür. Bu yükseklik onu dünyanın yere en uzak teleferiklerinden biri yapar. Yolculuk birkaç dakika sürer ama aşağıdaki ormanlık vadi ve uzaktaki zirveler unutulmaz bir manzara verir.","tip":"Teleferik kışın kayak alanının bir parçasıdır, yazın da belirli dönemlerde çalışır. Yaz çalışma günlerini KitzSki'nin tarifesinden kontrol et. Pengelstein'a Hahnenkamm'dan yürüyerek ya da teleferiklerle varırsın.","ph":"Kabinin camından aşağıdaki derin vadiyi çekersin.","s":"3s-bahn-pengelstein-wurzhohe","f":1},{"id":"horn","n":"Kitzbüheler Horn","it":"Kitzbüheler Horn · Hornbahn · Horngipfelbahn · Gipfelhaus · Alpenhaus","t":["doga","foto"],"la":47.47612,"lo":12.42979,"h":3,"tk":"gise","p":"KitzSki yaz yürüyüş biletiyle · tek sefer ve gidiş dönüş bileti de var","url":"https://www.kitzski.at","best":"Gün doğumu ya da açık bir öğleden önce","acik":"Kitzbüheler Horn, kasabanın doğusunda yükselen ve 1.996 metreye varan tek başına bir dağdır. Konumu sayesinde tepesinden dört yöne açık bir manzara görünür. Güneyde Hohe Tauern'in buzullu zirveleri, Großglockner ve Großvenediger, kuzeybatıda Wilder Kaiser'ın kayalık duvarları, aşağıda Kitzbühel ve Schwarzsee uzanır. Zirvenin yanında bir yayın kulesi ve bir dağ evi durur. Kasabadan kalkan Hornbahn ve üstteki Horngipfelbahn seni zirveye çıkarır. Dağın yamacından bisikletçiler arasında ünlü, dik bir paralı dağ yolu da Alpenhaus'a kadar tırmanır.","tip":"Horn teleferikleri 2026'da yaz sezonunda 23 Mayıs – 11 Ekim arasında çalıştı, kışın kayak sezonunda yeniden açılır. Zirveden Alpenhaus'a ve Alpenblumengarten'a hafif inişli bir yolla yürüyebilirsin. Hahnenkamm'dan daha az kalabalıktır, sakin bir manzara için burayı seç.","ph":"Zirveden Hohe Tauern'in karlı zirvelerini ve aşağıdaki Kitzbühel'i çekersin.","s":"kitzbuheler-horn","f":1},{"id":"alpenblumen","n":"Alpenblumengarten Kitzbüheler Horn","it":"Alpenblumengarten · Alpenblumenweg · Alpenhaus","t":["doga","foto","gizli"],"la":47.4685,"lo":12.4302,"h":1,"tk":"oner","p":"Bahçe ücretsiz · teleferik bileti ayrı","best":"Haziran sonundan temmuz sonuna, çiçekler açarken","acik":"Kitzbüheler Horn'un yamacında, yaklaşık 1.900 metre yükseklikte kurulan Alpenblumengarten, Alplerin yüzlerce yabani çiçek türünü bir arada gösteren bir dağ bahçesidir. Kayaların ve küçük göletlerin arasından geçen patikalar boyunca dağ gülleri, edelvayslar ve çan çiçekleri gibi bitkiler adlarını taşıyan tabelalarla sergilenir. Bahçeden Alpenhaus'a inen yaklaşık iki kilometrelik yol, yaklaşık bir saatlik kolay bir yürüyüştür.","tip":"Çiçekler yalnız yazın, kar eridikten sonra açar, en renkli dönem haziran sonu ile temmuzdur. Hangi çiçeklerin açtığını Hornbahn'ın alt istasyonunda sorabilirsin. Bitkileri koparma, bahçe korunan bir alandır.","ph":"Çiçeklerin arkasında Hohe Tauern'in zirvelerini çekersin.","s":"alpenblumengarten-kitzbuheler-horn","f":1},{"id":"schwarzsee","n":"Schwarzsee","it":"Schwarzsee · Städtisches Freibad Schwarzsee · Seebichl","t":["doga","foto"],"la":47.45771,"lo":12.3697,"h":2,"tk":"gise","p":"Göl çevresi ücretsiz · belediye yüzme alanı ≈ 5 €","best":"Akşamüstü, Wilder Kaiser'a ışık vururken","acik":"Schwarzsee, Kitzbühel'in kuzeybatısında, sazlıklar ve çayırlarla çevrili küçük bir turbalık gölüdür. Turbalık suyu koyu renkli gösterir ve gölün adı (Kara Göl) buradan gelir. Bu tür sığ göller yazın hızla ısındığı için Schwarzsee Tirol'ün en sıcak yüzme göllerinden biri olarak anılır. Gölün çevresinde düz bir yürüyüş yolu dolaşır, kuzey kıyısından Wilder Kaiser'ın kayalık sırtı görünür. Kışın göl donar ve üstünde kayak yürüyüşü yolları açılır.","tip":"Belediyenin yüzme alanı 2026'da 31 Mayıs – 6 Eylül arasında her gün 09:00 – 18:00 açıktı, KitzCard'la 1 € indirim alırsın. Göle Kitzbühel'den yürüyerek yaklaşık 30 dakikada ya da trenle Kitzbühel Schwarzsee durağına inerek gidersin. Göl çevresindeki yol çocuk arabasına uygundur.","ph":"Gölün kuzey kıyısından Wilder Kaiser'ın sudaki yansımasını çekersin.","s":"schwarzsee","f":1},{"id":"bauernhaus","n":"Bauernhausmuseum Hinterobernau","it":"Bauernhausmuseum Hinterobernau · Römerweg","t":["muze","tarihi","gizli"],"la":47.46398,"lo":12.39172,"h":1,"tk":"gise","p":"≈ 6–8 € · KitzCard'la yüzde 25 indirim","best":"Yazın öğleden sonra","acik":"Bauernhausmuseum Hinterobernau, Kitzbühel'in kuzeyindeki yamaçta, yüzyıllar öncesinden kalma eski bir Tirol çiftlik evidir. Evin ahşap odalarında köylülerin mutfağı, yatak odaları, aletleri ve kıyafetleri ilk günkü düzeniyle korunur. Ahırda ve samanlıkta dağ çiftçiliğinin araçları sergilenir. Müze, kayak ve lüks otellerden önceki Kitzbühel'in nasıl yaşadığını gösterir.","tip":"Müze yalnız yaz sezonunda belirli günlerde açıktır, gitmeden Kitzbühel Tourismus'tan açılış günlerini sor. Kasabadan yürüyerek yaklaşık 30 dakikada varırsın, yol hafif yokuştur.","ph":"Ahşap evin cephesini ve çiçekli balkonlarını çekersin.","s":"bauernhausmuseum-hinterobernau","f":1},{"id":"aquarena","n":"Aquarena Kitzbühel","it":"Aquarena · Hallenbad · Sauna · Klostergasse 2","t":["aile","gizli"],"la":47.44489,"lo":12.38913,"h":2,"tk":"gise","p":"≈ 10–15 € · KitzCard'la bazı aylarda yüzde 50 indirim","best":"Yağmurlu ya da çok soğuk bir gün","acik":"Aquarena, Eski Şehir'in hemen yanındaki kapalı yüzme havuzu ve saunadır. İçeride yüzme havuzu, çocuk havuzu, kaydırak ve sauna bölümü vardır. Kötü havada ya da kayaktan sonra dinlenmek için kasabanın en kolay seçeneğidir.","tip":"KitzCard'ın varsa mayıs, haziran, eylül ve ekimde günlük bilette yüzde 50 indirim alırsın. Saunalar Avusturya'da genellikle çıplak kullanılır ve bazı günler kadınlara ayrılır, kuralları girişte sor.","ph":"Havuzun içinde fotoğraf çekme, başkalarının görüntüsü kare içine girer.","s":"aquarena-kitzbuhel","f":1},{"id":"wildpark","n":"Wildpark Aurach","it":"Wildpark Tirol · Aurach bei Kitzbühel","t":["aile","doga"],"la":47.41319,"lo":12.45451,"h":2.5,"tk":"gise","p":"14 € · 6–16 yaş 8 € · 5 yaş altı ücretsiz","url":"https://www.wildpark-tirol.at","best":"Öğleden sonra 14:30, besleme saatinde","acik":"Wildpark Aurach, Kitzbühel'in güneydoğusunda, yaklaşık 1.100 metre yükseklikte bir dağ yamacına kurulmuş bir yaban hayatı parkıdır. Ormanlık ve çayırlık alanlarda kızıl geyikler, alageyikler, muflonlar, cüce keçiler ve başka hayvanlar geniş çitlerin içinde yaşar. Yamaçtaki patikalardan hayvanları yakından görür, aynı anda Kitzbüheler Alpen'in manzarasını izlersin.","tip":"Park yıl boyu çarşamba – pazar 10:00 – 17:00 arasında açıktır, pazartesi ve salı kapalıdır. Her gün 14:30'da girişe iki dakika uzaklıktaki besleme alanında geyikler, muflonlar ve cüce keçiler beslenir. Çiftleşme döneminde, eylül ortasından kasım ortasına kadar besleme güvenlik nedeniyle yapılmaz. Patikalar yokuşludur ama çocuk arabasıyla gezilir. Araçla Kitzbühel'den yaklaşık 15 dakikadır, kasabadan bazı günler servis düzenlenir.","ph":"Geyikleri ve muflonları arkadaki dağlarla birlikte çekersin.","s":"wildpark-aurach","f":1},{"id":"hintersteiner","n":"Hintersteiner See ve Wilder Kaiser","it":"Hintersteiner See · Scheffau am Wilden Kaiser · Wilder Kaiser","t":["doga","foto","gizli"],"la":47.54103,"lo":12.21439,"h":3,"tk":"free","p":"Göl ücretsiz · otopark ücretli","best":"Rüzgârsız bir sabah","acik":"Wilder Kaiser, Kitzbühel'in kuzeybatısında birden yükselen sarp kireçtaşı kayalıklarından oluşan bir dağ sırasıdır ve Kuzey Kireçtaşı Alpleri'nin en gösterişli dağlarından biri sayılır. Sıranın batı ucundaki Hintersteiner See, Wilder Kaiser'ın kayalıklarının dibinde, berrak ve yeşil sulu bir dağ gölüdür. Rüzgârsız bir sabahta kayalıkların yansıması gölün yüzeyinde görünür. Gölün çevresinde ormanlık bir yol dolaşır, yazın kıyısında yüzülür.","tip":"Göl Kitzbühel'den araçla yaklaşık 40 – 45 dakikadır, toplu taşımayla aktarmalı gidersin. Gölün çevresini yürümek yaklaşık bir buçuk saat sürer. Yolda Ellmau ve Going gibi Wilder Kaiser'ın eteğindeki köylerden geçersin.","ph":"Gölün kıyısından Wilder Kaiser'ın kayalıklarını ve sudaki yansımasını çekersin.","s":"hintersteiner-see-ve-wilder-kaiser","f":1},{"id":"stjohann","n":"St. Johann in Tirol","it":"St. Johann in Tirol · Dekanatspfarrkirche Mariä Himmelfahrt · Speckbacherstraße","t":["mahalle","tarihi","foto"],"la":47.52241,"lo":12.42868,"h":1.5,"tk":"free","p":"Ücretsiz","best":"Öğleden sonra","acik":"St. Johann in Tirol, Kitzbühel'in kuzeyinde, Wilder Kaiser'ın doğu eteğinde bir pazar kasabasıdır. Merkezde cepheleri resimlerle süslü evler ve iki kuleli barok bölge kilisesi durur. Kasaba Kitzbühel'den daha sakin ve uygun fiyatlıdır, çevresindeki geniş vadi yürüyüşe ve bisiklete elverişlidir. Kışın Kitzbüheler Horn'un arka yamacındaki kayak alanı ve kayaklı koşu parkurlarıyla bilinir.","tip":"Kitzbühel'den trenle yaklaşık 10 dakikadır. Kasabada kalırsan Kitzbühel'e trenle kolayca gidip gelirsin, konaklama genellikle daha ucuzdur.","ph":"Kilisenin iki kulesini resimli cepheli evlerle birlikte çekersin.","s":"st-johann-in-tirol","f":1}];
 var AREAS=[{"id":"altstadt","n":"Kitzbühel merkezi","la":47.4465,"lo":12.3915,"q":"Kitzbühel, Tirol","tags":["lux","butik","cift"],"price":"≈ 200–500 €","fr":"Teleferiklere, restoranlara ve gece hayatına yürüyerek gitmek isteyenler","plus":["Hahnenkammbahn ve Hornbahn kapıda","Restoran, kafe ve dükkân seçeneği bol"],"minus":["Kışın ve yarış haftasında fiyatlar çok yüksek","Yüksek sezonda odalar aylar önce dolar"],"metro":"Yürüme · tren · şehir otobüsü"},{"id":"kirchberg","n":"Kirchberg in Tirol","la":47.44759,"lo":12.31445,"q":"Kirchberg in Tirol","tags":["aile","butce","grup"],"price":"≈ 120–260 €","fr":"Kayak alanına doğrudan çıkmak, daha uygun kalmak isteyenler","plus":["KitzSki'ye kendi teleferikleriyle bağlı","Kitzbühel'den daha uygun"],"minus":["Eski Şehir'in atmosferi yok","Kitzbühel'e tren ya da otobüsle gidilir"],"metro":"Tren · kayak otobüsü"},{"id":"stjohann","n":"St. Johann in Tirol","la":47.52241,"lo":12.42868,"q":"St. Johann in Tirol","tags":["butce","aile","solo"],"price":"≈ 100–220 €","fr":"Bütçesini korumak, bölgeyi trenle gezmek isteyenler","plus":["Kitzbühel'e trenle 10 dakika","Kendi pazar kasabası havası ve dükkânları"],"minus":["Hahnenkamm'a aktarmalı","Kitzbühel'in gece hayatına uzak"],"metro":"Tren · otobüs"},{"id":"reith","n":"Reith bei Kitzbühel ve Schwarzsee","la":47.47601,"lo":12.34224,"q":"Reith bei Kitzbühel","tags":["cift","aile","butik"],"price":"≈ 140–320 €","fr":"Göl kenarında ya da çayırların arasında sakin kalmak isteyenler","plus":["Schwarzsee ve yürüyüş yolları kapıda","Wilder Kaiser manzaralı sakin bir köy"],"minus":["Araçsız ulaşım daha zor","Akşam yemeği seçeneği az"],"metro":"Otobüs · tren (Schwarzsee durağı)"}];
 var MONTHS=[{"m":"Ocak","hi":1,"lo":-8,"rain":10,"crowd":5,"price":5,"wear":"Kalın mont, atkı, eldiven, kaymaz bot","note":"Kayak sezonunun doruğudur. Hahnenkamm yarış haftası kasabayı doldurur, o hafta oda bulmak çok zordur."},{"m":"Şubat","hi":3,"lo":-7,"rain":9,"crowd":5,"price":5,"wear":"Kalın mont, kaymaz bot","note":"Kar en güvenilir dönemindedir, Avrupa'daki okul tatilleri yüzünden pistler kalabalıktır."},{"m":"Mart","hi":8,"lo":-3,"rain":11,"crowd":4,"price":4,"wear":"Mont, güneş gözlüğü","note":"Güneşli ve uzun kayak günleri. Vadide kar erimeye başlar, yüksek pistler açık kalır."},{"m":"Nisan","hi":12,"lo":1,"rain":12,"crowd":2,"price":3,"wear":"Mont, katmanlı kıyafet","note":"Kayak sezonu ay ortasında biter, kasaba bir süre sakinleşir. Bazı oteller ve restoranlar kapanır."},{"m":"Mayıs","hi":17,"lo":6,"rain":15,"crowd":2,"price":2,"wear":"Hafif mont, yağmurluk","note":"Yaz teleferikleri ay sonunda açılır. KitzCard'la teleferiklere günde bir kez ücretsiz binilir."},{"m":"Haziran","hi":20,"lo":9,"rain":17,"crowd":3,"price":3,"wear":"İnce kıyafet, yağmurluk","note":"Dağ çayırları çiçek açar, Alpenblumengarten'ın en renkli dönemi başlar. Öğleden sonra sağanak sıktır."},{"m":"Temmuz","hi":22,"lo":11,"rain":17,"crowd":4,"price":4,"wear":"İnce kıyafet, dağ için ceket","note":"Yüzme ve yürüyüş zamanıdır. Ay sonunda ATP tenis turnuvası kasabayı doldurur."},{"m":"Ağustos","hi":22,"lo":11,"rain":16,"crowd":4,"price":4,"wear":"İnce kıyafet, yağmurluk","note":"Yazın en kalabalık dönemi. Schwarzsee'de yüzme ve dağ evlerinde öğle yemeği."},{"m":"Eylül","hi":18,"lo":7,"rain":12,"crowd":3,"price":3,"wear":"Hafif ceket, katmanlı kıyafet","note":"Hava yürüyüş için en güzel dönemindedir. Köylerde sürülerin yayladan inişi kutlanır."},{"m":"Ekim","hi":13,"lo":3,"rain":10,"crowd":2,"price":2,"wear":"Mont, katmanlı kıyafet","note":"Ormanlar sarıya döner, yaz teleferikleri ay ortasında kapanır. Yüksek pistlerde kayak sezonu açılabilir."},{"m":"Kasım","hi":6,"lo":-2,"rain":11,"crowd":1,"price":2,"wear":"Kalın mont, şemsiye","note":"Sezon arasıdır, birçok restoran ve dağ evi kapalıdır. Ay sonunda Advent pazarı kurulur."},{"m":"Aralık","hi":1,"lo":-6,"rain":11,"crowd":4,"price":5,"wear":"Kalın mont, eldiven, bere","note":"Kayak sezonu bütün alanda başlar, Eski Şehir Advent ışıklarıyla süslenir. Noel ve yılbaşı haftaları çok pahalıdır."}];
 var EVENTS=[[0,"18 – 24 Ocak 2027 (yarışlar 22 – 24 Ocak)","87. Hahnenkamm Yarışları","Streif'te dünya kupası süper G ve iniş yarışları, Ganslern'de slalom yapılır. Kasaba bir hafta boyunca on binlerce seyirciyle dolar. Biletler yalnız ön satışta satılır, yerinde bilet satışı yoktur.","SPOR"],[0,"Ocak (2027 tarihi henüz açıklanmadı)","Snow Polo World Cup","Kitzbühel'in karla kaplı çayırlarında atlı polo maçları oynanır.","SPOR"],[5,"Haziran başı (2027 tarihi henüz açıklanmadı)","Kitzbüheler Alpenrallye","Klasik otomobiller Alplerin dağ yollarında birkaç gün süren bir rallide yarışır, araçlar Eski Şehir'de sergilenir.","ŞENLİK"],[6,"Temmuz sonu (2027 tarihi henüz açıklanmadı)","Kitzbühel ATP tenis turnuvası","Toprak kortta oynanan ATP turnuvası, kasabanın tenis stadında bir hafta sürer.","SPOR"],[10,"Kasım sonu – aralık","Kitzbüheler Advent","Eski Şehir'de Advent pazarı kurulur, tahta kulübelerde sıcak şarap, el işleri ve yöresel yiyecekler satılır. Tarihleri Kitzbühel Tourismus'un sitesinde kontrol et.","PAZAR"]];
@@ -1321,7 +1315,7 @@ var BUDGET={"eko":{"konak":120,"yemek":45,"ulasim":12,"giris":30,"vergi":3},"ort
 var HATLAR=[];
 var SU=[];
 var PARKS=[];
-var VISA={"bordo":{"s1":"Avusturya · Schengen","s2":"Vize gerekli","s3":"C tipi","h":"Bordo pasaportla Schengen vizesi gerekiyor.","b":"Kısa süreli (C tipi) Schengen vizesi, 180 günde 90 güne kadar kalmana izin verir ve bütün Schengen ülkelerinde geçerlidir. Başvuru adımları, belgeler ve ücretler Avusturya vize rehberinde.","pts":["Başvuru: en erken 6 ay, en geç 15 gün önce","Karar: genelde 15 gün","Ücret: 90 € + başvuru merkezinin hizmet bedeli"],"proc":false,"mrz":"TUR"},"yesil":{"s1":"Avusturya · Schengen","s2":"Vizesiz","s3":"90 gün / 180 gün","h":"Yeşil (hususi) pasaportla vize gerekmez.","b":"Hususi pasaport sahipleri Schengen bölgesine vizesiz girer. Yine de 180 günde 90 gün kuralı ve sınırdaki biyometrik kayıt geçerli.","pts":["Pasaportun son 10 yılda verilmiş ve dönüşten sonra 3 ay geçerli olmalı","Sınırda dönüş bileti ve konaklama sorulabilir","Seyahat sigortası zorunlu değil ama şiddetle önerilir"],"proc":false,"mrz":"TUR"},"gri":{"s1":"Avusturya · Schengen","s2":"Vizesiz","s3":"90 gün / 180 gün","h":"Gri (hizmet) pasaportla vize gerekmez.","b":"Hizmet pasaportu sahipleri Schengen bölgesine vizesiz girer. Görev seyahatinde kurum yazısını yanında taşı. Durumu seyahatten önce konsolosluktan teyit et.","pts":["180 günde en fazla 90 gün","Sınırda seyahat amacı sorulabilir","Biyometrik giriş kaydı (EES) yapılır"],"proc":false,"mrz":"TUR"},"siyah":{"s1":"Avusturya · Schengen","s2":"Vizesiz","s3":"Diplomatik","h":"Diplomatik pasaportla vize gerekmez.","b":"Diplomatik pasaport sahipleri vizesiz girer. Görevli olarak gidiyorsan ayrıca akreditasyon kuralları uygulanır.","pts":["180 günde en fazla 90 gün","Görev seyahatinde nota ve akreditasyon","Biyometrik giriş kaydı (EES) yapılır"],"proc":false,"mrz":"TUR"},"EU":{"s1":"Avusturya · AB","s2":"Vize yok","s3":"Kimlik kartı yeterli","h":"AB vatandaşı olarak vize gerekmez.","b":"Geçerli kimlik kartı ya da pasaportla serbestçe girersin. Üç aya kadar kalmak için hiçbir işlem gerekmez, daha uzun kalacaksan oturma kaydı yaptırman gerekir. Avrupa Sağlık Sigortası Kartını (EHIC) yanına al.","pts":["Kimlik kartı ya da pasaport yeterli","EES kaydı AB vatandaşlarına uygulanmaz","Çifte vatandaşsan AB belgenle gir"],"proc":false,"mrz":"EUE"},"AZ":{"s1":"Dosya hazırlanıyor","s2":"Yakında","s3":"Azerbaycan pasaportu","h":"Azerbaycan pasaportu için dosya hazırlanıyor.","b":"Şimdilik vize bilgisi yalnızca Türkiye ve AB vatandaşları için hazır. Her uyruğun kendi vize sayfası hazırlanıyor.","pts":["Azerbaycan vatandaşları Schengen vizesine tabidir","Başvuru merkezi ve belge listesi hazırlanıyor"],"proc":false,"mrz":"AZE"},"XX":{"s1":"Dosya hazırlanıyor","s2":"Yakında","s3":"Diğer uyruklar","h":"Bu uyruk için dosya hazırlanıyor.","b":"Şimdilik vize bilgisi yalnızca Türkiye ve AB vatandaşları için hazır. Her uyruğun kendi vize sayfası hazırlanıyor.","pts":[],"proc":false,"mrz":"XXX"}};
+var VISA={"bordo":{"s1":"Avusturya","s2":"Schengen vizesi gerekir","s3":"Turistik seyahat","h":"Schengen vizesi gerekir","b":"Türkiye’nin bordo (umuma mahsus) pasaportuyla kısa turistik ziyaret için kısa süreli Schengen vizesi gerekir.","pts":["Birden çok Schengen ülkesine gideceksen başvurunu ana varış ülkesine yap. Turistik bir rotada ülkelerde eşit süre kalacaksan ilk giriş ülkesinin yetkili temsilciliğine başvur.","Kalış sınırı, vizenin izin verdiği süre ve giriş sayısı içinde, Schengen bölgesinde herhangi bir 180 günde en fazla 90 gündür.","Bir Schengen ülkesinden geçerli oturum iznin veya uzun süreli vizen varsa diğer Schengen ülkelerine kısa ziyaret koşullarını ayrıca kontrol et."],"proc":false,"mrz":"TUR"},"yesil":{"s1":"Avusturya","s2":"Vizesiz · 90/180 gün","s3":"Turistik seyahat","h":"Vizesiz · 90/180 gün","b":"Bu pasaportla 180 günlük dönemde 90 güne kadar vizesiz kalabilirsin.","pts":[],"proc":false,"mrz":"TUR"},"gri":{"s1":"Avusturya","s2":"Vizesiz · 90/180 gün","s3":"Turistik seyahat","h":"Vizesiz · 90/180 gün","b":"Bu pasaportla 180 günlük dönemde 90 güne kadar vizesiz kalabilirsin.","pts":[],"proc":false,"mrz":"TUR"},"siyah":{"s1":"Avusturya","s2":"Vizesiz · 90/180 gün","s3":"Turistik seyahat","h":"Vizesiz · 90/180 gün","b":"Bu pasaportla 180 günlük dönemde 90 güne kadar vizesiz kalabilirsin.","pts":[],"proc":false,"mrz":"TUR"},"EU":{"s1":"Avusturya","s2":"Giriş koşullarına bak","s3":"Turistik seyahat","h":"Pasaport türüne göre koşullar","b":"Güncel koşulları vize rehberindeki resmî kaynaktan kontrol et.","pts":[],"proc":false,"mrz":"EUE"},"GB":{"s1":"Avusturya","s2":"Vizesiz · 90/180 gün","s3":"Turistik seyahat","h":"Vizesiz · 90/180 gün","b":"British citizen pasaportuyla turistik ziyaretlerde herhangi bir 180 günde en fazla 90 gün vizesiz kalabilirsin. Sınır, Schengen ülkelerindeki kısa ziyaretlerin toplamına uygulanır.","pts":["Schengen’e girdiğin gün pasaportunun verilişinin üzerinden 10 yıldan az geçmiş olmalı. Pasaport, bölgeden ayrılacağın tarihten sonra en az üç ay geçerli olmalı.","Ayrı bir seyahat izni uygulamasının seyahat tarihindeki durumunu Avrupa Birliği’nin resmî sayfasından kontrol et."],"proc":false,"mrz":"GBR"},"AZ":{"s1":"Avusturya","s2":"Giriş koşullarına bak","s3":"Turistik seyahat","h":"Pasaport türüne göre koşullar","b":"Güncel koşulları vize rehberindeki resmî kaynaktan kontrol et.","pts":[],"proc":false,"mrz":"AZE"},"XX":{"s1":"Avusturya","s2":"Giriş koşullarına bak","s3":"Turistik seyahat","h":"Pasaport türüne göre koşullar","b":"Güncel koşulları vize rehberindeki resmî kaynaktan kontrol et.","pts":[],"proc":false,"mrz":"XXX"},"US":{"s1":"Avusturya","s2":"Vizesiz · 90/180 gün","s3":"Turistik seyahat","h":"Vizesiz · 90/180 gün","b":"ABD pasaportuyla kısa turistik ziyaret için Schengen vizesi gerekmez. Herhangi bir 180 günlük dönemde en fazla 90 gün kalabilirsin. Süre, Schengen ülkelerindeki kısa ziyaretlerin toplamıdır.","pts":["Pasaportun Schengen’e girişte son 10 yıl içinde verilmiş olmalı ve bölgeden ayrılacağın tarihten sonra en az üç ay geçerli olmalı.","Avrupa Seyahat Bilgi ve Yetkilendirme Sistemi’nin seyahat tarihindeki durumunu Avrupa Birliği’nin resmî sayfasından kontrol et."],"proc":false,"mrz":"US"},"CA":{"s1":"Avusturya","s2":"Vizesiz · 90/180 gün","s3":"Turistik seyahat","h":"Vizesiz · 90/180 gün","b":"Kanada pasaportuyla kısa turistik gezi için Schengen vizesi gerekmez. Schengen ülkelerindeki kısa kalışların toplamı herhangi bir 180 günde 90 günü aşmamalı.","pts":[],"proc":false,"mrz":"CA"},"DE":{"s1":"Avusturya","s2":"Vizesiz · AB vatandaşı","s3":"Turistik seyahat","h":"Vizesiz · AB vatandaşı","b":"Almanya pasaportuyla veya seyahate uygun ulusal kimlik kartıyla giriş yapabilirsin. Uzun kalış için yerel kayıt kuralları uygulanabilir.","pts":[],"proc":false,"mrz":"DE"},"AT":{"s1":"Avusturya","s2":"Vatandaş girişi","s3":"Turistik seyahat","h":"Vatandaş girişi","b":"Avusturya pasaportuyla ülkene vatandaş olarak giriş yaparsın. Geçerli pasaportunu yanında taşı.","pts":[],"proc":false,"mrz":"AT"},"BE":{"s1":"Avusturya","s2":"Vizesiz · AB vatandaşı","s3":"Turistik seyahat","h":"Vizesiz · AB vatandaşı","b":"Belçika pasaportuyla veya seyahate uygun ulusal kimlik kartıyla giriş yapabilirsin. Uzun kalış için yerel kayıt kuralları uygulanabilir.","pts":[],"proc":false,"mrz":"BE"},"BG":{"s1":"Avusturya","s2":"Vizesiz · AB vatandaşı","s3":"Turistik seyahat","h":"Vizesiz · AB vatandaşı","b":"Bulgaristan pasaportuyla veya seyahate uygun ulusal kimlik kartıyla giriş yapabilirsin. Uzun kalış için yerel kayıt kuralları uygulanabilir.","pts":[],"proc":false,"mrz":"BG"},"CZ":{"s1":"Avusturya","s2":"Vizesiz · AB vatandaşı","s3":"Turistik seyahat","h":"Vizesiz · AB vatandaşı","b":"Çekya pasaportuyla veya seyahate uygun ulusal kimlik kartıyla giriş yapabilirsin. Uzun kalış için yerel kayıt kuralları uygulanabilir.","pts":[],"proc":false,"mrz":"CZ"},"DK":{"s1":"Avusturya","s2":"Vizesiz · AB vatandaşı","s3":"Turistik seyahat","h":"Vizesiz · AB vatandaşı","b":"Danimarka pasaportuyla veya seyahate uygun ulusal kimlik kartıyla giriş yapabilirsin. Uzun kalış için yerel kayıt kuralları uygulanabilir.","pts":[],"proc":false,"mrz":"DK"},"EE":{"s1":"Avusturya","s2":"Vizesiz · AB vatandaşı","s3":"Turistik seyahat","h":"Vizesiz · AB vatandaşı","b":"Estonya pasaportuyla veya seyahate uygun ulusal kimlik kartıyla giriş yapabilirsin. Uzun kalış için yerel kayıt kuralları uygulanabilir.","pts":[],"proc":false,"mrz":"EE"},"FI":{"s1":"Avusturya","s2":"Vizesiz · AB vatandaşı","s3":"Turistik seyahat","h":"Vizesiz · AB vatandaşı","b":"Finlandiya pasaportuyla veya seyahate uygun ulusal kimlik kartıyla giriş yapabilirsin. Uzun kalış için yerel kayıt kuralları uygulanabilir.","pts":[],"proc":false,"mrz":"FI"},"FR":{"s1":"Avusturya","s2":"Vizesiz · AB vatandaşı","s3":"Turistik seyahat","h":"Vizesiz · AB vatandaşı","b":"Fransa pasaportuyla veya seyahate uygun ulusal kimlik kartıyla giriş yapabilirsin. Uzun kalış için yerel kayıt kuralları uygulanabilir.","pts":[],"proc":false,"mrz":"FR"},"HR":{"s1":"Avusturya","s2":"Vizesiz · AB vatandaşı","s3":"Turistik seyahat","h":"Vizesiz · AB vatandaşı","b":"Hırvatistan pasaportuyla veya seyahate uygun ulusal kimlik kartıyla giriş yapabilirsin. Uzun kalış için yerel kayıt kuralları uygulanabilir.","pts":[],"proc":false,"mrz":"HR"},"NL":{"s1":"Avusturya","s2":"Vizesiz · AB vatandaşı","s3":"Turistik seyahat","h":"Vizesiz · AB vatandaşı","b":"Hollanda pasaportuyla veya seyahate uygun ulusal kimlik kartıyla giriş yapabilirsin. Uzun kalış için yerel kayıt kuralları uygulanabilir.","pts":[],"proc":false,"mrz":"NL"},"IE":{"s1":"Avusturya","s2":"Vizesiz · AB vatandaşı","s3":"Turistik seyahat","h":"Vizesiz · AB vatandaşı","b":"İrlanda pasaportuyla veya seyahate uygun ulusal kimlik kartıyla giriş yapabilirsin. Uzun kalış için yerel kayıt kuralları uygulanabilir.","pts":[],"proc":false,"mrz":"IE"},"ES":{"s1":"Avusturya","s2":"Vizesiz · AB vatandaşı","s3":"Turistik seyahat","h":"Vizesiz · AB vatandaşı","b":"İspanya pasaportuyla veya seyahate uygun ulusal kimlik kartıyla giriş yapabilirsin. Uzun kalış için yerel kayıt kuralları uygulanabilir.","pts":[],"proc":false,"mrz":"ES"},"SE":{"s1":"Avusturya","s2":"Vizesiz · AB vatandaşı","s3":"Turistik seyahat","h":"Vizesiz · AB vatandaşı","b":"İsveç pasaportuyla veya seyahate uygun ulusal kimlik kartıyla giriş yapabilirsin. Uzun kalış için yerel kayıt kuralları uygulanabilir.","pts":[],"proc":false,"mrz":"SE"},"IT":{"s1":"Avusturya","s2":"Vizesiz · AB vatandaşı","s3":"Turistik seyahat","h":"Vizesiz · AB vatandaşı","b":"İtalya vatandaşı olarak geçerli İtalya pasaportuyla veya seyahate uygun ulusal kimlik kartınla giriş yapabilirsin. Uzun süreli yaşam veya çalışma için yerel kayıt koşullarını kontrol et.","pts":[],"proc":false,"mrz":"IT"},"CY":{"s1":"Avusturya","s2":"Vizesiz · AB vatandaşı","s3":"Turistik seyahat","h":"Vizesiz · AB vatandaşı","b":"Kıbrıs Cumhuriyeti pasaportuyla veya seyahate uygun ulusal kimlik kartıyla giriş yapabilirsin. Uzun kalış için yerel kayıt kuralları uygulanabilir.","pts":[],"proc":false,"mrz":"CY"},"LV":{"s1":"Avusturya","s2":"Vizesiz · AB vatandaşı","s3":"Turistik seyahat","h":"Vizesiz · AB vatandaşı","b":"Letonya pasaportuyla veya seyahate uygun ulusal kimlik kartıyla giriş yapabilirsin. Uzun kalış için yerel kayıt kuralları uygulanabilir.","pts":[],"proc":false,"mrz":"LV"},"LT":{"s1":"Avusturya","s2":"Vizesiz · AB vatandaşı","s3":"Turistik seyahat","h":"Vizesiz · AB vatandaşı","b":"Litvanya pasaportuyla veya seyahate uygun ulusal kimlik kartıyla giriş yapabilirsin. Uzun kalış için yerel kayıt kuralları uygulanabilir.","pts":[],"proc":false,"mrz":"LT"},"LU":{"s1":"Avusturya","s2":"Vizesiz · AB vatandaşı","s3":"Turistik seyahat","h":"Vizesiz · AB vatandaşı","b":"Lüksemburg pasaportuyla veya seyahate uygun ulusal kimlik kartıyla giriş yapabilirsin. Uzun kalış için yerel kayıt kuralları uygulanabilir.","pts":[],"proc":false,"mrz":"LU"},"HU":{"s1":"Avusturya","s2":"Vizesiz · AB vatandaşı","s3":"Turistik seyahat","h":"Vizesiz · AB vatandaşı","b":"Macaristan pasaportuyla veya seyahate uygun ulusal kimlik kartıyla giriş yapabilirsin. Uzun kalış için yerel kayıt kuralları uygulanabilir.","pts":[],"proc":false,"mrz":"HU"},"MT":{"s1":"Avusturya","s2":"Vizesiz · AB vatandaşı","s3":"Turistik seyahat","h":"Vizesiz · AB vatandaşı","b":"Malta pasaportuyla veya seyahate uygun ulusal kimlik kartıyla giriş yapabilirsin. Uzun kalış için yerel kayıt kuralları uygulanabilir.","pts":[],"proc":false,"mrz":"MT"},"PL":{"s1":"Avusturya","s2":"Vizesiz · AB vatandaşı","s3":"Turistik seyahat","h":"Vizesiz · AB vatandaşı","b":"Polonya pasaportuyla veya seyahate uygun ulusal kimlik kartıyla giriş yapabilirsin. Uzun kalış için yerel kayıt kuralları uygulanabilir.","pts":[],"proc":false,"mrz":"PL"},"PT":{"s1":"Avusturya","s2":"Vizesiz · AB vatandaşı","s3":"Turistik seyahat","h":"Vizesiz · AB vatandaşı","b":"Portekiz pasaportuyla veya seyahate uygun ulusal kimlik kartıyla giriş yapabilirsin. Uzun kalış için yerel kayıt kuralları uygulanabilir.","pts":[],"proc":false,"mrz":"PT"},"RO":{"s1":"Avusturya","s2":"Vizesiz · AB vatandaşı","s3":"Turistik seyahat","h":"Vizesiz · AB vatandaşı","b":"Romanya pasaportuyla veya seyahate uygun ulusal kimlik kartıyla giriş yapabilirsin. Uzun kalış için yerel kayıt kuralları uygulanabilir.","pts":[],"proc":false,"mrz":"RO"},"SK":{"s1":"Avusturya","s2":"Vizesiz · AB vatandaşı","s3":"Turistik seyahat","h":"Vizesiz · AB vatandaşı","b":"Slovakya pasaportuyla veya seyahate uygun ulusal kimlik kartıyla giriş yapabilirsin. Uzun kalış için yerel kayıt kuralları uygulanabilir.","pts":[],"proc":false,"mrz":"SK"},"SI":{"s1":"Avusturya","s2":"Vizesiz · AB vatandaşı","s3":"Turistik seyahat","h":"Vizesiz · AB vatandaşı","b":"Slovenya pasaportuyla veya seyahate uygun ulusal kimlik kartıyla giriş yapabilirsin. Uzun kalış için yerel kayıt kuralları uygulanabilir.","pts":[],"proc":false,"mrz":"SI"},"GR":{"s1":"Avusturya","s2":"Vizesiz · AB vatandaşı","s3":"Turistik seyahat","h":"Vizesiz · AB vatandaşı","b":"Yunanistan pasaportuyla veya seyahate uygun ulusal kimlik kartıyla giriş yapabilirsin. Uzun kalış için yerel kayıt kuralları uygulanabilir.","pts":[],"proc":false,"mrz":"GR"},"AL":{"s1":"Avusturya","s2":"Biyometrik pasaportla vizesiz · 90/180 gün","s3":"Turistik seyahat","h":"Biyometrik pasaportla vizesiz · 90/180 gün","b":"Arnavutluk tarafından verilen biyometrik pasaportla kısa turistik gezi için Schengen vizesi gerekmez. Schengen ülkelerindeki kısa kalışların toplamı herhangi bir 180 günde 90 günü aşmamalı.","pts":["Biyometrik olmayan bir pasaport kullanıyorsan vize gerekip gerekmediğini yetkili temsilcilikten kontrol et."],"proc":false,"mrz":"AL"},"BA":{"s1":"Avusturya","s2":"Biyometrik pasaportla vizesiz · 90/180 gün","s3":"Turistik seyahat","h":"Biyometrik pasaportla vizesiz · 90/180 gün","b":"Bosna-Hersek tarafından verilen biyometrik pasaportla kısa turistik gezi için Schengen vizesi gerekmez. Schengen ülkelerindeki kısa kalışların toplamı herhangi bir 180 günde 90 günü aşmamalı.","pts":["Biyometrik olmayan bir pasaport kullanıyorsan vize gerekip gerekmediğini yetkili temsilcilikten kontrol et."],"proc":false,"mrz":"BA"},"ME":{"s1":"Avusturya","s2":"Biyometrik pasaportla vizesiz · 90/180 gün","s3":"Turistik seyahat","h":"Biyometrik pasaportla vizesiz · 90/180 gün","b":"Karadağ tarafından verilen biyometrik pasaportla kısa turistik gezi için Schengen vizesi gerekmez. Schengen ülkelerindeki kısa kalışların toplamı herhangi bir 180 günde 90 günü aşmamalı.","pts":["Biyometrik olmayan bir pasaport kullanıyorsan vize gerekip gerekmediğini yetkili temsilcilikten kontrol et."],"proc":false,"mrz":"ME"},"XK":{"s1":"Avusturya","s2":"Biyometrik pasaportla vizesiz · 90/180 gün","s3":"Turistik seyahat","h":"Biyometrik pasaportla vizesiz · 90/180 gün","b":"Kosova tarafından verilen biyometrik pasaportla kısa turistik gezi için Schengen vizesi gerekmez. Schengen ülkelerindeki kısa kalışların toplamı herhangi bir 180 günde 90 günü aşmamalı.","pts":["Biyometrik olmayan bir pasaport kullanıyorsan vize gerekip gerekmediğini yetkili temsilcilikten kontrol et."],"proc":false,"mrz":"XK"},"MK":{"s1":"Avusturya","s2":"Biyometrik pasaportla vizesiz · 90/180 gün","s3":"Turistik seyahat","h":"Biyometrik pasaportla vizesiz · 90/180 gün","b":"Kuzey Makedonya tarafından verilen biyometrik pasaportla kısa turistik gezi için Schengen vizesi gerekmez. Schengen ülkelerindeki kısa kalışların toplamı herhangi bir 180 günde 90 günü aşmamalı.","pts":["Biyometrik olmayan bir pasaport kullanıyorsan vize gerekip gerekmediğini yetkili temsilcilikten kontrol et."],"proc":false,"mrz":"MK"},"RS":{"s1":"Avusturya","s2":"Biyometrik pasaportla vizesiz · 90/180 gün","s3":"Turistik seyahat","h":"Biyometrik pasaportla vizesiz · 90/180 gün","b":"Sırbistan tarafından verilen biyometrik pasaportla kısa turistik gezi için Schengen vizesi gerekmez. Schengen ülkelerindeki kısa kalışların toplamı herhangi bir 180 günde 90 günü aşmamalı.","pts":["Biyometrik olmayan bir pasaport kullanıyorsan vize gerekip gerekmediğini yetkili temsilcilikten kontrol et."],"proc":false,"mrz":"RS"}};
 var DOCS={"common":[],"calisan":[],"isveren":[],"ogrenci":[],"emekli":[]};
 var DOCT={};
 var SPOR="";
@@ -1341,8 +1335,14 @@ function togglePlan(id){var i=S.plan.indexOf(id);if(i>-1){S.plan.splice(i,1);S.v
 /* ============ BİÇİMLEME ============ */
 function fmtMin(m){m=Math.round(m);if(m<60)return m+" dk";var h=Math.floor(m/60),r=m%60;return r?h+" sa "+r+" dk":h+" sa";}
 function fmtH(h){return fmtMin(h*60);}
-function dec(n,d){return n.toFixed(d==null?1:d).replace(".",",");}
-function fmtDays(d){return d<=0.5?"yarım gün":dec(d,d%1?1:0)+" gün";}
+var englishPlan=document.documentElement.lang==="en";
+var italianPlan=document.documentElement.lang==="it";
+function dec(n,d){var value=n.toFixed(d==null?1:d);return englishPlan?value:value.replace(".",",");}
+function dayLabel(day){return englishPlan||italianPlan?"Day "+day:day+". gün";}
+function dayUnit(days){return englishPlan||italianPlan?(Number(days)===1?" day":" days"):" gün";}
+function placeUnit(places){return englishPlan||italianPlan?(places===1?" place":" places"):" yer";}
+function dayDuration(days){return days+dayUnit(days);}
+function fmtDays(d){return d<=0.5?"yarım gün":dayDuration(dec(d,d%1?1:0));}
 function eur(n){return Math.round(n).toLocaleString("tr-TR")+" €";}
 
 /* ============ COĞRAFYA VE SÜRE HESABI ============ */
@@ -1467,8 +1467,8 @@ function drawRotaMap(st){
   var it=st.n?st.it:[],bA=areaById[S.base]&&!areaById[S.base].far?areaById[S.base]:areaById[C.us],mapDays=[];
   it.forEach(function(d,i){if(d.some(function(x){return !x.p.far;}))mapDays.push(i);});
   if(mapDays.indexOf(rFocus)<0)rFocus=-1;
-  var chips=mapDays.length>1?'<div class="rchips" role="group" aria-label="Haritada gün seç"><button class="rchip" type="button" data-rday="-1" aria-pressed="'+(rFocus<0)+'">Tüm günler</button>'+mapDays.map(function(i){return '<button class="rchip" type="button" data-rday="'+i+'" aria-pressed="'+(rFocus===i)+'" style="--c:'+DAYV[i%4]+';--on-c:'+DAYON[i%4]+'"><i></i>'+(i+1)+'. gün</button>';}).join("")+'</div>':"";
-  var leg='<ul class="rleg">'+it.map(function(d,i){var far=d.every(function(x){return x.p.far;});return '<li style="--c:'+DAYV[i%4]+'"><span class="sw'+(far?" far":"")+'"></span>'+(i+1)+'. gün'+(far?': '+esc(d.map(function(x){return shortN(x.p);}).join(", "))+' (şehir dışı, haritada yok)':' · '+d.length+' yer')+'</li>';}).join("")+'<li><span class="hs"></span>Otelin: '+esc(bA.n)+'</li><li><span class="mt"></span>'+esc(C.toplu.harita.charAt(0).toLocaleUpperCase("tr")+C.toplu.harita.slice(1))+'</li></ul>';
+  var chips=mapDays.length>1?'<div class="rchips" role="group" aria-label="Haritada gün seç"><button class="rchip" type="button" data-rday="-1" aria-pressed="'+(rFocus<0)+'">Tüm günler</button>'+mapDays.map(function(i){return '<button class="rchip" type="button" data-rday="'+i+'" aria-pressed="'+(rFocus===i)+'" style="--c:'+DAYV[i%4]+';--on-c:'+DAYON[i%4]+'"><i></i>'+dayLabel(i+1)+'</button>';}).join("")+'</div>':"";
+  var leg='<ul class="rleg">'+it.map(function(d,i){var far=d.every(function(x){return x.p.far;});return '<li style="--c:'+DAYV[i%4]+'"><span class="sw'+(far?" far":"")+'"></span>'+dayLabel(i+1)+(far?': '+esc(d.map(function(x){return shortN(x.p);}).join(", "))+' (şehir dışı, haritada yok)':' · '+d.length+' yer')+'</li>';}).join("")+'<li><span class="hs"></span>Otelin: '+esc(bA.n)+'</li><li><span class="mt"></span>'+esc(C.toplu.harita.charAt(0).toLocaleUpperCase("tr")+C.toplu.harita.slice(1))+'</li></ul>';
   $("#rmapBox").innerHTML='<div class="rmapw">'+chips+routeMap({base:bA,route:it,focus:rFocus,visited:vis,label:st.n?"Rotanın haritası. Numaralar ziyaret sırasını, renkler günleri gösterir.":"Rota haritası"})+leg+'</div>';
 }
 function rHl(e,on){var t=e.target.closest&&e.target.closest("[data-pid]");if(!t)return;var id=t.getAttribute("data-pid");$$('#rdays [data-pid="'+id+'"],#rmapBox [data-pid="'+id+'"]').forEach(function(g){g.classList.toggle("hl",on);});}
@@ -1491,51 +1491,98 @@ var VW=[0,-61,900,562.5],VE=[386,112,170,106.25],curVB=VE.slice(),zoomed=true;
 function setVB(v){curVB=v;var w=$("#world");if(w)w.setAttribute("viewBox",v.map(function(n){return n.toFixed(2);}).join(" "));}
 function animVB(to,ms){var from=curVB.slice();if(reduce){setVB(to);return;}var t0=performance.now();function f(t){var k=Math.min(1,(t-t0)/ms),e=k<0.5?4*k*k*k:1-Math.pow(-2*k+2,3)/2;setVB(from.map(function(a,i){return a+(to[i]-a)*e;}));if(k<1)requestAnimationFrame(f);}requestAnimationFrame(f);}
 function mapFb(){var f=$("#mapFallback");f.textContent="Harita yüklenemedi. Gideceğin şehri varış alanından seçebilirsin.";f.hidden=false;}
-function renderWorld(){
+var planTercih=$("[data-plan-tercih]");
+var planDili=document.documentElement.lang;
+var planYerel=planDili==="en"||planDili==="it";
+function planKalkis(){return planTercih||planYerel ? window.seyyahTercih?.kalkisSehri() : {id:"istanbul",ad:"İstanbul",ulke:"TR",la:41.01,lo:28.97};}
+function planRotaYaz(){
+  var c=planKalkis();
+  $("#mapCap").textContent=c ? c.ad+" → "+C.ad+(c.id==="istanbul" ? " · uçuş "+C.ucus : "") : C.ad+(planTercih ? " · kalkış şehrini seyahat tercihlerinden seçebilirsin." : "");
+  $("#world").setAttribute("aria-label",c&&Number.isFinite(c.la) ? c.ad+" ile "+C.ad+" arasındaki uçuş çizgisi" : "Dünya haritasında "+C.ad);
+}
+function renderWorld(guncelle){
   var W=window.__WORLD,svg=$("#world");
   if(!W||!W.paths){mapFb();$("#mapToggle").hidden=true;return;}
   var ins=W.insets[0],bb=ins.bbox,Rr=6381372,c=(W.projection&&W.projection.centralMeridian)||11.5,dg=Math.PI/180;
   function proj(lat,lng){var x=Rr*(lng-c)*dg,y=-Rr*Math.log(Math.tan((45+0.4*lat)*dg))/0.8;return [(x-bb[0].x)/(bb[1].x-bb[0].x)*ins.width+(ins.left||0),(y-bb[0].y)/(bb[1].y-bb[0].y)*ins.height+(ins.top||0)];}
-  var s="";Object.keys(W.paths).forEach(function(code){var p=W.paths[code];s+='<path class="cty'+(code==="AT"?" it":"")+(code==="TR"?" tr":"")+'" data-c="'+code+'" data-n="'+esc(TRN[code]||p.name)+'" d="'+p.path+'"/>';});
-  var a=proj(41.01,28.97),b=proj(C.la,C.lo),mx=(a[0]+b[0])/2,my=Math.min(a[1],b[1])-12;
-  s+='<path class="arc" id="arc" d="M'+a[0].toFixed(2)+","+a[1].toFixed(2)+" Q"+mx.toFixed(2)+","+my.toFixed(2)+" "+b[0].toFixed(2)+","+b[1].toFixed(2)+'"/>';
-  s+='<circle class="cdot" cx="'+a[0].toFixed(2)+'" cy="'+a[1].toFixed(2)+'" r="1.3"/><circle class="cdot rm" cx="'+b[0].toFixed(2)+'" cy="'+b[1].toFixed(2)+'" r="1.6"/>';
-  s+='<text class="clab" x="'+(a[0]+2).toFixed(2)+'" y="'+(a[1]+4.2).toFixed(2)+'">İSTANBUL</text><text class="clab" x="'+(b[0]-2.5).toFixed(2)+'" y="'+(b[1]+5).toFixed(2)+'" text-anchor="end">'+esc(C.ad.toLocaleUpperCase("tr"))+'</text>';
+  var kalkis=planKalkis(), b=proj(C.la,C.lo), s="";
+  Object.keys(W.paths).forEach(function(code){var p=W.paths[code];s+='<path class="cty'+(code==="AT"?" it":"")+(kalkis&&code===kalkis.ulke?" tr":"")+'" data-c="'+code+'" data-n="'+esc(TRN[code]||p.name)+'" d="'+p.path+'"/>';});
+  if(kalkis&&Number.isFinite(kalkis.la)){
+    var a=proj(kalkis.la,kalkis.lo),mx=(a[0]+b[0])/2,my=Math.min(a[1],b[1])-12;
+    s+='<path class="arc" id="arc" d="M'+a[0].toFixed(2)+","+a[1].toFixed(2)+" Q"+mx.toFixed(2)+","+my.toFixed(2)+" "+b[0].toFixed(2)+","+b[1].toFixed(2)+'"/>';
+    s+='<circle class="cdot" cx="'+a[0].toFixed(2)+'" cy="'+a[1].toFixed(2)+'" r="1.3"/><text class="clab" x="'+(a[0]+2).toFixed(2)+'" y="'+(a[1]+4.2).toFixed(2)+'">'+esc(kalkis.ad.toLocaleUpperCase("tr"))+'</text>';
+  }
+  s+='<circle class="cdot rm" cx="'+b[0].toFixed(2)+'" cy="'+b[1].toFixed(2)+'" r="1.6"/><text class="clab" x="'+(b[0]-2.5).toFixed(2)+'" y="'+(b[1]+5).toFixed(2)+'" text-anchor="end">'+esc(C.ad.toLocaleUpperCase("tr"))+'</text>';
   svg.innerHTML=s;
+  if(planTercih||planYerel)planRotaYaz();
+  if(guncelle)return;
   if(!reduce){zoomed=false;setVB(VW);svg.classList.remove("z");$("#mapToggle").textContent=C.ek.ya+" yakınlaş";setTimeout(function(){zoomTo(true);},700);}else{svg.classList.add("z");}
 }
 function zoomTo(z){zoomed=z;animVB(z?VE:VW,1500);var svg=$("#world");if(z)setTimeout(function(){svg.classList.add("z");},900);else svg.classList.remove("z");$("#mapToggle").textContent=z?"Dünyayı gör":C.ek.ya+" yakınlaş";}
 
 /* ============ PASAPORT KİŞİSELLEŞTİRME ============ */
 function visaKey(){var n=$("#nat").value;return n==="TR"?$("#ptype").value:n;}
+function planKaynak(href){
+  var source=document.documentElement.dataset.trPath;
+  return new URL(href,source?new URL(source,location.origin):location.href).href;
+}
+function planBaglanti(href){var local=window.seyyahLocalizedLink||window.seyyahEnglishLink;return local?local(href).href:href;}
+function planVize(href){
+  var source=planKaynak(href);
+  return planBaglanti(window.seyyahTercih?window.seyyahTercih.vizeYolu(source,$("#nat").value,$("#ptype").value):source);
+}
 function applyPassport(anim){
   var n=$("#nat").value;$("#ptype").disabled=n!=="TR";
   var v=VISA[visaKey()],st=$("#stamp");
+  if(window.seyyahTercih){
+    $("#ptype").closest(".pf").hidden=n!=="TR";
+    $("#nat").closest(".pf").classList.toggle("pf-wide",n!=="TR");
+    var href=planVize("../../vize/");
+    $$("[data-plan-vize]").forEach(function(link){link.href=href;});
+    if(planTercih)$("#planVizeDurum").textContent=v.h;
+  }
   st.innerHTML='<span class="s1">'+v.s1+'</span><span class="s2">'+v.s2+'</span><span class="s3">'+v.s3+'</span>';
   if(anim&&!reduce){st.classList.remove("thump");void st.offsetWidth;st.classList.add("thump");}
   $("#visaPanel").innerHTML='<div class="stamp"><span class="s1">'+v.s1+'</span><span class="s2">'+v.s2+'</span><span class="s3">'+v.s3+'</span></div><div><h3>'+v.h+'</h3><p>'+v.b+'</p>'+(v.pts.length?'<ul class="ticks">'+v.pts.map(function(x){return "<li>"+x+"</li>";}).join("")+'</ul>':"")+'</div>';
-  $("#visaProc").hidden=!v.proc;
+  $("#visaProc").hidden=!v.proc||(window.seyyahTercih&&window.seyyahTercih.oku().ikamet!=="TR");
 }
 
 /* ============ KEŞFET ============ */
 var cat="tarihi";
 function placeRow(p){
   var on=inPlan(p.id);
-  var ft=p.f?"url(/seyyah-site/varlik/img/kitzbuhel/y-"+p.id+"-k.jpg)":"url(/seyyah-site/varlik/img/kitzbuhel/"+(CIMG[p.t[0]]||"hero")+".jpg)";
+  var ft=p.f?"url(https://foto.roadislife.com/kitzbuhel/y-"+p.id+"-k.jpg)":"url(https://foto.roadislife.com/kitzbuhel/"+(CIMG[p.t[0]]||"hero")+".jpg)";
   return '<li class="pl"><a class="pl-ft" href="../'+p.s+'/" style="background-image:'+ft+'" aria-hidden="true" tabindex="-1"></a><div><h4><a href="../'+p.s+'/">'+esc(p.n)+'</a></h4><span class="it">'+esc(p.it)+'</span>'+(p.acik?'<p class="ac" id="ac-'+p.id+'">'+esc(p.acik)+'</p><button class="dev" type="button" data-dev="ac-'+p.id+'" aria-expanded="false">Devamını oku</button>':"")+'<p class="ph"><b>İPUCU</b>'+esc(p.tip)+'</p>'+(p.ph&&cat==="foto"?'<p class="ph"><b>KARE</b>'+esc(p.ph)+'</p>':"")+'</div>'+
   '<dl class="meta"><dt>Süre</dt><dd>'+fmtH(p.h)+'</dd><dt>Bilet</dt><dd><span class="tk tk-'+p.tk+'">'+TK[p.tk]+'</span> '+esc(p.p)+'</dd><dt>En iyi</dt><dd>'+esc(p.best)+'</dd></dl>'+
   '<div><button class="add" type="button" data-add="'+p.id+'" aria-pressed="'+on+'">'+(on?"Rotanda ✓":"+ Rotama ekle")+'</button></div></li>';
 }
+function biletBtn(p){
+  if(p.ara)return '<a class="btn" href="'+p.ara[1]+'" target="_blank" rel="noopener sponsored">Bilet al ↗</a><small class="muted"> Komisyonlu bağlantı ('+esc(p.ara[0])+')</small>';
+  if(p.url)return '<a class="btn" href="'+p.url+'" target="_blank" rel="noopener">'+(p.tk==="etkinlik"?"Program ve ziyaret bilgisi":"Bilet al")+' ↗</a>';
+  return '<span class="muted">Gişede</span>';
+}
+function renderSepet(){
+  var el=$("#sepet");if(!el)return;
+  var ord={sart:0,oner:1,gise:2,etkinlik:3};
+  var rows=S.plan.map(function(id){return byId[id];}).filter(function(p){return p&&p.tk!=="free";}).sort(function(a,b){return ord[a.tk]-ord[b.tk];});
+  if(!rows.length){el.innerHTML="";return;}
+  var sart=rows.filter(function(p){return p.tk==="sart";});
+  el.innerHTML='<div class="sub"><h3>Sepetim: bilet düğmeleri</h3>'+(sart.length?'<p class="sub-lead"><b>Önce bunları al:</b> '+sart.map(function(p){return esc(p.n);}).join(", ")+' için rezervasyon şart. Gişede aynı gün bilet çoğu zaman kalmıyor, günler önceden al.</p>':'<p class="sub-lead">Rotandaki yerlerin bilet bağlantıları tek yerde.</p>')+'<div class="tbl"><table><thead><tr><th>Yer</th><th>Durum</th><th>Ücret</th><th></th></tr></thead><tbody>'+rows.map(function(p){return '<tr><td><b>'+esc(p.n)+'</b></td><td><span class="tk tk-'+p.tk+'">'+TK[p.tk]+'</span></td><td>'+esc(p.p)+'</td><td>'+biletBtn(p)+'</td></tr>';}).join("")+'</tbody></table></div></div>';
+}
+function biletHtml(){
+    var ord={sart:0,oner:1,gise:2};
+    var rows=PLACES.filter(function(p){return p.tk!=="free";}).sort(function(a,b){return ord[a.tk]-ord[b.tk];});
+    return '<p class="catsum">Hangi yer için önceden bilet almalısın? <b>'+rows.filter(function(p){return p.tk==="sart";}).length+' yerde rezervasyon şart.</b></p><div class="tbl"><table><thead><tr><th>Yer</th><th>Durum</th><th>Ücret</th><th>Süre</th><th>Resmi bilet</th><th></th></tr></thead><tbody>'+
+      rows.map(function(p){var on=inPlan(p.id);return '<tr><td><b>'+esc(p.n)+'</b></td><td><span class="tk tk-'+p.tk+'">'+TK[p.tk]+'</span><br><small class="muted">'+TKNOT[p.tk]+'</small></td><td>'+esc(p.p)+'</td><td>'+fmtH(p.h)+'</td><td>'+biletBtn(p)+'</td><td><button class="add" type="button" data-add="'+p.id+'" aria-pressed="'+on+'">'+(on?"✓":"+")+'</button></td></tr>';}).join("")+'</tbody></table></div><p class="note">Ücretler yaklaşık, gitmeden resmi siteden kontrol et. Biletleri yalnızca tabloda bağlantısı verilen sitelerden al. Komisyonlu olanlar etiketlidir, başka aracı sitelerde aynı bilet daha pahalıya satılabiliyor.</p>';
+}
+function renderBilet(){var b=$("#biletTbl");if(b)b.innerHTML=biletHtml();}
 function renderKesfet(){
-  $("#catTabs").innerHTML=CATS.map(function(c){return '<button class="ctile" type="button" role="tab" data-cat="'+c[0]+'" aria-selected="'+(c[0]===cat)+'" style="--img:url(/seyyah-site/varlik/img/kitzbuhel/'+CIMG[c[0]]+'.jpg)"><span>'+c[1]+'</span></button>';}).join("");
-  var hd=$('[data-sec="kesfet"] .ch-head');if(hd)hd.style.setProperty("--img","url(/seyyah-site/varlik/img/kitzbuhel/"+CIMG[cat]+".jpg)");
+  $("#catTabs").innerHTML=CATS.map(function(c){return '<button class="ctile" type="button" role="tab" data-cat="'+c[0]+'" aria-selected="'+(c[0]===cat)+'" style="--img:url(https://foto.roadislife.com/kitzbuhel/'+CIMG[c[0]]+'.jpg)"><span>'+c[1]+'</span></button>';}).join("");
+  var hd=$('[data-sec="kesfet"] .ch-head');if(hd)hd.style.setProperty("--img","url(https://foto.roadislife.com/kitzbuhel/"+CIMG[cat]+".jpg)");
   var cn=CATS.filter(function(c){return c[0]===cat;})[0];$("#kesfetCat").textContent="Şehri keşfet · "+cn[1];
   var box=$("#catBody");
   if(cat==="bilet"){
-    var ord={sart:0,oner:1,gise:2};
-    var rows=PLACES.filter(function(p){return p.tk!=="free";}).sort(function(a,b){return ord[a.tk]-ord[b.tk];});
-    box.innerHTML='<p class="catsum">Hangi yer için önceden bilet almalısın? <b>'+rows.filter(function(p){return p.tk==="sart";}).length+' yerde rezervasyon şart.</b></p><div class="tbl"><table><thead><tr><th>Yer</th><th>Durum</th><th>Ücret</th><th>Süre</th><th>Resmi bilet</th><th></th></tr></thead><tbody>'+
-      rows.map(function(p){var on=inPlan(p.id);return '<tr><td><b>'+esc(p.n)+'</b></td><td><span class="tk tk-'+p.tk+'">'+TK[p.tk]+'</span><br><small class="muted">'+TKNOT[p.tk]+'</small></td><td>'+esc(p.p)+'</td><td>'+fmtH(p.h)+'</td><td>'+(p.url?'<a href="'+p.url+'" target="_blank" rel="noopener">'+p.url.replace(/^https?:\/\/(www\.)?/,"")+' ↗</a>':'<span class="muted">Gişede</span>')+'</td><td><button class="add" type="button" data-add="'+p.id+'" aria-pressed="'+on+'">'+(on?"✓":"+")+'</button></td></tr>';}).join("")+'</tbody></table></div><p class="note">Ücretler yaklaşık, gitmeden resmi siteden kontrol et. Biletleri yalnızca tabloda bağlantısı verilen resmi sitelerden al. Aracı sitelerde aynı bilet daha pahalıya satılabiliyor.</p>';
+    box.innerHTML=biletHtml();
     return;
   }
   var list=PLACES.filter(function(p){return p.t.indexOf(cat)>-1;});
@@ -1546,7 +1593,7 @@ function renderKesfet(){
 function planStats(){var days=itinerary(S.plan,S.base);var hrs=S.plan.reduce(function(a,id){return a+(byId[id]?byId[id].h:0);},0);return {n:S.plan.length,hrs:hrs,days:days.length,it:days};}
 function renderPlanbar(st){
   $("#planbar").innerHTML=st.n?'<span><span class="lab">Rotan</span>&nbsp; <b>'+st.n+' yer</b> · ziyaret '+fmtH(st.hrs)+' · ≈ <b>'+st.days+' gün</b>'+(S.sample?' <span class="lab">(örnek)</span>':"")+'</span><a href="#rotam">Rotamı gör →</a>':'<span>Rotan boş. Beğendiğin yerleri ekle, kaç gün süreceğini hesaplayalım.</span>';
-  $("#navBadge").textContent=st.n;$("#navBadge").hidden=!st.n;
+  var nb=$("#navBadge"),nn=S.sample?0:st.n;if(nb){nb.textContent=nn;nb.hidden=!nn;}
 }
 
 /* ============ PLANLA ============ */
@@ -1554,11 +1601,12 @@ var mo=new Date().getMonth(),tripN=3,ttype="aile",budgetTouched=false;
 function renderMonths(){
   $("#months").innerHTML=MONTHS.map(function(m,i){var cr="";for(var k=0;k<m.crowd;k++)cr+="<i></i>";return '<button type="button" class="mo'+(i===mo?" on":"")+'" data-mo="'+i+'" aria-pressed="'+(i===mo)+'" aria-label="'+m.m+', en yüksek '+m.hi+' derece"><span class="t">'+m.hi+'°</span><span class="bar" style="height:'+Math.round(m.hi/33*150)+'px"></span><span class="cr">'+cr+'</span><span class="ab">'+MAB[i]+'</span></button>';}).join("");
   var m=MONTHS[mo];
-  $("#moDetail").innerHTML='<span class="lab">'+(mo===new Date().getMonth()?"Bu ay":"Seçilen ay")+'</span><h4>'+m.m+'</h4><dl><dt>Sıcaklık</dt><dd>'+m.hi+'° / '+m.lo+'° ortalama</dd><dt>Yağış</dt><dd>Ayda ≈ '+m.rain+' yağışlı gün</dd><dt>Kalabalık</dt><dd>'+LEVEL[m.crowd]+'</dd><dt>Fiyatlar</dt><dd>'+LEVEL[m.price]+'</dd><dt>Ne giyilir</dt><dd>'+m.wear+'</dd></dl><p>'+m.note+'</p>';
+  var yagis=(englishPlan||italianPlan)&&m.rain===1?' rainy day per month</dd><dt>Kalabalık</dt><dd>':' yağışlı gün</dd><dt>Kalabalık</dt><dd>';
+  $("#moDetail").innerHTML='<span class="lab">'+(mo===new Date().getMonth()?"Bu ay":"Seçilen ay")+'</span><h4>'+m.m+'</h4><dl><dt>Sıcaklık</dt><dd>'+m.hi+'° / '+m.lo+'° ortalama</dd><dt>Yağış</dt><dd>Ayda ≈ '+m.rain+yagis+LEVEL[m.crowd]+'</dd><dt>Fiyatlar</dt><dd>'+LEVEL[m.price]+'</dd><dt>Ne giyilir</dt><dd>'+m.wear+'</dd></dl><p>'+m.note+'</p>';
 }
 function renderTrips(){
-  $("#tripTabs").innerHTML=Object.keys(TRIPS).map(Number).map(function(n){return '<button class="tab" type="button" role="tab" data-trip="'+n+'" aria-selected="'+(n===tripN)+'">'+n+' gün</button>';}).join("");
-  $("#tripDays").innerHTML=TRIPS[tripN].map(function(d,i){var h=d.s.reduce(function(a,id){return a+byId[id].h;},0);return '<div class="day"><span class="lab">'+(i+1)+'. gün'+(h?' · ziyaret ≈ '+fmtH(h):"")+'</span><h4>'+d.t+'</h4>'+(d.s.length?'<ol>'+d.s.map(function(id){return "<li>"+esc(byId[id].n)+"</li>";}).join("")+'</ol>':'<p class="x">'+d.x+'</p>')+'</div>';}).join("");
+  $("#tripTabs").innerHTML=Object.keys(TRIPS).map(Number).map(function(n){return '<button class="tab" type="button" role="tab" data-trip="'+n+'" aria-selected="'+(n===tripN)+'">'+dayDuration(n)+'</button>';}).join("");
+  $("#tripDays").innerHTML=TRIPS[tripN].map(function(d,i){var h=d.s.reduce(function(a,id){return a+byId[id].h;},0);return '<div class="day"><span class="lab">'+dayLabel(i+1)+(h?' · ziyaret ≈ '+fmtH(h):"")+'</span><h4>'+d.t+'</h4>'+(d.s.length?'<ol>'+d.s.map(function(id){return "<li>"+esc(byId[id].n)+"</li>";}).join("")+'</ol>':'<p class="x">'+d.x+'</p>')+'</div>';}).join("");
   $("#tripToast").textContent="";
 }
 function renderTypes(){
@@ -1573,7 +1621,7 @@ function renderBudget(st){
   var parts={},tot=0;Object.keys(B).forEach(function(k){var v=B[k]*days*ppl;if(k==="konak"&&ppl===1)v*=1.6;parts[k]=v;tot+=v;});
   $("#budgetOut").innerHTML='<div class="btot"><div><span class="lab">Toplam</span><br><b>'+eur(tot)+'</b></div><div><span class="lab">Kişi başı</span><br><b style="font-size:1.8rem">'+eur(tot/ppl)+'</b></div><div><span class="lab">Kişi başı günlük</span><br><b style="font-size:1.8rem">'+eur(tot/ppl/days)+'</b></div></div>'+
     '<div class="stack" aria-hidden="true">'+Object.keys(parts).map(function(k){return '<span style="width:'+(parts[k]/tot*100).toFixed(1)+'%;background:'+BLAB[k][1]+'"></span>';}).join("")+'</div>'+
-    '<div class="bl">'+Object.keys(parts).map(function(k){return '<i style="background:'+BLAB[k][1]+'"></i><span>'+BLAB[k][0]+'</span><span class="v">'+eur(parts[k])+'</span>';}).join("")+'</div><p class="note">'+days+' gün, '+ppl+' kişi. Tutarlar yaklaşık: konaklama, yemek, şehir içi ulaşım, giriş ücretleri ve konaklama vergisi.</p>';
+    '<div class="bl">'+Object.keys(parts).map(function(k){return '<i style="background:'+BLAB[k][1]+'"></i><span>'+BLAB[k][0]+'</span><span class="v">'+eur(parts[k])+'</span>';}).join("")+'</div><p class="note">'+dayDuration(days)+', '+ppl+' kişi. Tutarlar yaklaşık: konaklama, yemek, şehir içi ulaşım, giriş ücretleri ve konaklama vergisi.</p>';
 }
 function renderMatrix(){
   var ids=C.matris.map(function(x){return x[0];}),sh={};C.matris.forEach(function(x){sh[x[0]]=x[1];});
@@ -1582,7 +1630,7 @@ function renderMatrix(){
 }
 function renderEvents(){var now=new Date().getMonth();$("#events").innerHTML=EVENTS.map(function(e){return '<li'+(e[0]===now?' class="now"':"")+'><span class="em">'+MONTHS[e[0]].m+'</span><span class="ed">'+e[1]+'</span><span class="en"><b>'+e[2]+'</b><span>'+e[3]+'</span></span><span class="et">'+e[4]+'</span></li>';}).join("");}
 function renderDaytrips(){$("#daytrips").innerHTML=DAYTRIPS.map(function(d){return '<div class="dt"><h4>'+d.n+'</h4><p>'+d.w+'</p><dl class="meta"><dt>Nasıl</dt><dd>'+d.how+'</dd><dt>Süre</dt><dd>'+d.t+'</dd><dt>Maliyet</dt><dd>'+d.c+'</dd></dl></div>';}).join("");}
-function renderHowLong(st){$("#hlYou").innerHTML='<span class="lab">Senin rotan</span><b>'+(st.n?st.days+" gün":"—")+'</b><p>'+(st.n?st.n+" yer, ziyaret süresi "+fmtH(st.hrs)+". <a href=\"#rotam\">Gün gün gör</a>":"Henüz yer eklemedin. <a href=\"#kesfet\">Keşfet'ten ekle</a>")+'</p>';}
+function renderHowLong(st){$("#hlYou").innerHTML='<span class="lab">Senin rotan</span><b>'+(st.n?dayDuration(st.days):"—")+'</b><p>'+(st.n?st.n+placeUnit(st.n)+", ziyaret süresi "+fmtH(st.hrs)+". <a href=\"#rotam\">Gün gün gör</a>":"Henüz yer eklemedin. <a href=\"#kesfet\">Keşfet'ten ekle</a>")+'</p>';}
 
 /* ============ KONAKLAMA ============ */
 var aTag="all",selArea=null;
@@ -1590,7 +1638,7 @@ function renderAreas(){
   $("#areaTabs").innerHTML=ATAGS.map(function(t){return '<button class="tab" type="button" role="tab" data-atag="'+t[0]+'" aria-selected="'+(t[0]===aTag)+'">'+t[1]+'</button>';}).join("");
   var list=AREAS.filter(function(a){return aTag==="all"||a.tags.indexOf(aTag)>-1;});
   var tl={};ATAGS.forEach(function(t){tl[t[0]]=t[1];});
-  $("#areas").innerHTML=list.map(function(a){var here=S.base===a.id;return '<li class="ar'+(here?" here":"")+'"><div><h4>'+a.n+'</h4><p class="for">'+a.fr+'</p><div class="tags">'+a.tags.map(function(t){return "<span>"+tl[t]+"</span>";}).join("")+'</div></div><div class="pm"><div><h4 class="mini">Artıları</h4><ul class="ticks ok">'+a.plus.map(function(x){return "<li>"+x+"</li>";}).join("")+'</ul></div><div><h4 class="mini">Eksileri</h4><ul class="ticks bad">'+a.minus.map(function(x){return "<li>"+x+"</li>";}).join("")+'</ul></div></div><div class="side"><span class="lab">Gecelik, yaklaşık</span><span class="price">'+a.price+'</span><span class="lab">'+a.metro+'</span><a class="btn" href="https://www.booking.com/searchresults.tr.html?ss='+encodeURIComponent(a.q)+'" target="_blank" rel="noopener">Otelleri gör ↗</a>'+(a.far?"":'<button class="btn ghost" type="button" data-base="'+a.id+'">'+(here?"Burada kalıyorum ✓":"Burada kalacağım")+'</button>')+'</div></li>';}).join("");
+  $("#areas").innerHTML=list.map(function(a){var here=S.base===a.id;return '<li class="ar'+(here?" here":"")+'"><div><h4>'+a.n+'</h4><p class="for">'+a.fr+'</p><div class="tags">'+a.tags.map(function(t){return "<span>"+tl[t]+"</span>";}).join("")+'</div></div><div class="pm"><div><h4 class="mini">Artıları</h4><ul class="ticks ok">'+a.plus.map(function(x){return "<li>"+x+"</li>";}).join("")+'</ul></div><div><h4 class="mini">Eksileri</h4><ul class="ticks bad">'+a.minus.map(function(x){return "<li>"+x+"</li>";}).join("")+'</ul></div></div><div class="side"><span class="lab">Gecelik, yaklaşık</span><span class="price">'+a.price+'</span><span class="lab">'+a.metro+'</span><a class="btn" href="https://www.booking.com/searchresults.tr.html?ss='+encodeURIComponent(a.q)+'" target="_blank" rel="noopener sponsored">Otelleri gör ↗</a><small class="muted">Komisyonlu bağlantı (Booking.com)</small>'+(a.far?"":'<button class="btn ghost" type="button" data-base="'+a.id+'">'+(here?"Burada kalıyorum ✓":"Burada kalacağım")+'</button>')+'</div></li>';}).join("");
 }
 function renderRank(){
   var plan=S.plan.map(function(id){return byId[id];}).filter(function(p){return p&&!p.far;});
@@ -1612,7 +1660,7 @@ function renderCalc(){
   if(a===b){$("#calcOut").innerHTML='<p class="rec">Aynı yeri seçtin. Başka bir varış noktası seç.</p>';$("#calcMap").innerHTML=romeMap({stations:true,label:C.ad+" "+C.toplu.harita});return;}
   var r=travel(a,b),w=r.walk<=22?"walk":(r.metro&&r.metro.min<=r.taxi+20?"metro":"taxi");
   var rec=w==="walk"?"Yürü. "+fmtMin(r.walk)+" sürer ve yol boyunca "+C.ek.yi+" görürsün.":w==="metro"?C.toplu.fiil+" ("+fmtMin(r.metro.min)+", "+C.toplu.bilet+"): "+r.metro.desc+".":r.metro?C.taksi.ad+" en hızlısı ("+fmtMin(r.taxi)+"). Bütçen dar ise "+C.toplu.kisa+": "+r.metro.desc+".":C.toplu.yok;
-  $("#calcOut").innerHTML='<div class="cout"><div class="cm"><span class="lab">Kuş uçuşu</span><b>'+dec(r.k)+' km</b><small>Yürüme yolu ≈ '+dec(r.k*1.3)+' km</small></div><div class="cm'+(w==="walk"?" win":"")+'"><span class="lab">Yürüyerek</span><b>'+fmtMin(r.walk)+'</b></div><div class="cm'+(w==="metro"?" win":"")+'"><span class="lab">'+esc(C.toplu.ad)+'</span><b>'+(r.metro?fmtMin(r.metro.min):"—")+'</b><small>'+(r.metro?esc(r.metro.desc):"Yakın istasyon yok ya da yürümek daha hızlı")+'</small></div><div class="cm'+(w==="taxi"?" win":"")+'"><span class="lab">'+esc(C.taksi.ad)+'</span><b>'+fmtMin(r.taxi)+'</b><small>≈ '+r.fareLo+'–'+r.fareHi+' €</small></div></div><p class="rec"><b>Önerimiz:</b> '+rec+'</p>';
+  $("#calcOut").innerHTML='<div class="cout"><div class="cm"><span class="lab">Kuş uçuşu</span><b>'+dec(r.k)+' km</b><small>Yürüme yolu ≈ '+dec(r.k*1.3)+' km</small></div><div class="cm'+(w==="walk"?" win":"")+'"><span class="lab">Yürüyerek</span><b>'+fmtMin(r.walk)+'</b></div><div class="cm'+(w==="metro"?" win":"")+'"><span class="lab">'+esc(C.toplu.ad)+'</span><b>'+(r.metro?fmtMin(r.metro.min):"—")+'</b><small>'+(r.metro?esc(r.metro.desc):"Yakın istasyon yok ya da yürümek daha hızlı")+'</small></div><div class="cm'+(w==="taxi"?" win":"")+'"><span class="lab">'+esc(C.taksi.ad)+'</span><b>'+fmtMin(r.taxi)+'</b><small>≈ '+r.fareLo+'–'+r.fareHi+' '+(C.taksi.pb||'€')+'</small></div></div><p class="rec"><b>Önerimiz:</b> '+rec+'</p>';
   $("#calcMap").innerHTML=romeMap({stations:false,from:a,to:b,label:a.n+" ile "+b.n+" arası"});
 }
 
@@ -1645,24 +1693,39 @@ function printPdf(){
 function renderRotam(st){
   var vis={};S.visited.forEach(function(v){vis[v]=1;});
   var done=S.plan.filter(function(id){return vis[id];}).length;
-  $("#rsum").innerHTML='<div><b>'+st.n+'</b> <span>yer</span></div><div><b>'+(st.n?st.days:0)+'</b> <span>gün</span></div><div><b>'+fmtH(st.hrs)+'</b> <span>ziyaret</span></div><div><b>'+done+'/'+st.n+'</b> <span>gezildi</span></div>'+(S.sample?'<span class="tmp">örnek rota</span>':"");
+  $("#rsum").innerHTML='<div><b>'+st.n+'</b> <span>'+placeUnit(st.n).trim()+'</span></div><div><b>'+(st.n?st.days:0)+'</b> <span>'+dayUnit(st.n?st.days:0).trim()+'</span></div><div><b>'+fmtH(st.hrs)+'</b> <span>ziyaret</span></div><div><b>'+done+'/'+st.n+'</b> <span>gezildi</span></div>'+(S.sample?'<span class="tmp">örnek rota</span>':"");
   $("#baseSel").innerHTML=AREAS.filter(function(a){return !a.far;}).map(function(a){return '<option value="'+a.id+'"'+(a.id===S.base?" selected":"")+'>'+esc(a.n)+'</option>';}).join("");
-  if(!st.n){$("#rdays").innerHTML='<div class="empty"><b>Rotan boş.</b><p>Keşfet bölümünden yer ekle ya da hazır bir planı rotana aktar.</p><div class="btnrow"><a class="btn" href="#kesfet">Keşfet\'e git</a><a class="btn ghost" href="#planla">Hazır planlar</a></div></div>';drawRotaMap(st);return;}
+  if(!st.n){$("#rdays").innerHTML='<div class="empty"><b>Rotan boş.</b><p>Gezilecek yerler sayfasından yer ekle ya da hazır bir planı rotana aktar.</p><div class="btnrow"><a class="btn" href="../gezilecek-yerler/">Gezilecek yerler</a><a class="btn ghost" href="#tripTabs">Hazır planlar</a></div></div>';drawRotaMap(st);return;}
   var cls=["","l-b","l-c","l-s"];
   $("#rdays").innerHTML=st.it.map(function(d,i){var n0=st.it.slice(0,i).reduce(function(a,dd){return a+dd.length;},0);var hrs=d.reduce(function(a,x){return a+x.p.h+(x.leg?x.leg.best/60:0);},0);var title=d.length===1&&d[0].p.far?"Şehir dışı":"Gün planı";return '<section class="dline '+cls[i%4]+'"><header><span><span class="dn">'+(i+1)+'. gün</span><span class="dh">'+title+'</span></span><span class="lab">≈ '+fmtH(hrs)+'</span></header><ol>'+d.map(function(x,j){var leg="";if(x.leg){var m=x.leg.metro&&x.leg.metro.min<x.leg.walk;leg=(j===0?"Konaklamadan ":"")+(m?"metroyla "+fmtMin(x.leg.metro.min):"yürüyerek "+fmtMin(x.leg.walk));}else{leg="Yarım gün ayır";}return '<li class="'+(vis[x.p.id]?"done":"")+'" data-pid="'+x.p.id+'" data-n="'+(n0+j+1)+'"><span class="leg">'+leg+'</span><div class="st"><label><input type="checkbox" data-visit="'+x.p.id+'"'+(vis[x.p.id]?" checked":"")+'><span class="nm">'+esc(x.p.n)+'</span></label><span class="lab">'+fmtH(x.p.h)+' · '+TK[x.p.tk]+'</span><button class="rm" type="button" data-add="'+x.p.id+'">Çıkar</button></div></li>';}).join("")+'</ol></section>';}).join("");
   drawRotaMap(st);
 }
 
 /* ============ GÜNCELLEME VE YÖNLENDİRME ============ */
-function update(){var st=planStats();renderKesfet();renderPlanbar(st);renderHowLong(st);renderTypes();renderBudget(st);renderAreas();renderRank();renderRotam(st);renderBag();}
-var CH=["vize","kesfet","planla","konaklama","havalimani","ulasim","yerel","bilgi","rotam"];
+function update(){var st=planStats();renderKesfet();renderPlanbar(st);renderBilet();renderHowLong(st);renderTypes();renderBudget(st);renderAreas();renderRank();renderRotam(st);renderSepet();renderBag();}
+/* Menüdeki bölümler (22 Kas 2026): her biri bir ya da birkaç bölümü birlikte gösterir. Keşfet → Gezilecek yerler sayfası, vize → ülke vize sayfası.
+   Eski adresler (#havalimani, #rotam, #yerel) ve bölüm içi çapalar (#valiz) kendi grubunu açıp oraya kayar. #gun-2 hazır 2 günlük planı açar. */
+var GRUP={konaklama:["konaklama"],ulasim:["havalimani","ulasim"],planla:["planla","rotam"],bilgi:["bilgi","yerel"]};
+function grubu(s){for(var g in GRUP)if(GRUP[g].indexOf(s)>-1)return g;return null;}
 function route(scroll){
-  var h=location.hash.slice(1);if(CH.indexOf(h)<0)h="vize";
-  $$("[data-sec]").forEach(function(s){s.hidden=s.getAttribute("data-sec")!==h;});
-  var z=$(".zemin"),b=BGIMG[h];if(z)z.style.setProperty("--zemin",b?"url(/seyyah-site/varlik/img/kitzbuhel/z-"+b+".jpg)":"none");
+  var h="",hedef=null,g,el,sec,gm;try{h=decodeURIComponent(location.hash.slice(1));}catch(x){}
+  if(h==="vize"){location.replace(planVize("../../vize/"));return;}
+  if(h==="kesfet"){location.replace(planBaglanti(planKaynak("../gezilecek-yerler/")));return;}
+  gm=/^gun-(\d+)$/.exec(h);
+  if(gm){if(TRIPS[gm[1]]){tripN=+gm[1];renderTrips();}h="planla";hedef=$("#tripTabs");}
+  else if(!GRUP[h]){
+    g=grubu(h);
+    if(g){hedef=$('[data-sec="'+h+'"]');h=g;}
+    else{el=h&&document.getElementById(h);sec=el&&el.closest("[data-sec]");g=sec&&grubu(sec.getAttribute("data-sec"));if(g){hedef=el;h=g;}else h="planla";}
+  }
+  $$("[data-sec]").forEach(function(s){s.hidden=GRUP[h].indexOf(s.getAttribute("data-sec"))<0;});
+  var z=$(".zemin"),b=BGIMG[h];if(z)z.style.setProperty("--zemin",b?"url(https://foto.roadislife.com/kitzbuhel/z-"+b+".jpg)":"none");
   $$("[data-nav]").forEach(function(a){if(a.getAttribute("data-nav")===h)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current");});
   var a=$('[data-nav="'+h+'"]'),mi=$("#metroIn");if(a&&mi){var li=a.parentNode;mi.scrollTo({left:li.offsetLeft-mi.clientWidth/2+li.clientWidth/2,behavior:reduce?"auto":"smooth"});}
-  if(scroll){var nav=$(".nav"),y=$("#chapters").getBoundingClientRect().top+window.scrollY-(nav?nav.offsetHeight:0)+1;if(window.scrollY>y-2||scroll==="force")window.scrollTo({top:y,behavior:reduce?"auto":"smooth"});}
+  var nav=$(".smenu"),off=nav?nav.offsetHeight:0;
+  if(hedef&&hedef.id==="planTercihleri"&&planTercih)planTercih.open=true;
+  if(hedef){window.scrollTo({top:hedef.getBoundingClientRect().top+window.scrollY-off-12,behavior:reduce?"auto":"smooth"});}
+  else if(scroll){var y=$("#chapters").getBoundingClientRect().top+window.scrollY-off+1;if(window.scrollY>y-2||scroll==="force")window.scrollTo({top:y,behavior:reduce?"auto":"smooth"});}
 }
 
 /* ============ OLAYLAR ============ */
@@ -1680,13 +1743,17 @@ document.addEventListener("click",function(e){
   t=e.target.closest("[data-base]");if(t){S.base=t.getAttribute("data-base");selArea=S.base;save();update();return;}
   t=e.target.closest("[data-doc]");if(t){renderDocs(t.getAttribute("data-doc"));return;}
   t=e.target.closest("[data-ap]");if(t){var ap=t.getAttribute("data-ap");$$("[data-ap]").forEach(function(b){b.setAttribute("aria-selected",String(b===t));});$$("[data-apsec]").forEach(function(s){s.hidden=s.getAttribute("data-apsec")!==ap;});return;}
-  t=e.target.closest(".cty");if(t){var c=t.getAttribute("data-c"),n=t.getAttribute("data-n");$("#mapCap").textContent=c==="AT"?"Avusturya · "+C.ad+" dosyası açık":c==="TR"?"Türkiye · çıkış noktası":n+" · dosya hazırlanıyor";if(c==="AT"){location.hash="vize";}return;}
+  t=e.target.closest(".cty");if(t){var c=t.getAttribute("data-c"),n=t.getAttribute("data-n"),k=planKalkis();$("#mapCap").textContent=c==="AT"?"Avusturya · "+C.ad+" dosyası açık":k&&c===k.ulke?n+" · çıkış noktası":n+" · dosya hazırlanıyor";if(c==="AT"){location.hash="vize";}return;}
 });
-$("#world").addEventListener("mouseover",function(e){var t=e.target.closest(".cty");if(!t)return;var c=t.getAttribute("data-c");$("#mapCap").textContent=t.getAttribute("data-n")+(c==="AT"?" · "+C.ad+" dosyası hazır":c==="TR"?" · çıkış":" · yakında");});
+$("#world").addEventListener("mouseover",function(e){var t=e.target.closest(".cty");if(!t)return;var c=t.getAttribute("data-c"),k=planKalkis();$("#mapCap").textContent=t.getAttribute("data-n")+(c==="AT"?" · "+C.ad+" dosyası hazır":k&&c===k.ulke?" · çıkış":" · yakında");});
 $("#mapToggle").addEventListener("click",function(){zoomTo(!zoomed);});
-$("#nat").addEventListener("change",function(){applyPassport(true);});
-$("#ptype").addEventListener("change",function(){applyPassport(true);});
-$("#dest").addEventListener("change",function(){var v=this.value.trim().toLocaleLowerCase("tr");var hit=null;(C.sehirler||[]).forEach(function(x){if(v&&x.ad.toLocaleLowerCase("tr").indexOf(v.split(",")[0].trim())===0)hit=x;});if(!v||hit&&hit.id===C.id){$("#mapCap").textContent="İstanbul → "+C.ad+" · uçuş "+C.ucus;}else if(hit&&hit.url){$("#mapCap").textContent=hit.ad+" dosyası açılıyor…";location.href=hit.url;}else{$("#mapCap").textContent=this.value+" · bu şehrin dosyası hazırlanıyor. Şimdilik "+C.ek.nin+" dosyasına bak.";}});
+function planPasaportDegisti(){
+  if(window.seyyahTercih)window.seyyahTercih.kaydet({pasaport:$("#nat").value,tur:$("#ptype").value});
+  applyPassport(true);
+}
+$("#nat").addEventListener("change",planPasaportDegisti);
+$("#ptype").addEventListener("change",planPasaportDegisti);
+$("#dest").addEventListener("change",function(){var v=this.value.trim().toLocaleLowerCase("tr");var hit=null;(C.sehirler||[]).forEach(function(x){if(v&&x.ad.toLocaleLowerCase("tr").indexOf(v.split(",")[0].trim())===0)hit=x;});if(!v||hit&&hit.id===C.id){planRotaYaz();}else if(hit&&hit.url){$("#mapCap").textContent=hit.ad+" dosyası açılıyor…";location.href=planBaglanti(planKaynak(hit.url));}else{$("#mapCap").textContent=this.value+" · bu şehrin dosyası hazırlanıyor. Şimdilik "+C.ek.nin+" dosyasına bak.";}});
 $("#tripAdd").addEventListener("click",function(){var add=[];TRIPS[tripN].forEach(function(d){d.s.forEach(function(id){if(!inPlan(id)&&add.indexOf(id)<0)add.push(id);});});S.plan=S.plan.concat(add);S.sample=false;save();update();$("#tripToast").textContent=add.length?add.length+" yer rotana eklendi.":"Bu plandaki yerler zaten rotanda.";});
 $("#bDays").addEventListener("input",function(){budgetTouched=true;renderBudget();});
 $("#bPeople").addEventListener("input",function(){renderBudget();});
@@ -1707,9 +1774,23 @@ $("#bagGun").addEventListener("change",function(e){var v=Math.max(1,Math.min(30,
 document.addEventListener("click",function(e){if(e.target.closest("[data-pdf]"))printPdf();});
 
 /* ============ BAŞLAT ============ */
+if(window.seyyahTercih){
+  var pasSec=window.seyyahTercih.oku();
+  if(Array.from($("#nat").options).some(function(o){return o.value===pasSec.pasaport;}))$("#nat").value=pasSec.pasaport;
+  if(["bordo","yesil","gri","siyah"].includes(pasSec.tur))$("#ptype").value=pasSec.tur;
+  if(planTercih)window.seyyahTercih.bagla(planTercih,function(ikamet){
+    document.dispatchEvent(new Event("seyyah:seyahat-tercih"));
+    var kur=$("#planKur"),tr=ikamet==="TR";
+    kur.hidden=!tr&&ikamet!=="GB";
+    kur.textContent=tr?"Avrupa Merkez Bankası · Avro / Türk lirası ↗":"Avrupa Merkez Bankası · Avro / sterlin ↗";
+    kur.href="https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-"+(tr?"try":"gbp")+".en.html";
+    planRotaYaz();
+    if($("#world").firstElementChild)renderWorld(true);
+  });
+}
 applyPassport(false);renderDocs("calisan");renderMonths();renderTrips();renderMatrix();renderEvents();renderDaytrips();renderBag();calcOpts();renderCalc();
 $("#metroMap").innerHTML=romeMap({stations:true,landmarks:true,label:C.ad+" "+C.toplu.harita});
-$$("[data-sec]").forEach(function(sec){var h=$(".ch-head",sec);if(h)h.style.setProperty("--img","url(/seyyah-site/varlik/img/kitzbuhel/"+SIMG[sec.getAttribute("data-sec")]+".jpg)");});
+$$("[data-sec]").forEach(function(sec){var h=$(".ch-head",sec);if(h)h.style.setProperty("--img","url(https://foto.roadislife.com/kitzbuhel/"+SIMG[sec.getAttribute("data-sec")]+".jpg)");});
 update();route(false);
 try{renderWorld();}catch(err){mapFb();}
 var rt;window.addEventListener("resize",function(){clearTimeout(rt);rt=setTimeout(drawGuil,150);});

@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="description" content="Meis rota planlayıcı: yerleri seç, kaldığın bölgeye göre günlere bölünsün. Konaklama, havalimanı, toplu taşıma ve yerel ipuçları.">
 <link rel="canonical" href="https://vasifsiz1.github.io/seyyah-site/yunanistan/meis/planla/">
+
 <meta name="robots" content="noindex,nofollow">
 <style>body{margin:0}[hidden]{display:none!important}img{max-width:100%}</style>
 <title>Meis rota planlayıcı · Road is Life</title>
@@ -86,8 +87,8 @@ button{font:inherit;color:inherit}
 .proto{font-family:var(--f-mono);font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;border:1px dashed var(--muted);color:var(--muted);padding:3px 8px}
 
 /* hero */
-.hero{position:relative;color:var(--on-photo);background:linear-gradient(100deg,rgba(16,11,6,.88) 0%,rgba(16,11,6,.6) 42%,rgba(16,11,6,.15) 100%),url(/seyyah-site/varlik/img/meis/hero.jpg) center 45%/cover no-repeat,#1C1813}
-@media (max-width:900px){.hero{background:linear-gradient(180deg,rgba(16,11,6,.45) 0%,rgba(16,11,6,.88) 50%),url(/seyyah-site/varlik/img/meis/hero.jpg) center top/cover no-repeat,#1C1813}}
+.hero{position:relative;color:var(--on-photo);background:linear-gradient(100deg,rgba(16,11,6,.88) 0%,rgba(16,11,6,.6) 42%,rgba(16,11,6,.15) 100%),url(https://foto.roadislife.com/meis/hero.jpg) center 45%/cover no-repeat,#1C1813}
+@media (max-width:900px){.hero{background:linear-gradient(180deg,rgba(16,11,6,.45) 0%,rgba(16,11,6,.88) 50%),url(https://foto.roadislife.com/meis/hero.jpg) center top/cover no-repeat,#1C1813}}
 .hero-in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(24px,4vw,56px);padding-block:clamp(40px,7vw,96px);align-items:center}
 @media (max-width:900px){.hero-in{grid-template-columns:minmax(0,1fr)}}
 .hero .lab{color:var(--on-photo-2)}
@@ -187,6 +188,13 @@ h4.mini{font-family:var(--f-mono);font-size:.72rem;letter-spacing:.09em;text-tra
 .tab[aria-selected="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
 
 /* vize */
+.pf[hidden],.btn[hidden]{display:none!important}
+.plan-tercih{margin:12px 0 22px;max-width:28rem}
+.plan-tercih summary{font-weight:800;cursor:pointer}
+.plan-tercih details>label{display:grid;gap:4px;margin-top:8px;font-weight:700}
+.plan-tercih [data-tercih-ikamet],.plan-tercih [data-tercih-kalkis]{padding:6px 9px;font:inherit;border:1px solid var(--rule);background:var(--paper);color:var(--ink);border-radius:6px;min-width:0}
+.plan-pasaport{grid-template-columns:repeat(auto-fit,minmax(min(100%,11rem),1fr));margin:8px 0 12px;box-shadow:none}
+.plan-pasaport .pf-wide{border-top:0}
 .vp{display:grid;grid-template-columns:auto minmax(0,1fr);gap:28px;align-items:center;padding:22px 24px;border:1px solid var(--ink);background:var(--card);margin-top:28px}
 @media (max-width:640px){.vp{grid-template-columns:minmax(0,1fr)}}
 .vp .stamp{position:static;transform:rotate(-6deg);align-self:center;justify-self:start;box-shadow:inset 0 0 0 3px var(--card),inset 0 0 0 5px currentColor}
@@ -497,6 +505,7 @@ body{font-size:16.5px}
   -webkit-mask:linear-gradient(#000 0 0) 0 0/100% 12px no-repeat,radial-gradient(circle 20px at 20px 0,#000 97%,transparent 100%) 0 100%/40px 18px repeat-x;
   mask:linear-gradient(#000 0 0) 0 0/100% 12px no-repeat,radial-gradient(circle 20px at 20px 0,#000 97%,transparent 100%) 0 100%/40px 18px repeat-x}
 .top{padding-block:12px 14px;flex-wrap:wrap;row-gap:8px}
+.top .dil-sec{font-weight:700;text-decoration:underline;text-underline-offset:.2em}
 .brand{flex-wrap:wrap;row-gap:0}
 .top .geri{display:inline-flex;align-items:center;min-height:36px;padding:6px 14px;border-radius:999px;border:2px solid var(--ink);background:var(--paper,#fff);color:var(--ink);font-weight:700;font-size:.9rem;text-decoration:none;box-shadow:2px 2px 0 var(--ink)}
 .top .geri:hover{background:var(--ochre-soft)}
@@ -507,7 +516,7 @@ body{font-size:16.5px}
 .proto{font-family:var(--f-body);font-weight:700;border:0;background:var(--ochre-soft);color:var(--ink);border-radius:999px;padding:5px 12px}
 
 /* kapak */
-.hero{isolation:isolate;overflow:hidden;background:linear-gradient(180deg,rgba(8,22,48,.22),rgba(8,22,48,0) 35%),url(/seyyah-site/varlik/img/meis/hero.jpg) center 42%/cover no-repeat,var(--hero-bg)}
+.hero{isolation:isolate;overflow:hidden;background:linear-gradient(180deg,rgba(8,22,48,.22),rgba(8,22,48,0) 35%),url(https://foto.roadislife.com/meis/hero.jpg) center 42%/cover no-repeat,var(--hero-bg)}
 .hero{-webkit-mask:linear-gradient(#000 0 0) top/100% calc(100% - 23px) no-repeat,url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 24'%3E%3Cpath d='M0 0H96V12Q72 24 48 12T0 12Z'/%3E%3C/svg%3E") left bottom/96px 24px repeat-x;mask:linear-gradient(#000 0 0) top/100% calc(100% - 23px) no-repeat,url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 24'%3E%3Cpath d='M0 0H96V12Q72 24 48 12T0 12Z'/%3E%3C/svg%3E") left bottom/96px 24px repeat-x} /* alt kenar dalgalı ve saydam: arkadaki zemin kesintisiz görünür */
 .hero-in{padding-block:clamp(30px,5vw,64px) clamp(52px,7vw,84px)}
 @media (max-width:900px){.hero-in{padding-top:150px}}
@@ -668,6 +677,29 @@ footer{border-top:0;background:var(--paper-2);border-radius:28px 28px 0 0;margin
 .rleg .sw.far{background:repeating-linear-gradient(90deg,var(--c) 0 5px,transparent 5px 9px)}
 .rleg .hs{width:14px;height:14px;border-radius:4px;background:var(--ink)}
 .rleg .mt{width:22px;height:4px;border-radius:2px;background:linear-gradient(90deg,var(--line-a) 0 33%,var(--line-b) 33% 66%,var(--line-c) 66%);opacity:.5}
+/* Şehir menüsü (22 Kas 2026): şehir sayfası, gezilecek yerler, yer sayfaları, yeme içme ve planlayıcıda aynı 6 bölüm + Rotam.
+   Sitede site.css'e (build.ts), planlayıcıda (tek dosya) şablonun <style>'ına eklenir (planlayici/uret.ts). Belirteçler iki yerde de aynı adlı. */
+.smenu{position:sticky;top:env(safe-area-inset-top,0px);z-index:60;background:color-mix(in srgb,var(--paper) 92%,transparent);-webkit-backdrop-filter:saturate(1.4) blur(12px);backdrop-filter:saturate(1.4) blur(12px);border-bottom:1px solid var(--rule)}
+.smenu-in{display:flex;align-items:center;gap:10px;padding-block:8px}
+.smenu-sehir{flex:none;font:800 1.02rem/1 var(--f-display);color:var(--ink);text-decoration:none;padding:9px 14px 9px 0;border-right:2px solid var(--rule)}
+.smenu-sehir:hover,.smenu-sehir[aria-current="page"]{color:var(--aperol-ink)}
+.smenu ol{position:relative;display:flex;gap:4px;list-style:none;margin:0;padding:0;flex:1;min-width:0;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.smenu ol::-webkit-scrollbar{display:none}
+.smenu li{flex:none;margin:0;padding:0}
+.smenu li::before{content:none}
+.smenu .sm{display:block;padding:9px 13px;border-radius:999px;font:700 .9rem/1.1 var(--f-body);color:var(--ink);text-decoration:none;white-space:nowrap}
+.smenu .sm:hover{background:var(--paper-2)}
+.smenu .sm[aria-current="page"]{background:var(--ink);color:var(--paper)}
+.smenu .sm-rota{flex:none;display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;background:var(--sun);color:var(--navy);border:2px solid var(--ink);box-shadow:2px 2px 0 var(--ink);font:800 .9rem/1 var(--f-body);text-decoration:none;white-space:nowrap}
+.smenu .sm-rota:hover{transform:translate(-1px,-1px);box-shadow:3px 3px 0 var(--ink)}
+.smenu .sm-rota b{min-width:22px;padding:3px 7px;border-radius:999px;background:var(--ink);color:var(--paper);font-size:.8rem;text-align:center}
+.smenu .sm-rota b[hidden]{display:none}
+/* Sayfa içi çapalar (#mutfak, #gezginler) yapışkan menünün altında kalmasın */
+html:has(.smenu){scroll-padding-top:76px}
+@media (max-width:700px){.smenu-sehir{display:none}.smenu-in{gap:6px}.smenu .sm{padding:8px 11px;font-size:.86rem}.smenu .sm-rota{padding:7px 11px}
+  /* sağ kenar soluk: menünün kaydırılabildiği görünsün */
+  .smenu ol{padding-right:24px;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 26px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 26px),transparent)}}
+@media print{.smenu{display:none}}
 /* Yunanistan teması: yunanistan/ altındaki sayfalarda <body class="gr-tema">. Bayrak mavisi ve beyazı, Ege turkuazı,
    begonvil pembesi, limon sarısı, zeytin yeşili. Planlayıcıda (tek dosya) seçici ':root' yapılarak eklenir (planlayici/uret.ts).
    Fotoğrafı henüz gelmemiş şehirlerde kapak ve kartlar fotoğrafsız: mavi zemin, beyaz yazı, meandros (Yunan deseni) şeridi. */
@@ -714,32 +746,28 @@ footer{border-top:0;background:var(--paper-2);border-radius:28px 28px 0 0;margin
   <a class="brand" href="/seyyah-site/"><b>Road is Life</b><span class="lab">seyahat dosyaları</span></a>
   <a class="geri" href="/seyyah-site/yunanistan/meis/" onclick="try{if(document.referrer&&new URL(document.referrer).origin===location.origin&&history.length>1){event.preventDefault();history.back()}}catch(x){}">← Geri<span class="gizli"> · Meis</span></a><span class="proto">Meis dosyası</span>
 </header>
+<nav class="smenu" aria-label="Meis rehberi"><div class="wrap smenu-in"><a class="smenu-sehir" href="/seyyah-site/yunanistan/meis/">Meis</a><ol id="metroIn"><li><a class="sm" href="/seyyah-site/yunanistan/meis/gezilecek-yerler/" data-nav="gezilecek">Gezilecek yerler</a></li><li><a class="sm" href="/seyyah-site/yunanistan/meis/mekanlar/" data-nav="yeme">Yeme içme ve gece</a></li><li><a class="sm" href="/seyyah-site/yunanistan/meis/nerede-kalinir/" data-nav="konaklama">Nerede kalınır</a></li><li><a class="sm" href="/seyyah-site/yunanistan/meis/ulasim/" data-nav="ulasim">Ulaşım</a></li><li><a class="sm" href="/seyyah-site/yunanistan/meis/planla/#planla" data-nav="planla">Rotanı planla</a></li><li><a class="sm" href="/seyyah-site/yunanistan/meis/planla/#bilgi" data-nav="bilgi">Bilmen gerekenler</a></li></ol><a class="sm-rota" href="/seyyah-site/yunanistan/meis/planla/#rotam" data-nav="rotam">Rotam <b id="navBadge" data-rotam-say="meis" hidden>0</b></a></div></nav>
 
-<section class="hero" aria-label="Meis dosyası">
+<section class="hero" aria-label="Meis dosyası" hidden>
   <div class="wrap hero-in">
     <div>
       <p class="lab">Seyahat dosyası · Yunanistan · Onikiadalar</p>
       <p class="hello">Γεια σου! Καλώς ήρθες στο</p>
       <h1 class="h-title">Meis</h1>
       <p class="h-coord">36°09′ K · 29°35′ D · Paleokastro ≈ 2.300 yaşında</p>
-      <p class="h-lead">Kaş'ın tam karşısındaki küçük ada Meis (Kastellorizo) için gereken her şey tek dosyada: Kaş feribotu ve ekspres vize, Mavi Mağara'ya nasıl gidilir, nerede yüzülür, nerede kalınır, bir günde ve bir haftada neler yapılır.</p>
+      <p class="h-lead">Kaş'ın tam karşısındaki küçük ada Meis (Kastellorizo) için gereken her şey tek dosyada: Kaş feribotu, Mavi Mağara'ya nasıl gidilir, nerede yüzülür, nerede kalınır, bir günde ve bir haftada neler yapılır.</p>
       <p class="now" id="romeNow"><span>Meis'te saat <b id="rnT">--:--</b></span><span id="rnV">Kışın İstanbul'dan 2 saat geri</span><span>Gün batımı <b id="rnS">--:--</b></span></p>
       <div class="pfields" role="group" aria-label="Pasaport bilgileri">
-        <div class="pf"><label for="nat">Uyruğu <i>/ Nationality</i></label><div class="sel"><select id="nat">
-          <option value="TR" selected>Türkiye</option>
-          <option value="EU">AB ülkesi vatandaşı</option>
-          <option value="AZ">Azerbaycan</option>
-          <option value="XX">Diğer ülkeler</option>
-        </select></div></div>
-        <div class="pf"><label for="ptype">Pasaport türü <i>/ Type</i></label><div class="sel"><select id="ptype">
-          <option value="bordo" selected>Bordo · umuma mahsus</option>
-          <option value="yesil">Yeşil · hususi</option>
-          <option value="gri">Gri · hizmet</option>
-          <option value="siyah">Siyah · diplomatik</option>
-        </select></div></div>
+        <div class="pf"><label for="nat">Pasaportun</label><div class="sel"><select id="nat">
+  <optgroup label="Türkiye, Birleşik Krallık ve Kuzey Amerika"><option value="TR" data-pasaport-kod="TR" selected>Türkiye</option><option value="GB" data-pasaport-kod="GB">Birleşik Krallık · British citizen</option><option value="US" data-pasaport-kod="US">Amerika Birleşik Devletleri</option><option value="CA" data-pasaport-kod="CA">Kanada</option></optgroup><optgroup label="Avrupa Birliği ülkeleri"><option value="DE" data-pasaport-kod="DE">Almanya</option><option value="AT" data-pasaport-kod="AT">Avusturya</option><option value="BE" data-pasaport-kod="BE">Belçika</option><option value="BG" data-pasaport-kod="BG">Bulgaristan</option><option value="CZ" data-pasaport-kod="CZ">Çekya</option><option value="DK" data-pasaport-kod="DK">Danimarka</option><option value="EE" data-pasaport-kod="EE">Estonya</option><option value="FI" data-pasaport-kod="FI">Finlandiya</option><option value="FR" data-pasaport-kod="FR">Fransa</option><option value="HR" data-pasaport-kod="HR">Hırvatistan</option><option value="NL" data-pasaport-kod="NL">Hollanda</option><option value="IE" data-pasaport-kod="IE">İrlanda</option><option value="ES" data-pasaport-kod="ES">İspanya</option><option value="SE" data-pasaport-kod="SE">İsveç</option><option value="IT" data-pasaport-kod="IT">İtalya</option><option value="CY" data-pasaport-kod="CY">Kıbrıs Cumhuriyeti</option><option value="LV" data-pasaport-kod="LV">Letonya</option><option value="LT" data-pasaport-kod="LT">Litvanya</option><option value="LU" data-pasaport-kod="LU">Lüksemburg</option><option value="HU" data-pasaport-kod="HU">Macaristan</option><option value="MT" data-pasaport-kod="MT">Malta</option><option value="PL" data-pasaport-kod="PL">Polonya</option><option value="PT" data-pasaport-kod="PT">Portekiz</option><option value="RO" data-pasaport-kod="RO">Romanya</option><option value="SK" data-pasaport-kod="SK">Slovakya</option><option value="SI" data-pasaport-kod="SI">Slovenya</option><option value="GR" data-pasaport-kod="GR">Yunanistan</option></optgroup><optgroup label="Batı Balkan ülkeleri"><option value="AL" data-pasaport-kod="AL">Arnavutluk</option><option value="BA" data-pasaport-kod="BA">Bosna-Hersek</option><option value="ME" data-pasaport-kod="ME">Karadağ</option><option value="XK" data-pasaport-kod="XK">Kosova</option><option value="MK" data-pasaport-kod="MK">Kuzey Makedonya</option><option value="RS" data-pasaport-kod="RS">Sırbistan</option></optgroup>
+  <option value="AZ">Azerbaycan</option><option value="XX">Diğer ülkeler</option>
+</select></div></div><div class="pf"><label for="ptype">Pasaport türü</label><div class="sel"><select id="ptype">
+  <option value="bordo">Bordo · umuma mahsus</option><option value="yesil">Yeşil · hususi</option>
+  <option value="gri">Gri · hizmet</option><option value="siyah">Siyah · diplomatik</option>
+</select></div></div>
         <div class="pf pf-wide"><label for="dest">Varış <i>/ Destination</i></label>
           <input id="dest" list="cities" value="Meis, Yunanistan" autocomplete="off" spellcheck="false">
-          <datalist id="cities"><option value="Atina, Yunanistan"><option value="Delfi, Yunanistan"><option value="Nafplio, Yunanistan"><option value="Selanik, Yunanistan"><option value="Meteora, Yunanistan"><option value="Santorini, Yunanistan"><option value="Mikonos, Yunanistan"><option value="Naksos, Yunanistan"><option value="Paros, Yunanistan"><option value="Milos, Yunanistan"><option value="Kandiye, Yunanistan"><option value="Hanya, Yunanistan"><option value="Rodos, Yunanistan"><option value="İstanköy, Yunanistan"><option value="Meis, Yunanistan"><option value="Midilli, Yunanistan"><option value="Sakız, Yunanistan"><option value="Sisam, Yunanistan"><option value="Korfu, Yunanistan"><option value="Zakintos, Yunanistan"><option value="Paris, Fransa"><option value="Barselona, İspanya"><option value="Amsterdam, Hollanda"><option value="Prag, Çekya"><option value="Viyana, Avusturya"><option value="Atina, Yunanistan"><option value="Londra, Birleşik Krallık"><option value="Belgrad, Sırbistan"><option value="Tokyo, Japonya"><option value="New York, ABD"></datalist>
+          <datalist id="cities"><option value="Atina, Yunanistan"><option value="Delfi, Yunanistan"><option value="Nafplio, Yunanistan"><option value="Selanik, Yunanistan"><option value="Meteora, Yunanistan"><option value="Santorini, Yunanistan"><option value="Mikonos, Yunanistan"><option value="Naksos, Yunanistan"><option value="Paros, Yunanistan"><option value="Milos, Yunanistan"><option value="Kandiye, Yunanistan"><option value="Hanya, Yunanistan"><option value="Rodos, Yunanistan"><option value="İstanköy, Yunanistan"><option value="Meis, Yunanistan"><option value="Midilli, Yunanistan"><option value="Sakız, Yunanistan"><option value="Sisam, Yunanistan"><option value="Korfu, Yunanistan"><option value="Zakintos, Yunanistan"><option value="Paris, Fransa"><option value="Barcelona, İspanya"><option value="Amsterdam, Hollanda"><option value="Prag, Çekya"><option value="Viyana, Avusturya"><option value="Atina, Yunanistan"><option value="Londra, Birleşik Krallık"><option value="Belgrad, Sırbistan"><option value="Tokyo, Japonya"><option value="New York, ABD"></datalist>
         </div>
       </div>
     </div>
@@ -748,13 +776,13 @@ footer{border-top:0;background:var(--paper-2);border-radius:28px 28px 0 0;margin
         <svg id="world" viewBox="0 -61 900 562.5" role="img" aria-label="Dünya haritası. Yunanistan işaretli, İstanbul'dan Meis'e uçuş rotası çizili."></svg>
         <p id="mapFallback" class="mapfb" hidden></p>
         <button class="maptoggle" id="mapToggle" type="button">Dünyayı gör</button>
-        <div class="stamp" id="stamp" aria-live="polite"><span class="s1">Yunanistan · Schengen</span><span class="s2">Vize gerekli</span><span class="s3">C tipi</span></div>
+        <div class="stamp" id="stamp" aria-live="polite"><span class="s1">Yunanistan</span><span class="s2">Schengen vizesi gerekir</span><span class="s3">Turistik seyahat</span></div>
       </div>
       <p class="mapcap" id="mapCap" aria-live="polite">İstanbul → Meis · uçuş ≈ 3 sa · haritada bir ülkeye dokun</p>
     </div>
   </div>
 </section>
-<div class="wrap"><div class="facts">
+<div class="wrap" hidden><div class="facts">
       <div class="fact"><span class="lab">Uçuş</span><b>İstanbul'dan direkt uçuş yok</b><small>Kaş'tan feribot ≈ 20–30 dk. Rodos'tan küçük uçak ≈ 40 dk</small></div>
       <div class="fact"><span class="lab">Saat farkı</span><b>Türkiye'den 1 sa geri</b><small>Yazın saat farkı yok</small></div>
       <div class="fact"><span class="lab">Para</span><b>Euro (€)</b></div>
@@ -763,41 +791,10 @@ footer{border-top:0;background:var(--paper-2);border-radius:28px 28px 0 0;margin
       <div class="fact"><span class="lab">Acil</span><b>112</b></div>
     </div></div>
 
-<nav class="nav" aria-label="Meis dosyası bölümleri">
-  <div class="wrap nav-in" id="metroIn">
-    <ol>
-      <li><a href="#vize" data-nav="vize">Vize ve giriş</a></li>
-      <li><a href="#kesfet" data-nav="kesfet">Keşfet</a></li>
-      <li><a href="#planla" data-nav="planla">Planla</a></li>
-      <li><a href="#konaklama" data-nav="konaklama">Konaklama</a></li>
-      <li><a href="#havalimani" data-nav="havalimani">Havalimanı</a></li>
-      <li><a href="#ulasim" data-nav="ulasim">Ulaşım</a></li>
-      <li><a href="#yerel" data-nav="yerel">Yerel yaşam</a></li>
-      <li><a href="#bilgi" data-nav="bilgi">Bilmen gerekenler</a></li>
-      <li class="mine"><a href="#rotam" data-nav="rotam">Benim Meis'im <span class="badge" id="navBadge">0</span></a></li>
-    </ol>
-  </div>
-</nav>
-
 <main id="chapters">
 
 <!-- 01 VİZE -->
-<section class="ch wrap" data-sec="vize" aria-labelledby="h-vize">
-  <header class="ch-head"><div><p class="lab">Vize ve giriş</p><h2 id="h-vize">Meis'e giriş izni</h2><p class="ch-lead">Uyruğunu ve pasaport türünü yukarıdaki pasaport alanından seç. Bu bölüm sana göre değişir.</p></div></header>
-  <div class="vp" id="visaPanel"></div>
-
-  <div id="visaProc" hidden><div id="docTabs"></div><ul id="docCommon"></ul><h4 id="docProfTitle"></h4><ul id="docProf"></ul></div>
-  <div class="sub"><h3>Başvuru</h3><p class="sub-lead">Başvuru merkezi, belgeler, ücretler ve istatistikler Yunanistan vize rehberinde.</p><p><a class="btn ikinci" href="../../vize/">Yunanistan vize rehberini aç →</a></p></div>
-
-  <div class="sub"><h3>Pasaport ve sınırda giriş</h3><p class="sub-lead">Vize gereksin ya da gerekmesin, sınırda bunlar geçerli.</p>
-    <ul class="ticks">
-      <li>Pasaport son 10 yıl içinde verilmiş, Schengen'den çıkış tarihinden sonra en az 3 ay geçerli olmalı ve en az 2 boş sayfası bulunmalı.</li>
-      <li>Schengen sınırlarında artık pasaporta damga basılmıyor. Yeni giriş-çıkış sistemi (EES) ilk girişte parmak izini ve yüz fotoğrafını kaydediyor. İlk seferde pasaport sırasına fazladan zaman ayır.</li>
-      <li>Polis dönüş biletini, otel rezervasyonunu, sigortayı ve yeterli parayı sorabilir. Çıktılarını el bagajında tut.</li>
-      <li>90/180 kuralını aşmak sonraki vize başvurularını yakar. Kalış günlerini kendin say.</li>
-    </ul>
-  </div>
-</section>
+<div hidden><div class="vp" id="visaPanel"></div><div id="visaProc"><div id="docTabs"></div><ul id="docCommon"></ul><h4 id="docProfTitle"></h4><ul id="docProf"></ul></div></div>
 
 <!-- 02 KEŞFET -->
 <section class="ch wrap" data-sec="kesfet" aria-labelledby="h-kesfet" hidden>
@@ -811,7 +808,7 @@ footer{border-top:0;background:var(--paper-2);border-radius:28px 28px 0 0;margin
 
 <!-- 03 PLANLA -->
 <section class="ch wrap" data-sec="planla" aria-labelledby="h-planla" hidden>
-  <header class="ch-head"><div><p class="lab">Seyahatini planla</p><h2 id="h-planla">Ne zaman, kaç gün, ne kadara</h2><p class="ch-lead">Mevsim, gün sayısı, hazır planlar, bütçe ve etkinlikler.</p></div></header>
+  <header class="ch-head"><div><p class="lab">Rotanı planla</p><h2 id="h-planla">Ne zaman, kaç gün, ne kadara</h2><p class="ch-lead">Mevsim, gün sayısı, hazır planlar, bütçe ve etkinlikler.</p></div></header>
 
   <div class="sub"><h3>Meis kaç günde gezilir?</h3>
     <div class="howlong">
@@ -836,12 +833,17 @@ footer{border-top:0;background:var(--paper-2);border-radius:28px 28px 0 0;margin
     <div class="btnrow"><button class="btn" type="button" id="tripAdd">Bu planı rotama ekle</button><span class="toast" id="tripToast" aria-live="polite"></span></div>
   </div>
 
+  <div class="sub" id="biletler"><h3>Biletler ve rezervasyon</h3>
+    <div id="biletTbl"></div>
+  </div>
+
   <div class="sub"><h3>Seyahat tarzına göre</h3>
     <div class="tabs" role="tablist" aria-label="Seyahat tarzı" id="typeTabs"></div>
     <div id="typeBody"></div>
   </div>
 
-  <div class="sub"><h3>Günlük bütçe</h3><p class="sub-lead">Uçak bileti hariç tahmini harcama, Euro olarak.</p>
+  <div class="sub"><h3>Günlük bütçe</h3><p class="sub-lead">Uçak bileti hariç tahmini harcama, Euro olarak.</p><p class="note"><a id="planKur" target="_blank" rel="noopener" hidden></a></p>
+    
     <div class="g2">
       <div>
         <div class="calcf">
@@ -887,7 +889,7 @@ footer{border-top:0;background:var(--paper-2);border-radius:28px 28px 0 0;margin
       <li>Temmuz ve ağustosta oda ayırtmadan gecelemeye gelme. Adada çok az yatak vardır.</li>
       <li>Yalnızca karta güvenme. Adada tek bankamatik vardır, yanında nakit euro bulundur.</li>
     </ul>
-    <p class="note">Tam liste: <a href="#bilgi">Bilmen gerekenler → Dolandırıcılıklar ve turist tuzakları</a></p>
+    <p class="note">Tam liste: <a href="#scams">Bilmen gerekenler → Dolandırıcılıklar ve turist tuzakları</a></p>
   </div>
 </section>
 
@@ -968,10 +970,12 @@ footer{border-top:0;background:var(--paper-2);border-radius:28px 28px 0 0;margin
       </dl>
     </div>
   </div>
+<script src="/seyyah-site/varlik/vize-rotalari.js"></script><script src="/seyyah-site/varlik/seyahat-tercih.js"></script>
   <div class="sub g2" id="biletAra">
     <div><h3>Uçak bileti ara</h3>
       <p class="note">Kalkış şehrini ve havalimanını seç, uçuşlar ve fiyatlar Google Flights'ta yeni sekmede açılır.</p>
       <label class="lab">Nereden<select id="baK" style="display:block;width:100%;margin:4px 0 12px;padding:8px;font:inherit;font-size:1rem;font-weight:400;text-transform:none;letter-spacing:normal;border:1.5px solid var(--ink);border-radius:2px;background:transparent;color:inherit"><option value="Istanbul">İstanbul</option><option value="Ankara">Ankara</option><option value="Izmir">İzmir</option><option value="Antalya">Antalya</option></select></label>
+      
       <label class="lab">Nereye<select id="baV" style="display:block;width:100%;margin:4px 0 12px;padding:8px;font:inherit;font-size:1rem;font-weight:400;text-transform:none;letter-spacing:normal;border:1.5px solid var(--ink);border-radius:2px;background:transparent;color:inherit"><option value="KZS">Havalimanı (KZS)</option></select></label>
       <a class="btn" id="baU" href="https://www.google.com/travel/flights?hl=tr&amp;q=Flights%20from%20Istanbul%20to%20KZS" target="_blank" rel="noopener">Uçuşları gör ↗</a>
     </div>
@@ -982,10 +986,55 @@ footer{border-top:0;background:var(--paper-2);border-radius:28px 28px 0 0;margin
       <p style="margin-top:12px"><a class="btn ghost" href="https://www.hellenictrain.gr" target="_blank" rel="noopener" style="margin:0 8px 8px 0">Hellenic Train ↗</a><a class="btn ghost" href="https://www.ferryhopper.com/tr" target="_blank" rel="noopener" style="margin:0 8px 8px 0">Ferryhopper (feribot) ↗</a></p>
     </div>
   </div>
-  <script>(function(){var g=function(i){return document.getElementById(i)};
-  function u(){g("baU").href="https://www.google.com/travel/flights?hl=tr&q="+encodeURIComponent("Flights from "+g("baK").value+" to "+g("baV").value);
-  if(g("baT"))g("baTr").href="https://www.google.com/maps/dir/?api=1&hl=tr&travelmode=transit&origin="+encodeURIComponent("Meis, Yunanistan")+"&destination="+encodeURIComponent(g("baT").value+", "+"Yunanistan");}
-  ["baK","baV","baT"].forEach(function(i){if(g(i))g(i).addEventListener("change",u);});})();</script>
+  <script>(function(){
+    var lang=document.documentElement.lang;
+    var kalkis=document.getElementById("baK"), varis=document.getElementById("baV"), ucus=document.getElementById("baU");
+    var trenVaris=document.getElementById("baT"), tren=document.getElementById("baTr");
+    if((lang==="en"||lang==="it")&&kalkis.tagName==="SELECT"){
+      var input=document.createElement("input");
+      input.id=kalkis.id;
+      input.style.cssText=kalkis.style.cssText;
+      input.placeholder="Kalkış şehri";
+      input.maxLength=80;
+      input.autocomplete="off";
+      kalkis.replaceWith(input);
+      kalkis=input;
+    }
+    function u(){
+      var origin=kalkis.value.trim();
+      if(origin){
+        var flights=new URL("https://www.google.com/travel/flights");
+        flights.searchParams.set("hl",lang);
+        flights.searchParams.set("q","Flights from "+origin+" to "+varis.value);
+        ucus.href=flights.href;
+        ucus.removeAttribute("aria-disabled");
+      }else{
+        ucus.removeAttribute("href");
+        ucus.setAttribute("aria-disabled","true");
+      }
+      if(trenVaris){
+        var rail=new URL("https://www.google.com/maps/dir/");
+        rail.searchParams.set("api","1");
+        rail.searchParams.set("hl",lang);
+        rail.searchParams.set("travelmode","transit");
+        rail.searchParams.set("origin","Meis, Yunanistan");
+        rail.searchParams.set("destination",trenVaris.value+", "+"Yunanistan");
+        tren.href=rail.href;
+      }
+    }
+    function tercih(){
+      var c=window.seyyahTercih?.kalkisSehri();
+      kalkis.value=c?c.ad:"";
+      u();
+    }
+    [kalkis,varis,trenVaris].forEach(function(field){if(field)field.addEventListener("change",u);});
+    if(kalkis.tagName==="INPUT"){
+      document.addEventListener("seyyah:seyahat-tercih",tercih);
+      kalkis.addEventListener("input",u);
+      tercih();
+    }
+  })();</script>
+
 </section>
 
 <!-- 06 ULAŞIM -->
@@ -1070,103 +1119,10 @@ footer{border-top:0;background:var(--paper-2);border-radius:28px 28px 0 0;margin
   </div>
 </section>
 
-<!-- 07 YEREL YAŞAM -->
-<section class="ch wrap" data-sec="yerel" aria-labelledby="h-yerel" hidden>
-  <header class="ch-head"><div><p class="lab">Yerel yaşam</p><h2 id="h-yerel">Meisli gibi yaşamak</h2><p class="ch-lead">Meis'i yalnızca Kaş'tan yapılan bir günübirlik gezi sanan ziyaretçi, sabahın sessizliğinde rıhtımda kahve içmeden, akşam feribot gittikten sonra adanın kendine kalışını görmeden döner. Bu bölüm, rehberlerin çoğunun atladığı o kısmı anlatıyor.</p></div></header>
-
-  <div class="sub"><h3>Küçük adanın sofrası</h3><p class="sub-lead">Meis mutfağı balığın ve karşı kıyıyla paylaşılan Anadolu tatlarının mutfağıdır. Adanın kendine özgü lezzetleri hamur tatlılarıdır.</p>
-    <div class="pasta">
-      <div><h4>Taze balık ve ahtapot</h4><p>Günün balığı rıhtımdaki lokantalarda ızgarada pişirilir. Lagos, orfoz ve kılıç balığı en çok çıkan balıklardır.</p><span class="pork safe">Balık</span></div>
-      <div><h4>Revithokeftedes</h4><p>Ezilmiş nohut, soğan ve otlarla yapılan, kızartılmış küçük nohut köfteleridir.</p><span class="pork safe">Et içermez</span></div>
-      <div><h4>Katoumari</h4><p>İnce açılmış hamurun katlanıp tavada pişirildiği, üstüne şeker ve tarçın serpilen bir Meis tatlısıdır.</p><span class="pork safe">Et içermez</span></div>
-      <div><h4>Stravos</h4><p>Cevizli ve bademli hamurun burularak kızartıldığı ve şerbete batırıldığı, baklavayı andıran bir tatlıdır.</p><span class="pork safe">Et içermez</span></div>
-    </div>
-    <p class="note">Yunanistan'da gyros ve souvlaki çoğunlukla domuz etiyle yapılır. Domuz eti istemiyorsan siparişte tavuk (kotopoulo) ya da kuzu (arni) iste ve menüde domuz anlamına gelen 'hirino' kelimesine dikkat et. Adada helal lokanta bulunmaz, balık her zaman güvenli seçimdir.</p>
-  </div>
-
-  <div class="sub g2">
-    <div><h3 style="font-family:var(--f-display);font-weight:600;font-size:1.7rem;margin-bottom:12px">Restoranda</h3>
-      <ul class="ticks">
-        <li>Rıhtımdaki lokantalar masalarını suyun hemen kenarına kurar. Balık kilo ile satılır, fiyatı siparişten önce sor.</li>
-        <li>Adaya her şey gemiyle gelir, bu yüzden fiyatlar Kaş'tan belirgin biçimde yüksektir.</li>
-        <li>Yazın akşam yemeği için yerini gündüzden ayırt.</li>
-        <li>Hesap sen istemeden gelmez. Hazır olduğunda 'To logariasmo, parakalo' de.</li>
-      </ul>
-    </div>
-    <div><h3 style="font-family:var(--f-display);font-weight:600;font-size:1.7rem;margin-bottom:12px">Kahve kültürü</h3>
-      <ul class="ticks">
-        <li>Yunan kahvesi (ellinikos kafes) Türk kahvesiyle aynı yöntemle cezvede pişirilir. Sade için 'sketo', orta şekerli için 'metrio', şekerli için 'gliko' de.</li>
-        <li>Yazın Yunanistan'ın içeceği freddo espressodur: buzla çalkalanmış soğuk espresso.</li>
-        <li>Adanın suyu arıtılmış deniz suyudur. İçmek için şişe su al.</li>
-      </ul>
-      <h4 class="mini" style="margin-top:22px">Bahşiş</h4>
-      <ul class="ticks"><li>Bahşiş zorunlu değildir. Memnun kaldıysan hesabı yuvarlamak ya da hesabın yüzde 5–10'u kadar bırakmak yeterli.</li></ul>
-    </div>
-  </div>
-
-  <div class="sub g3">
-    <div><h4 class="mini">Meis ve Türkiye</h4><ul class="ticks">
-        <li>Meis adı, adanın Yunanca eski adı Megisti'den gelir. Megisti “en büyük” demektir, çünkü ada çevresindeki adacıkların en büyüğüdür.</li>
-        <li>Ada Türkiye kıyısına yaklaşık 2 kilometre uzaktadır ve Yunanistan'ın en doğudaki yerleşimidir. Kaş'ın ışıkları geceleri rıhtımdan görülür.</li>
-        <li>Ada yüzyıllarca Osmanlı yönetiminde kaldı, 1921'den 1943'e kadar İtalya'nın elindeydi ve 1948'de Yunanistan'a katıldı.</li>
-        <li>Meisliler ile Kaşlılar arasında alışveriş ve dostluk eskidir. Adalılar pazar alışverişi için hâlâ Kaş'a geçer.</li>
-      </ul></div>
-    <div><h4 class="mini">Günlük hayat</h4><ul class="ticks">
-        <li>Adada yaklaşık beş yüz kişi yaşar ve herkes birbirini tanır. Selam ver.</li>
-        <li>Öğle sıcağında dükkânlar kapanır, ada akşamüstü yeniden canlanır.</li>
-        <li>Adada bir bankamatik, bir eczane ve birkaç küçük market vardır. İlacını ve nakdini yanında getir.</li>
-      </ul></div>
-    <div><h4 class="mini">Alışveriş</h4><ul class="ticks">
-        <li>Adada alışveriş yapacak çok şey yoktur. Küçük dükkânlarda el yapımı takılar, bal ve katoumari bulursun.</li>
-        <li>Rıhtımdaki dükkânlar Avustralya'daki Meislilerin anısına hazırlanmış kitaplar ve eski fotoğraflar satar.</li>
-        <li>AB dışında yaşıyorsan aynı mağazada tek fişte 50 €'yu aşan alışverişlerin KDV'sini geri alabilirsin.</li>
-      </ul></div>
-  </div>
-
-  <div class="sub"><h3>Gece hayatı</h3>
-    <div class="g3">
-      <div><h4 class="mini">Rıhtım</h4><p>Lokantalar ve birkaç bar gece yarısına kadar açıktır. Adanın gece hayatı bundan ibarettir.</p></div>
-      <div><h4 class="mini">Faros</h4><p>Kavos burnundaki eski fener binasında, limana bakan sakin bir bar.</p></div>
-    </div>
-  </div>
-
-  <div class="sub"><h3>Nerede yenir, nerede içilir?</h3><p class="sub-lead">Yıllardır açık olan ve yerlilerin de gittiği yerleri seçtik. Mekânlar kapanabilir ya da saatlerini değiştirebilir. Gitmeden önce adına dokunup haritada güncel saatlerine bak.</p>
-    <div class="g3">
-      <div><h4 class="mini">Yemek</h4><ul class="ticks"><li><b><a href="https://www.google.com/maps/search/?api=1&query=Alexandra's%2C%20Meis" target="_blank" rel="noopener">Alexandra's</a></b> · <span class="muted">Rıhtım</span><br>Masaları suyun kenarına kurulu, taze balık ve ev yemekleriyle bilinen, adanın en tanınan lokantalarından biri.</li><li><b><a href="https://www.google.com/maps/search/?api=1&query=Ta%20Platania%2C%20Meis" target="_blank" rel="noopener">Ta Platania</a></b> · <span class="muted">Horafia Meydanı</span><br>Katedralin önündeki çınarların altında, adanın geleneksel yemeklerini ve tatlılarını sunan lokanta. “Mediterraneo” filminin bazı sahneleri bu meydanda çekildi.</li></ul></div>
-      <div><h4 class="mini">Kahve ve tatlı</h4><ul class="ticks"><li><b><a href="https://www.google.com/maps/search/?api=1&query=Faros%2C%20Meis" target="_blank" rel="noopener">Faros</a></b> · <span class="muted">Kavos · caminin yanı</span><br>Eski fener binasında, terasından limana ve Kaş'a bakan kafe ve bar. Önündeki merdivenden denize girilir.</li></ul></div>
-    </div>
-    <p class="note"><a href="../mekanlar/">Mekânların tam listesi ve gezginlerin notları →</a></p>
-  </div>
-  <div class="sub"><h3>Fotoğraf için en güzel yerler</h3><p class="sub-lead">Manzara, gün batımı ve kalabalıksız kareler için nereye, hangi saatte gidileceği.</p>
-    <div class="g3">
-      <div><h4 class="mini">Rıhtım</h4><p><b>Akşamüstü</b></p><p>Renkli evleri karşı yakadan, suya yansırken çekersin.</p></div>
-      <div><h4 class="mini">Basamakların tepesi</h4><p><b>Sabah erken</b></p><p>Limanın at nalı biçimini ve Kaş'ı çekersin.</p></div>
-      <div><h4 class="mini">Mavi Mağara</h4><p><b>Sabah erken</b></p><p>Girişten süzülen mavi ışığı çekersin.</p></div>
-      <div><h4 class="mini">Kale</h4><p><b>Gün batımı</b></p><p>Limanı ve karşıda yanan Kaş ışıklarını çekersin.</p></div>
-      <div><h4 class="mini">Cami</h4><p><b>Sabah</b></p><p>Kubbeyi ve minareyi suya yansırken çekersin.</p></div>
-      <div><h4 class="mini">Likya mezarı</h4><p><b>Sabah</b></p><p>Mezarın cephesini altındaki denizle çekersin.</p></div>
-    </div>
-  </div>
-  <div class="sub"><h3>Temel Yunanca</h3>
-    <div class="tbl"><table class="phr">
-      <tbody>
-        <tr><td>Καλημέρα</td><td>kalimera</td><td>Günaydın, iyi günler</td></tr>
-        <tr><td>Καλησπέρα</td><td>kalispera</td><td>İyi akşamlar</td></tr>
-        <tr><td>Ευχαριστώ</td><td>efharisto</td><td>Teşekkürler</td></tr>
-        <tr><td>Παρακαλώ</td><td>parakalo</td><td>Lütfen, rica ederim</td></tr>
-        <tr><td>Συγγνώμη</td><td>signomi</td><td>Affedersiniz</td></tr>
-        <tr><td>Ναι / Όχι</td><td>ne / ohi</td><td>Evet / Hayır (“ne” evet demek)</td></tr>
-        <tr><td>Πόσο κάνει;</td><td>poso kani</td><td>Ne kadar?</td></tr>
-        <tr><td>Τον λογαριασμό, παρακαλώ</td><td>ton logariazmo parakalo</td><td>Hesap lütfen</td></tr>
-        <tr><td>Χωρίς χοιρινό</td><td>horis hirino</td><td>Domuz eti olmadan</td></tr>
-        <tr><td>Πού είναι η Γαλάζια Σπηλιά</td><td>pu ine i Galazia Spilia</td><td>Mavi Mağara nerede?</td></tr>
-      </tbody></table></div>
-  </div>
-</section>
-
 <!-- 08 BİLGİ -->
 <section class="ch wrap" data-sec="bilgi" aria-labelledby="h-bilgi" hidden>
   <header class="ch-head"><div><p class="lab">Bilmen gerekenler</p><h2 id="h-bilgi">Yola çıkmadan</h2><p class="ch-lead">İnternete nasıl bağlanacaksın, kartla her yerde ödeyebilecek misin, başın sıkışırsa kimi arayacaksın? Hepsinin cevabı, bavul listesiyle birlikte burada.</p></div></header>
+  <div class="sub"><p class="sub-lead" style="margin:0">Vize ve sınırda giriş kuralları Yunanistan vize rehberinde. <a data-plan-vize href="../../vize/">Yunanistan vize rehberini aç →</a></p></div>
   <div class="sub"><h3>Acil numaralar</h3>
     <div class="emg">
       <div><span class="lab">Tek acil numara</span><b>112</b><span class="muted">Polis, ambulans, itfaiye</span></div>
@@ -1245,10 +1201,54 @@ footer{border-top:0;background:var(--paper-2);border-radius:28px 28px 0 0;margin
   </div>
 </section>
 
+<!-- 07 YEREL YAŞAM -->
+<section class="ch wrap" data-sec="yerel" aria-labelledby="h-yerel" hidden>
+  <header class="ch-head"><div><p class="lab">Yerel yaşam</p><h2 id="h-yerel">Meisli gibi yaşamak</h2><p class="ch-lead">Günlük hayatın ritmi, bahşiş ve işine yarayacak birkaç kelime. Ne yiyip içeceğin <a href="../mekanlar/">Yeme içme ve gece</a> sayfasında.</p></div></header>
+
+  <div class="sub g3">
+    <div><h4 class="mini">Meis ve Türkiye</h4><ul class="ticks">
+        <li>Meis adı, adanın Yunanca eski adı Megisti'den gelir. Megisti “en büyük” demektir, çünkü ada çevresindeki adacıkların en büyüğüdür.</li>
+        <li>Ada Türkiye kıyısına yaklaşık 2 kilometre uzaktadır ve Yunanistan'ın en doğudaki yerleşimidir. Kaş'ın ışıkları geceleri rıhtımdan görülür.</li>
+        <li>Ada yüzyıllarca Osmanlı yönetiminde kaldı, 1921'den 1943'e kadar İtalya'nın elindeydi ve 1948'de Yunanistan'a katıldı.</li>
+        <li>Meisliler ile Kaşlılar arasında alışveriş ve dostluk eskidir. Adalılar pazar alışverişi için hâlâ Kaş'a geçer.</li>
+      </ul></div>
+    <div><h4 class="mini">Günlük hayat</h4><ul class="ticks">
+        <li>Adada yaklaşık beş yüz kişi yaşar ve herkes birbirini tanır. Selam ver.</li>
+        <li>Öğle sıcağında dükkânlar kapanır, ada akşamüstü yeniden canlanır.</li>
+        <li>Adada bir bankamatik, bir eczane ve birkaç küçük market vardır. İlacını ve nakdini yanında getir.</li>
+      </ul></div>
+    <div><h4 class="mini">Alışveriş</h4><ul class="ticks">
+        <li>Adada alışveriş yapacak çok şey yoktur. Küçük dükkânlarda el yapımı takılar, bal ve katoumari bulursun.</li>
+        <li>Rıhtımdaki dükkânlar Avustralya'daki Meislilerin anısına hazırlanmış kitaplar ve eski fotoğraflar satar.</li>
+        <li>AB dışında yaşıyorsan aynı mağazada tek fişte 50 €'yu aşan alışverişlerin KDV'sini geri alabilirsin.</li>
+      </ul></div>
+    <div><h4 class="mini">Bahşiş</h4><ul class="ticks">
+        <li>Bahşiş zorunlu değildir. Memnun kaldıysan hesabı yuvarlamak ya da hesabın yüzde 5–10'u kadar bırakmak yeterli.</li>
+      </ul></div>
+  </div>
+
+  <div class="sub"><h3>Temel Yunanca</h3>
+    <div class="tbl"><table class="phr">
+      <tbody>
+        <tr><td>Καλημέρα</td><td>kalimera</td><td>Günaydın, iyi günler</td></tr>
+        <tr><td>Καλησπέρα</td><td>kalispera</td><td>İyi akşamlar</td></tr>
+        <tr><td>Ευχαριστώ</td><td>efharisto</td><td>Teşekkürler</td></tr>
+        <tr><td>Παρακαλώ</td><td>parakalo</td><td>Lütfen, rica ederim</td></tr>
+        <tr><td>Συγγνώμη</td><td>signomi</td><td>Affedersiniz</td></tr>
+        <tr><td>Ναι / Όχι</td><td>ne / ohi</td><td>Evet / Hayır (“ne” evet demek)</td></tr>
+        <tr><td>Πόσο κάνει;</td><td>poso kani</td><td>Ne kadar?</td></tr>
+        <tr><td>Τον λογαριασμό, παρακαλώ</td><td>ton logariazmo parakalo</td><td>Hesap lütfen</td></tr>
+        <tr><td>Χωρίς χοιρινό</td><td>horis hirino</td><td>Domuz eti olmadan</td></tr>
+        <tr><td>Πού είναι η Γαλάζια Σπηλιά</td><td>pu ine i Galazia Spilia</td><td>Mavi Mağara nerede?</td></tr>
+      </tbody></table></div>
+  </div>
+</section>
+
 <!-- CAPOLINEA: KİŞİSEL ROTA -->
 <section class="ch wrap" data-sec="rotam" aria-labelledby="h-rotam" hidden>
   <header class="ch-head"><div><p class="lab">Kişisel rota</p><h2 id="h-rotam">Benim Meis'im</h2><p class="ch-lead">Kaydettiğin yerler, konaklama bölgene göre en kısa sırayla günlere bölündü. Gittiğin yeri işaretle.</p></div></header>
   <div class="rsum" id="rsum"></div>
+  <div id="sepet"></div>
   <div class="calcf" style="margin-top:18px;max-width:640px">
     <div class="fld"><label for="baseSel">Konakladığım bölge</label><select id="baseSel"></select></div>
     <div class="fld" style="align-self:end"><button class="btn ghost" type="button" id="clearPlan">Rotayı temizle</button></div>
@@ -1266,7 +1266,7 @@ footer{border-top:0;background:var(--paper-2);border-radius:28px 28px 0 0;margin
 <footer class="wrap">
   <p><b>Road is Life</b> · Meis dosyası · <i>“The road is life.”</i> Jack Kerouac</p>
   <p>Fiyatlar, saatler ve kurallar yaklaşık değerlerdir. Son kontrol 7 Kasım 2026. Yola çıkmadan önce resmi sitelerden teyit et.</p>
-  <details class="credits"><summary>Fotoğraf künyeleri</summary><p></p></details>
+  <details class="credits"><summary>Fotoğraf künyeleri</summary><p><span translate="no"><a href="https://commons.wikimedia.org/wiki/File:Kastellorizo_panorama_1.jpg" target="_blank" rel="noopener">Kastellorizo panorama 1</a>: Papoutsis Travel, <a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="license noopener">CC BY-SA 3.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Kastellorizo_Panorama.jpg" target="_blank" rel="noopener">Kastellorizo Panorama</a>: Camcool11, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Church_Agios_Georgios_Santrape_12_27_48_699000.jpeg" target="_blank" rel="noopener">Church Agios Georgios Santrape 12 27 48 699000</a>: Sp!ros, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Kastellorizo_Mountains.jpg" target="_blank" rel="noopener">Kastellorizo Mountains</a>: Camcool11, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Kastellorizo_school.jpg" target="_blank" rel="noopener">Kastellorizo school</a>: Ellogon, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Kastellorizo-nhsides.jpg" target="_blank" rel="noopener">Kastellorizo-nhsides</a>: Thanasis Christodoulou, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Dodekanese,Kastelorizo.jpg" target="_blank" rel="noopener">Dodekanese,Kastelorizo</a>: Ioannis Fakis, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> · <a href="https://www.flickr.com/photos/kostas-limitsios/13930727259/" target="_blank" rel="noopener">Kastellorizo, Greece (P1050318)</a>: Kostas Limitsios, <a href="https://creativecommons.org/licenses/by/2.0/" rel="license noopener">CC BY 2.0</a> · <a href="https://www.flickr.com/photos/alexander_burakov/11218118096/" target="_blank" rel="noopener">Kastellorizo - Greece 2012</a>: Alexander Hatley, <a href="https://creativecommons.org/licenses/by/2.0/" rel="license noopener">CC BY 2.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Monastery_of_Aghios_Georgios_tou_Vounou.jpeg" target="_blank" rel="noopener">Monastery of Aghios Georgios tou Vounou</a>: Sp!ros, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> · <a href="https://www.flickr.com/photos/58661913@N00/14117617644" target="_blank" rel="noopener">Kastellorizo, Greece (Flickr)</a>: limitsios, <a href="https://creativecommons.org/licenses/by/2.0/" rel="license noopener">CC BY 2.0</a> · <a href="https://www.flickr.com/photos/12874886@N05/8812001673" target="_blank" rel="noopener">Kastellorizo Stadt (Flickr)</a>: gf_0815, <a href="https://creativecommons.org/licenses/by-sa/2.0/" rel="license noopener">CC BY-SA 2.0</a> · <a href="https://www.flickr.com/photos/12874886@N05/8811971201" target="_blank" rel="noopener">Kastellorizo Stadt (Flickr)</a>: gf_0815, <a href="https://creativecommons.org/licenses/by-sa/2.0/" rel="license noopener">CC BY-SA 2.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Aerial_photograph_of_Kastellorizo.jpg" target="_blank" rel="noopener">Aerial photograph of Kastellorizo</a>: Yair-haklai, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:KASTELLORIZO_2.jpg" target="_blank" rel="noopener">KASTELLORIZO 2</a>: ANTONIOS PETROPOULOS, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/w/index.php?curid=151110263" target="_blank" rel="noopener">OV 7a6cc3b9-a3c9-4774-974c-54b8c4407920 Kaş 15 04 1993 Insel Kastellorizo</a>: Volker Höhfeld, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/w/index.php?curid=59001243" target="_blank" rel="noopener">OV bdbae572-d9e9-4384-b8c5-f0b0aec37e96 Kastellorizo Island and some nearby islets</a>: Enpatrais (όνομα χρήστη στη Βικιπαίδεια) / Enpatrais at Greek Wikipedia, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:KASTELLORIZO_3.jpg" target="_blank" rel="noopener">KASTELLORIZO 3</a>: ANTONIOS PETROPOULOS, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/w/index.php?curid=107135205" target="_blank" rel="noopener">OV 9ef01e96-717c-4243-8ba5-067d2ecd8751 Kastellorizo Panorama</a>: Camcool11, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Castellroig.jpg" target="_blank" rel="noopener">Castellroig</a>: Josep Renalias Lohen11, <a href="https://creativecommons.org/licenses/by/4.0/" rel="license noopener">CC BY 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Castellroig2.jpg" target="_blank" rel="noopener">Castellroig2</a>: Josep Renalias Lohen11, <a href="https://creativecommons.org/licenses/by/4.0/" rel="license noopener">CC BY 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Port_of_Castelorizo.jpg" target="_blank" rel="noopener">Port of Castelorizo</a>: Chris Vlachos, <a href="https://creativecommons.org/licenses/by/3.0/" rel="license noopener">CC BY 3.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Castelloroso-max.jpg" target="_blank" rel="noopener">Castelloroso-max</a>: Cyverius at Greek Wikipedia, Attribution · <a href="https://commons.wikimedia.org/wiki/File:Kastelorizo_Historic_collection.jpeg" target="_blank" rel="noopener">Kastelorizo Historic collection</a>: Sp!ros, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Kastellorizo-Agios_Gewrgios.jpg" target="_blank" rel="noopener">Kastellorizo-Agios Gewrgios</a>: Thanasis Christodoulou, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Kastellorizo_palaiokastro.jpg" target="_blank" rel="noopener">Kastellorizo palaiokastro</a>: 1point8, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Mandraki,_Kastelorizo.JPG" target="_blank" rel="noopener">Mandraki, Kastelorizo</a>: Χριστίνα Γούναρη / Christina gou at Greek Wikipedia, Public domain · <a href="https://commons.wikimedia.org/wiki/File:Monastery_of_Aghios_Georgios_tou_Vounou_20_02_21_448000.jpeg" target="_blank" rel="noopener">Monastery of Aghios Georgios tou Vounou 20 02 21 448000</a>: Sp!ros, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:RhoMegistis.jpg" target="_blank" rel="noopener">RhoMegistis</a>: Alessandro57, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Kastelorizo_Hafen.jpg" target="_blank" rel="noopener">Kastelorizo Hafen</a>: Frente (de.wikipedia), <a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="license noopener">CC BY-SA 3.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Castellorizo3.jpg" target="_blank" rel="noopener">Castellorizo3</a>: Samoano, <a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="license noopener">CC BY-SA 3.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Matanski-Kastelorizo_Harbour_Greece.jpg" target="_blank" rel="noopener">Matanski-Kastelorizo Harbour Greece</a>: Plamen Matanski, Flikr, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Megisti_port_view.jpg" target="_blank" rel="noopener">Megisti port view</a>: Ellogon, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:View_of_the_port.jpg" target="_blank" rel="noopener">View of the port</a>: Ellogon, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Ph.Kastellorizo%E2%80%93Meg.Lycian_03.jpg" target="_blank" rel="noopener">Ph.Kastellorizo–Meg.Lycian 03</a>: Thanasis Christodoulou, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Historic_collection_of_Kastelorizo.jpeg" target="_blank" rel="noopener">Historic collection of Kastelorizo</a>: Sp!ros, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Historic_collection_of_Kastelorizo_12_48_19_363000.jpeg" target="_blank" rel="noopener">Historic collection of Kastelorizo 12 48 19 363000</a>: Sp!ros, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Dodekanese,Kastelorizo,islet_St_George.jpg" target="_blank" rel="noopener">Dodekanese,Kastelorizo,islet St George</a>: Ioannis Fakis, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Megisti_Islets.jpg" target="_blank" rel="noopener">Megisti Islets</a>: Ellogon, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Monastery_of_Aghios_Georgios_tou_Vounou_20_02_45_482000.jpeg" target="_blank" rel="noopener">Monastery of Aghios Georgios tou Vounou 20 02 45 482000</a>: Sp!ros, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Kastellorizo_Palaiokastro2.jpg" target="_blank" rel="noopener">Kastellorizo Palaiokastro2</a>: 1point8, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Kastelorizo_aigiorgis.jpg" target="_blank" rel="noopener">Kastelorizo aigiorgis</a>: 1point8, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Kastellorizo_BlueCave_entering.jpg" target="_blank" rel="noopener">Kastellorizo BlueCave entering</a>: Χρήστης:V-astro, Public domain · <a href="https://commons.wikimedia.org/wiki/File:Kastellorizo_Ruin.jpg" target="_blank" rel="noopener">Kastellorizo Ruin</a>: Camcool11, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Dodekanese,Kastelorizo,The_blue_cave1.jpg" target="_blank" rel="noopener">Dodekanese,Kastelorizo,The blue cave1</a>: Ioannis Fakis, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Lady_of_Ro.jpg" target="_blank" rel="noopener">Lady of Ro</a>: Khit, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Lady_of_Ro_tomb_in_Ro_island.jpg" target="_blank" rel="noopener">Lady of Ro tomb in Ro island</a>: Ellogon, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Palaiokastro.jpg" target="_blank" rel="noopener">Palaiokastro</a>: 1point8, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Lycian_tomb.jpg" target="_blank" rel="noopener">Lycian tomb</a>: Ellogon, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Dodekanese,Kastelorizo,The_blue_cave.jpg" target="_blank" rel="noopener">Dodekanese,Kastelorizo,The blue cave</a>: Ioannis Fakis, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:%CE%93%CE%91%CE%9B%CE%91%CE%96%CE%99%CE%91_%CE%A3%CE%A0%CE%97%CE%9B%CE%99%CE%91.jpg" target="_blank" rel="noopener">ΓΑΛΑΖΙΑ ΣΠΗΛΙΑ</a>: ELENI SARKIRI, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:%CE%9B%CF%85%CE%BA%CE%B9%CE%B1%CE%BA%CF%8C%CF%82_%CF%84%CE%AC%CF%86%CE%BF%CF%82.jpg" target="_blank" rel="noopener">Λυκιακός τάφος</a>: Pgrivas, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Ossuario_a_sarcofago,_da_megisti_(kastellorizo)_nel_dodecaneso,_150-200_ca,_03_diomede_e_odisseo_rubano_il_palladio,_n._1189.jpg" target="_blank" rel="noopener">Ossuario a sarcofago, da megisti (kastellorizo) nel dodecaneso, 150-200 ca, 03 diomede e odisseo rubano il palladio, n. 1189</a>: Francesco Bini, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Kastellorizo_harbour.jpg" target="_blank" rel="noopener">Kastellorizo harbour</a>: TU-nor, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Winter_in_Kastelorizo.jpg" target="_blank" rel="noopener">Winter in Kastelorizo</a>: Καστέλο ( KASTELO), Public domain · <a href="https://commons.wikimedia.org/wiki/File:Kastellorizo_megisti.jpg" target="_blank" rel="noopener">Kastellorizo megisti</a>: 1point8, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> · <a href="https://www.flickr.com/photos/alexander_burakov/11218096354/" target="_blank" rel="noopener">Flickr 11218096354 · Greece - Kastellorizo</a>: Alexander Hatley, <a href="https://creativecommons.org/licenses/by/2.0/" rel="license noopener">CC BY 2.0</a> · <a href="https://www.flickr.com/photos/30659367@N00/52864483365" target="_blank" rel="noopener">Megisti fortress (Flickr)</a>: GOC53, <a href="https://creativecommons.org/licenses/by/2.0/" rel="license noopener">CC BY 2.0</a> · <a href="https://www.flickr.com/photos/12874886@N05/8822585610" target="_blank" rel="noopener">Kastellorizo, lykisches Felsengrab (Flickr)</a>: gf_0815, <a href="https://creativecommons.org/licenses/by-sa/2.0/" rel="license noopener">CC BY-SA 2.0</a> · <a href="https://unsplash.com/photos/an-aerial-view-of-a-small-village-by-the-ocean-n4Fu7qL59p4" target="_blank" rel="noopener">Unsplash</a>: Etienne Dayer, Unsplash License · <a href="https://www.flickr.com/photos/109137992@N02/11218098264" target="_blank" rel="noopener">Greece - Kastellorizo (Flickr)</a>: Alexander Hatley, <a href="https://creativecommons.org/licenses/by/2.0/" rel="license noopener">CC BY 2.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Castelorizo.JPG" target="_blank" rel="noopener">Castelorizo</a>: Winnie667, <a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="license noopener">CC BY-SA 3.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Castelorizon.jpg" target="_blank" rel="noopener">Castelorizon</a>: Chris Vlachos, <a href="https://creativecommons.org/licenses/by/3.0/" rel="license noopener">CC BY 3.0</a> · <a href="https://commons.wikimedia.org/wiki/File:%CE%95%CF%80%CE%AF%CF%83%CE%BA%CE%B5%CF%88%CE%B7_%CE%91%CE%9D%CE%A5%CE%A0%CE%95%CE%9E_%CE%BA._%CE%94._%CE%94%CF%81%CE%BF%CF%8D%CF%84%CF%83%CE%B1_%CF%83%CF%84%CE%B7_%CE%A1%CF%89_(4878358665).jpg" target="_blank" rel="noopener">Επίσκεψη ΑΝΥΠΕΞ κ. Δ. Δρούτσα στη Ρω (4878358665)</a>: Υπουργείο Εξωτερικών, <a href="https://creativecommons.org/licenses/by-sa/2.0/" rel="license noopener">CC BY-SA 2.0</a> · <a href="https://www.flickr.com/photos/alexander_burakov/11218104514/" target="_blank" rel="noopener">Kastellorizo - Greece 2012</a>: Alexander Hatley, <a href="https://creativecommons.org/licenses/by/2.0/" rel="license noopener">CC BY 2.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Kastellorizo_Island_and_some_nearby_islets.jpg" target="_blank" rel="noopener">Kastellorizo Island and some nearby islets</a>: Enpatrais (όνομα χρήστη στη Βικιπαίδεια) / Enpatrais at Greek Wikipedia, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> · <a href="https://www.searchculture.gr/aggregator/edm/EIM/000042-355835" target="_blank" rel="noopener">Νυφική φορεσιά από το Καστελλόριζο (Europeana)</a>: Historical and Ethnological Society of Greece, <a href="https://creativecommons.org/licenses/by/4.0/" rel="license noopener">CC BY 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Gold_ivy_wreath_(4th_cent._B.C.)_at_the_National_Archaeological_Museum_of_Athens_on_16_May_2018.jpg" target="_blank" rel="noopener">Gold ivy wreath (4th cent. B.C.) at the National Archaeological Museum of Athens on 16 May 2018</a>: George E. Koronaios, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Ossuario_a_sarcofago,_da_megisti_(kastellorizo)_nel_dodecaneso,_150-200_ca,_02_lotta_di_uomo_e_centauro,_n._1189.jpg" target="_blank" rel="noopener">Ossuario a sarcofago, da megisti (kastellorizo) nel dodecaneso, 150-200 ca, 02 lotta di uomo e centauro, n. 1189</a>: Francesco Bini, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a></span></p></details>
 </footer>
 
 <script>window.jsVectorMap={addMap:function(n,d){window.__WORLD=d;}};</script>
@@ -1288,14 +1288,14 @@ var CATS=[["tarihi","Tarihi yerler ve anıtlar"],["muze","Müzeler ve galeriler"
 var CIMG={"meydan":"meydan","tarihi":"tarihi","muze":"muze","mimari":"mimari","dini":"dini","gizli":"gizli","doga":"doga","moda":"moda","spor":"spor","gece":"gece","foto":"foto","mahalle":"mahalle","bilet":"hero"};
 var SIMG={"vize":"vize","kesfet":"tarihi","planla":"planla","konaklama":"konaklama","havalimani":"havalimani","ulasim":"ulasim","yerel":"yerel","bilgi":"bilgi","rotam":"rotam"};
 var BGIMG={"vize":"hero","kesfet":"foto","planla":"mimari","konaklama":"mahalle","havalimani":"doga","ulasim":"hero","yerel":"gece","bilgi":"foto","rotam":"doga"};
-var TK={"sart":"Rezervasyon şart","oner":"Online önerilir","gise":"Gişede","free":"Ücretsiz"};
-var TKNOT={"sart":"Bileti mutlaka internetten, günler önceden al. Giriş saatli ve kontenjanlı, gişede aynı gün için bilet çoğu zaman kalmıyor.","oner":"Bileti internetten almak daha avantajlı. Saatli bilet gişe sırasını atlatır. Yoğun saatlerde gişe kuyruğu uzun olabiliyor. İnternetten alırken küçük bir rezervasyon ücreti eklenebilir.","gise":"Bileti gişeden almak yeterli. Sıra genelde kısa, önceden internetten almanın belirgin bir avantajı yok.","free":"Giriş ücretsiz, bilet gerekmez."};
+var TK={"sart":"Rezervasyon şart","oner":"Online önerilir","gise":"Gişede","free":"Ücretsiz","etkinlik":"Programa göre"};
+var TKNOT={"sart":"Bileti mutlaka internetten, günler önceden al. Giriş saatli ve kontenjanlı, gişede aynı gün için bilet çoğu zaman kalmıyor.","oner":"Bileti internetten almak daha avantajlı. Saatli bilet gişe sırasını atlatır. Yoğun saatlerde gişe kuyruğu uzun olabiliyor. İnternetten alırken küçük bir rezervasyon ücreti eklenebilir.","gise":"Bileti gişeden almak yeterli. Sıra genelde kısa, önceden internetten almanın belirgin bir avantajı yok.","free":"Giriş ücretsiz, bilet gerekmez.","etkinlik":"Açık ziyaret, ücret ve bilet koşullarını gitmeden önce mekânın programından kontrol et."};
 var ATAGS=[["all","Hepsi"],["butce","Bütçe dostu"],["lux","Lüks"],["butik","Butik"],["aile","Aileler için"],["cift","Çiftler için"],["havalimani","Havalimanına yakın"]];
 var MAB=["Oca","Şub","Mar","Nis","May","Haz","Tem","Ağu","Eyl","Eki","Kas","Ara"];
 var LEVEL=["","çok az","az","orta","yüksek","en yüksek"];
 var BLAB={"konak":["Konaklama","var(--stamp)"],"yemek":["Yeme içme","var(--ochre)"],"ulasim":["Şehir içi ulaşım","var(--line-b)"],"giris":["Müze ve girişler","var(--line-c)"],"vergi":["Konaklama vergisi","var(--muted)"]};
 var BAG=[["Belgeler",["Pasaport ve vize","Sigorta poliçesi çıktısı","Uçak ve otel rezervasyonları","Kimlik kartı","Yurt dışı çıkış harcı ödendi"]],["Elektronik",["Küçük priz çevirici (bazı eski prizler üç delikli L tipi)","Powerbank (el bagajında)","eSIM yüklendi ve denendi","Kulaklık"]],["Giyim",["Rahat yürüyüş ayakkabısı","Omuz ve dizi kapatan kıyafet","Şal ya da ince hırka"]],["Pratik",["Matara","Önde taşınacak küçük çanta","Biraz nakit euro","İlaçlar ve reçeteleri"]]];
-var PLACES=[{"id":"liman","n":"Meis limanı","it":"Λιμάνι Καστελλορίζου · Limani","t":["mahalle","foto","meydan"],"la":36.1489,"lo":29.5918,"h":1,"tk":"free","p":"Ücretsiz","best":"Akşamüstü","acik":"Meis'in tek yerleşimi, at nalı biçimindeki bu koyun çevresine dizilmiş kasabadır. Rıhtım boyunca ahşap balkonlu, renkli panjurlu iki üç katlı neoklasik evler sıralanır. Bu evler, adanın 20. yüzyılın başında denizcilik ve ticaretle zenginleşip yaklaşık on bin kişinin yaşadığı günlerden kalmadır. Kasaba İkinci Dünya Savaşı'nda bombalandı ve 1944'teki yangında büyük bölümü yandı. Halkının çoğu Avustralya'ya göç etti, bugün adada yaklaşık beş yüz kişi yaşar. 1991 yapımı, Oscar ödüllü “Mediterraneo” filmi bu limanda çekildi. Limanın suyu o kadar berraktır ki rıhtımın dibinde deniz kaplumbağalarının yüzdüğünü görürsün.","tip":"Adada kumsal yoktur, denize rıhtımdaki merdivenlerden ve kayalardan girilir. Lokantalar masalarını suyun kenarına kurar, akşam yemeği için rıhtımda otur. Kaplumbağalara dokunma ve yiyecek atma.","ph":"Limanı karşı yakadan, renkli evler ve arkadaki sarp yamaç suya yansırken akşamüstü çek.","s":"meis-limani"},{"id":"kale","n":"Şövalyeler Kalesi","it":"Κάστρο των Ιπποτών · Castello Rosso","t":["tarihi","foto"],"la":36.15063,"lo":29.59512,"h":0.5,"tk":"free","p":"Ücretsiz","best":"Gün batımı","acik":"Limanın doğusundaki kızıl kayalığın tepesinde Aziz Yuhanna Şövalyeleri'nin 14. yüzyılda yaptığı kalenin kalıntıları durur. Şövalyeler kaleye, üstünde durduğu kayanın renginden ötürü “Kızıl Kale” anlamına gelen Castello Rosso dedi ve adanın Kastellorizo adı buradan gelir. Bugün surun bir bölümü ve bir kule ayaktadır. Tepeden liman, Mandraki koyu ve birkaç kilometre ötedeki Kaş açıkça görülür.","tip":"Kaleye limanın doğu ucundan merdivenlerle birkaç dakikada çıkılır. Her zaman açıktır ve ücretsizdir. Kulenin demir merdiveni diktir, dikkatli çık.","ph":"Kulenin üstünden limanı ve arkadaki Türkiye kıyısını gün batımında çek.","s":"sovalyeler-kalesi"},{"id":"likya","n":"Likya kaya mezarı","it":"Λυκιακός Τάφος · Lykiakos Tafos","t":["tarihi","gizli","foto"],"la":36.15117,"lo":29.59483,"h":0.25,"tk":"free","p":"Ücretsiz","best":"Sabah","acik":"Kalenin altındaki kayalığa, denizin hemen üstüne MÖ 4. yüzyılda tapınak cepheli bir mezar oyulmuştur. Bu mezar, karşı kıyıdaki Kaş'ta, Myra'da ve Fethiye'de gördüğün Likya kaya mezarlarının aynısıdır ve Yunanistan'daki tek örnektir. Ada antik çağda Likya kıyısıyla aynı dünyanın parçasıydı.","tip":"Mezara limanın doğu ucundan, kayalığın çevresini dolanan kıyı patikasından ve taş basamaklardan ulaşılır. Basamaklar dik ve korkuluksuzdur.","ph":"Mezarın cephesini patikadan, altındaki denizle birlikte çek.","s":"likya-kaya-mezari"},{"id":"muze","n":"Meis Müzesi","it":"Διαχρονικό Μουσείο Μεγίστης · Diachroniko Mousio","t":["muze","tarihi"],"la":36.15162,"lo":29.59369,"h":0.75,"tk":"gise","p":"5 €","best":"Sabah","acik":"Adanın arkeoloji ve halk kültürü müzesi, kalenin eteğindeki “Konaki” adlı iki katlı taş yapıdadır. Yapının alt katı şövalyeler döneminden kalır, üst katı 19. yüzyılda eklenmiştir. Sergi adanın tarihini sırayla anlatır: antik Megisti'nin yazıtları ve adak taşları, batıklardan çıkan amforalar, eski kiliselerin duvar resimleri ve ikonaları, adanın geleneksel giysileri ve bir Meis evinin mutfağı.","tip":"Müze genellikle 08:30–15:30 açıktır ve salı günleri kapalıdır. Küçük bir adada saatler değişebilir, kapalıysa kapıdaki telefonu ara.","ph":"Geleneksel Meis giysilerinin işlemelerini yakından çek.","s":"meis-muzesi"},{"id":"cami","n":"Osmanlı camisi ve Tarih Koleksiyonu","it":"Οθωμανικό Τέμενος · Kavos","t":["tarihi","mimari","foto"],"la":36.15154,"lo":29.59317,"h":0.5,"tk":"gise","p":"Ücretli","best":"Sabah","acik":"Limanın girişindeki Kavos burnunda, kırmızı kubbesi ve minaresiyle 18. yüzyıldan kalan küçük bir Osmanlı camisi durur. Ada 16. yüzyıldan 20. yüzyılın başına kadar Osmanlı yönetimindeydi. Cami bugün ibadete açık değildir ve adanın 19. yüzyıldan 1948'e uzanan yakın tarihini fotoğraflarla ve belgelerle anlatan Tarih Koleksiyonu'na ev sahipliği yapar: zenginlik yılları, savaş, yangın, göç ve Yunanistan'a katılış.","tip":"Koleksiyon 2026 yazında geçici olarak kapalıydı, gitmeden önce açık olup olmadığını sor. Kapalı olsa da cami limanın en güzel fotoğraf noktalarından biridir. Yanındaki eski fener binası bugün bir kafedir ve önünden denize girilir.","ph":"Camiyi limanın karşı yakasından, kubbesi ve minaresi suya yansırken çek.","s":"osmanli-camisi-ve-tarih-koleksiyonu"},{"id":"katedral","n":"Agios Konstantinos ve Eleni Katedrali","it":"Άγιος Κωνσταντίνος και Ελένη · Horafia","t":["dini","mimari","meydan"],"la":36.14796,"lo":29.59443,"h":0.5,"tk":"free","p":"Ücretsiz","best":"Sabah","acik":"Limanın arkasındaki Horafia Meydanı'nda duran katedral 1835'te yapıldı ve adanın koruyucu azizlerine adanmıştır. Çatısını taşıyan on iki yekpare granit sütun, karşı kıyıdaki Patara'da bulunan Apollon Tapınağı'ndan getirilmiştir. Katedralin yanındaki neoklasik Santrapeia Okulu 1903'te, Meisli zengin bir tüccarın bağışıyla yapıldı. Meydandaki çınarların altında adanın eski lokantalarından biri bulunur.","tip":"Katedral her zaman açık değildir, ayin saatlerinde ya da sabah gel. 21 Mayıs'ta azizlerin yortusu adanın en büyük şenliğidir.","ph":"Katedralin cephesini ve çan kulesini meydandan, çınarlarla birlikte çek.","s":"agios-konstantinos-ve-eleni-katedrali"},{"id":"mandraki","n":"Mandraki koyu","it":"Μανδράκι · Mandraki","t":["mahalle","doga","gizli"],"la":36.1474,"lo":29.59807,"h":0.75,"tk":"free","p":"Ücretsiz","best":"Sabah","acik":"Mandraki, kalenin bulunduğu tepenin öteki yanındaki ikinci, daha küçük ve çok daha sakin limandır. Ana limandan yürüyerek yaklaşık 10 dakika sürer. Kıyısında balıkçı kayıkları, birkaç ev, yıkık eski yapılar ve adanın mezarlığı bulunur. Suyu sığ ve sakindir, sabahları burada da kaplumbağa görülür.","tip":"Limanın kalabalığından uzakta yüzmek için buraya yürü. Gölge azdır, şapka ve su al.","ph":"Koyu ve balıkçı kayıklarını sabah ışığında, arkadaki tepeyle birlikte çek.","s":"mandraki-koyu"},{"id":"adacik","n":"Agios Georgios adacığı","it":"Άγιος Γεώργιος · Agios Georgios","t":["doga","foto"],"la":36.14932,"lo":29.60227,"far":true,"h":3,"tk":"free","p":"Tekne ücretli · şezlong ayrıca","best":"Sabah","acik":"Meis'te kumsal olmadığı için adanın “plajı” bu küçük adacıktır. Limandan kalkan küçük tekneler birkaç dakikada buraya geçer. Adacıkta beyaz bir şapel, şezlonglu yüzme platformları ve küçük bir kafe bulunur. Suyu sığ, turkuaz ve çok berraktır.","tip":"Tekneler sezon boyunca gün içinde gidip gelir, son dönüş saatini binerken sor. Yazın hafta sonları dolar, sabah git.","ph":"Adacığı ve turkuaz suyu yaklaşan tekneden çek.","s":"agios-georgios-adacigi"},{"id":"agiosgeorgios","n":"Agios Georgios tou Vounou Manastırı","it":"Άγιος Γεώργιος του Βουνού · Agios Georgios tou Vounou","t":["dini","doga","foto"],"la":36.14096,"lo":29.59102,"far":true,"h":1.5,"tk":"free","p":"Ücretsiz","best":"Sabah erken","acik":"Kasabanın arkasındaki sarp yamaca zikzak çizen yaklaşık 400 beyaz badanalı basamak, yukarıdaki yaylada duran “Dağdaki Aziz Yorgi” manastırına çıkar. Kale gibi duvarlarla çevrili manastırın avlusu siyah beyaz çakıl taşlarıyla döşelidir. Kilisenin içinden dar bir merdivenle Agios Haralambos'a adanmış bir yeraltı şapeline inilir. Basamakların tepesinden limanın, adacıkların ve Kaş'ın en güzel manzarası görülür.","tip":"Sabah erken ya da akşamüstü çık, basamaklarda gölge yoktur. Manastırın kapısı çoğu zaman kilitlidir, anahtarı kasabada sor. Kapı kapalı olsa da manzara için çıkmaya değer.","ph":"Limanı basamakların tepesinden, at nalı biçimi ve arkadaki Türkiye kıyısı görünecek şekilde çek.","s":"agios-georgios-tou-vounou-manastiri"},{"id":"paleokastro","n":"Paleokastro","it":"Παλαιόκαστρο · Paleokastro","t":["tarihi","doga","gizli"],"la":36.14807,"lo":29.57707,"far":true,"h":2,"tk":"free","p":"Ücretsiz","best":"Akşamüstü","acik":"Paleokastro, antik Megisti'nin akropolisidir ve kasabanın batısındaki yaylanın kenarında durur. MÖ 4. ve 3. yüzyıldan kalan iri taş bloklu surlar, kuleler, sarnıçlar ve sonradan içine yapılmış küçük kiliseler görülür. Antik çağda ada Rodos'a bağlıydı ve bu kale karşı kıyıyı gözetliyordu.","tip":"Kasabadan patikayla yaklaşık 40 dakikada çıkılır. Gölge ve su yoktur, sağlam ayakkabı giy. Alan her zaman açıktır ve ücretsizdir.","ph":"Antik surları ve arkadaki denizi akşamüstü ışığında çek.","s":"paleokastro"},{"id":"mavimagara","n":"Mavi Mağara","it":"Γαλάζιο Σπήλαιο · Galazio Spilaio","t":["doga","foto"],"la":36.12586,"lo":29.57904,"far":true,"h":1.5,"tk":"oner","p":"Tekne ≈ 10–20 €","best":"Sabah erken","acik":"Adanın güneydoğu kıyısındaki Mavi Mağara, Akdeniz'in en büyük deniz mağaralarından biridir. Girişi deniz yüzeyinden yalnızca bir metre kadar yüksektir. Bu yüzden içeri küçük teknelerle, yolcular başlarını eğerek ya da teknenin içine uzanarak girer. İçeride tavan onlarca metre yükselir ve girişten süzülen güneş ışığı suyu parlak maviye boyar. Mağaraya Fokiali de denir, çünkü bir zamanlar Akdeniz fokları burada barınırdı.","tip":"Mağaraya yalnızca deniz sakinken ve sabah saatlerinde girilir. Tekneyi limandaki kaptanlarla bir gün önce konuş. Fiyatı binmeden sor. İçeride yüzmek için mayonu giy.","ph":"İçeriden girişe doğru, mavi ışığın suya vurduğu anı geniş açıyla çek.","s":"mavi-magara"},{"id":"ro","n":"Ro Adası","it":"Ρω · Ro","t":["doga","tarihi","gizli"],"la":36.15508,"lo":29.49963,"far":true,"h":4,"tk":"free","p":"Tekne turu ücretli","best":"Sabah","acik":"Ro, Meis'in yaklaşık 9 kilometre batısındaki ıssız bir adacıktır. Burada yıllarca tek başına yaşayan Despina Ahladioti, 1982'deki ölümüne kadar her sabah adaya Yunan bayrağı çekti ve Yunanistan'da “Ro'nun Hanımefendisi” diye anılır. Mezarı adadadır. Bugün adada küçük bir askerî birlik bulunur. Tekne turları Ro'nun berrak koylarında yüzme molası verir.","tip":"Ro'ya düzenli sefer yoktur, limandaki kaptanlarla tekne turu ayarlanır. Bazı turlar Meis'in doğusundaki Strongili adacığına da uğrar. Burası Yunanistan'ın en doğu ucudur.","ph":"Adacığı ve tepesindeki bayrağı yaklaşan tekneden çek.","s":"ro-adasi"}];
+var PLACES=[{"id":"liman","n":"Meis limanı","it":"Λιμάνι Καστελλορίζου · Limani","t":["mahalle","foto","meydan"],"la":36.1489,"lo":29.5918,"h":1,"tk":"free","p":"Ücretsiz","best":"Akşamüstü","acik":"Meis'in tek yerleşimi, at nalı biçimindeki bu koyun çevresine dizilmiş kasabadır. Rıhtım boyunca ahşap balkonlu, renkli panjurlu iki üç katlı neoklasik evler sıralanır. Bu evler, adanın 20. yüzyılın başında denizcilik ve ticaretle zenginleşip yaklaşık on bin kişinin yaşadığı günlerden kalmadır. Kasaba İkinci Dünya Savaşı'nda bombalandı ve 1944'teki yangında büyük bölümü yandı. Halkının çoğu Avustralya'ya göç etti, bugün adada yaklaşık beş yüz kişi yaşar. 1991 yapımı, Oscar ödüllü “Mediterraneo” filmi bu limanda çekildi. Limanın suyu o kadar berraktır ki rıhtımın dibinde deniz kaplumbağalarının yüzdüğünü görürsün.","tip":"Adada kumsal yoktur, denize rıhtımdaki merdivenlerden ve kayalardan girilir. Lokantalar masalarını suyun kenarına kurar, akşam yemeği için rıhtımda otur. Kaplumbağalara dokunma ve yiyecek atma.","ph":"Limanı karşı yakadan, renkli evler ve arkadaki sarp yamaç suya yansırken akşamüstü çek.","s":"meis-limani","f":1},{"id":"kale","n":"Şövalyeler Kalesi","it":"Κάστρο των Ιπποτών · Castello Rosso","t":["tarihi","foto"],"la":36.15063,"lo":29.59512,"h":0.5,"tk":"free","p":"Ücretsiz","best":"Gün batımı","acik":"Limanın doğusundaki kızıl kayalığın tepesinde Aziz Yuhanna Şövalyeleri'nin 14. yüzyılda yaptığı kalenin kalıntıları durur. Şövalyeler kaleye, üstünde durduğu kayanın renginden ötürü “Kızıl Kale” anlamına gelen Castello Rosso dedi ve adanın Kastellorizo adı buradan gelir. Bugün surun bir bölümü ve bir kule ayaktadır. Tepeden liman, Mandraki koyu ve birkaç kilometre ötedeki Kaş açıkça görülür.","tip":"Kaleye limanın doğu ucundan merdivenlerle birkaç dakikada çıkılır. Her zaman açıktır ve ücretsizdir. Kulenin demir merdiveni diktir, dikkatli çık.","ph":"Kulenin üstünden limanı ve arkadaki Türkiye kıyısını gün batımında çek.","s":"sovalyeler-kalesi","f":1},{"id":"likya","n":"Likya kaya mezarı","it":"Λυκιακός Τάφος · Lykiakos Tafos","t":["tarihi","gizli","foto"],"la":36.15117,"lo":29.59483,"h":0.25,"tk":"free","p":"Ücretsiz","best":"Sabah","acik":"Kalenin altındaki kayalığa, denizin hemen üstüne MÖ 4. yüzyılda tapınak cepheli bir mezar oyulmuştur. Bu mezar, karşı kıyıdaki Kaş'ta, Myra'da ve Fethiye'de gördüğün Likya kaya mezarlarının aynısıdır ve Yunanistan'daki tek örnektir. Ada antik çağda Likya kıyısıyla aynı dünyanın parçasıydı.","tip":"Mezara limanın doğu ucundan, kayalığın çevresini dolanan kıyı patikasından ve taş basamaklardan ulaşılır. Basamaklar dik ve korkuluksuzdur.","ph":"Mezarın cephesini patikadan, altındaki denizle birlikte çek.","s":"likya-kaya-mezari","f":1},{"id":"muze","n":"Meis Müzesi","it":"Διαχρονικό Μουσείο Μεγίστης · Diachroniko Mousio","t":["muze","tarihi"],"la":36.15162,"lo":29.59369,"h":0.75,"tk":"gise","p":"5 €","best":"Sabah","acik":"Adanın arkeoloji ve halk kültürü müzesi, kalenin eteğindeki “Konaki” adlı iki katlı taş yapıdadır. Yapının alt katı şövalyeler döneminden kalır, üst katı 19. yüzyılda eklenmiştir. Sergi adanın tarihini sırayla anlatır: antik Megisti'nin yazıtları ve adak taşları, batıklardan çıkan amforalar, eski kiliselerin duvar resimleri ve ikonaları, adanın geleneksel giysileri ve bir Meis evinin mutfağı.","tip":"Müze genellikle 08:30–15:30 açıktır ve salı günleri kapalıdır. Küçük bir adada saatler değişebilir, kapalıysa kapıdaki telefonu ara.","ph":"Geleneksel Meis giysilerinin işlemelerini yakından çek.","s":"meis-muzesi","f":1},{"id":"cami","n":"Osmanlı camisi ve Tarih Koleksiyonu","it":"Οθωμανικό Τέμενος · Kavos","t":["tarihi","mimari","foto"],"la":36.15154,"lo":29.59317,"h":0.5,"tk":"gise","p":"Ücretli","best":"Sabah","acik":"Limanın girişindeki Kavos burnunda, kırmızı kubbesi ve minaresiyle 18. yüzyıldan kalan küçük bir Osmanlı camisi durur. Ada 16. yüzyıldan 20. yüzyılın başına kadar Osmanlı yönetimindeydi. Cami bugün ibadete açık değildir ve adanın 19. yüzyıldan 1948'e uzanan yakın tarihini fotoğraflarla ve belgelerle anlatan Tarih Koleksiyonu'na ev sahipliği yapar: zenginlik yılları, savaş, yangın, göç ve Yunanistan'a katılış.","tip":"Koleksiyon 2026 yazında geçici olarak kapalıydı, gitmeden önce açık olup olmadığını sor. Kapalı olsa da cami limanın en güzel fotoğraf noktalarından biridir. Yanındaki eski fener binası bugün bir kafedir ve önünden denize girilir.","ph":"Camiyi limanın karşı yakasından, kubbesi ve minaresi suya yansırken çek.","s":"osmanli-camisi-ve-tarih-koleksiyonu","f":1},{"id":"katedral","n":"Agios Konstantinos ve Eleni Katedrali","it":"Άγιος Κωνσταντίνος και Ελένη · Horafia","t":["dini","mimari","meydan"],"la":36.14796,"lo":29.59443,"h":0.5,"tk":"free","p":"Ücretsiz","best":"Sabah","acik":"Limanın arkasındaki Horafia Meydanı'nda duran katedral 1835'te yapıldı ve adanın koruyucu azizlerine adanmıştır. Çatısını taşıyan on iki yekpare granit sütun, karşı kıyıdaki Patara'da bulunan Apollon Tapınağı'ndan getirilmiştir. Katedralin yanındaki neoklasik Santrapeia Okulu 1903'te, Meisli zengin bir tüccarın bağışıyla yapıldı. Meydandaki çınarların altında adanın eski lokantalarından biri bulunur.","tip":"Katedral her zaman açık değildir, ayin saatlerinde ya da sabah gel. 21 Mayıs'ta azizlerin yortusu adanın en büyük şenliğidir.","ph":"Katedralin cephesini ve çan kulesini meydandan, çınarlarla birlikte çek.","s":"agios-konstantinos-ve-eleni-katedrali","f":1},{"id":"mandraki","n":"Mandraki koyu","it":"Μανδράκι · Mandraki","t":["mahalle","doga","gizli"],"la":36.1474,"lo":29.59807,"h":0.75,"tk":"free","p":"Ücretsiz","best":"Sabah","acik":"Mandraki, kalenin bulunduğu tepenin öteki yanındaki ikinci, daha küçük ve çok daha sakin limandır. Ana limandan yürüyerek yaklaşık 10 dakika sürer. Kıyısında balıkçı kayıkları, birkaç ev, yıkık eski yapılar ve adanın mezarlığı bulunur. Suyu sığ ve sakindir, sabahları burada da kaplumbağa görülür.","tip":"Limanın kalabalığından uzakta yüzmek için buraya yürü. Gölge azdır, şapka ve su al.","ph":"Koyu ve balıkçı kayıklarını sabah ışığında, arkadaki tepeyle birlikte çek.","s":"mandraki-koyu","f":1},{"id":"adacik","n":"Agios Georgios adacığı","it":"Άγιος Γεώργιος · Agios Georgios","t":["doga","foto"],"la":36.14932,"lo":29.60227,"far":true,"h":3,"tk":"free","p":"Tekne ücretli · şezlong ayrıca","best":"Sabah","acik":"Meis'te kumsal olmadığı için adanın “plajı” bu küçük adacıktır. Limandan kalkan küçük tekneler birkaç dakikada buraya geçer. Adacıkta beyaz bir şapel, şezlonglu yüzme platformları ve küçük bir kafe bulunur. Suyu sığ, turkuaz ve çok berraktır.","tip":"Tekneler sezon boyunca gün içinde gidip gelir, son dönüş saatini binerken sor. Yazın hafta sonları dolar, sabah git.","ph":"Adacığı ve turkuaz suyu yaklaşan tekneden çek.","s":"agios-georgios-adacigi","f":1},{"id":"agiosgeorgios","n":"Agios Georgios tou Vounou Manastırı","it":"Άγιος Γεώργιος του Βουνού · Agios Georgios tou Vounou","t":["dini","doga","foto"],"la":36.14096,"lo":29.59102,"far":true,"h":1.5,"tk":"free","p":"Ücretsiz","best":"Sabah erken","acik":"Kasabanın arkasındaki sarp yamaca zikzak çizen yaklaşık 400 beyaz badanalı basamak, yukarıdaki yaylada duran “Dağdaki Aziz Yorgi” manastırına çıkar. Kale gibi duvarlarla çevrili manastırın avlusu siyah beyaz çakıl taşlarıyla döşelidir. Kilisenin içinden dar bir merdivenle Agios Haralambos'a adanmış bir yeraltı şapeline inilir. Basamakların tepesinden limanın, adacıkların ve Kaş'ın en güzel manzarası görülür.","tip":"Sabah erken ya da akşamüstü çık, basamaklarda gölge yoktur. Manastırın kapısı çoğu zaman kilitlidir, anahtarı kasabada sor. Kapı kapalı olsa da manzara için çıkmaya değer.","ph":"Limanı basamakların tepesinden, at nalı biçimi ve arkadaki Türkiye kıyısı görünecek şekilde çek.","s":"agios-georgios-tou-vounou-manastiri","f":1},{"id":"paleokastro","n":"Paleokastro","it":"Παλαιόκαστρο · Paleokastro","t":["tarihi","doga","gizli"],"la":36.14807,"lo":29.57707,"far":true,"h":2,"tk":"free","p":"Ücretsiz","best":"Akşamüstü","acik":"Paleokastro, antik Megisti'nin akropolisidir ve kasabanın batısındaki yaylanın kenarında durur. MÖ 4. ve 3. yüzyıldan kalan iri taş bloklu surlar, kuleler, sarnıçlar ve sonradan içine yapılmış küçük kiliseler görülür. Antik çağda ada Rodos'a bağlıydı ve bu kale karşı kıyıyı gözetliyordu.","tip":"Kasabadan patikayla yaklaşık 40 dakikada çıkılır. Gölge ve su yoktur, sağlam ayakkabı giy. Alan her zaman açıktır ve ücretsizdir.","ph":"Antik surları ve arkadaki denizi akşamüstü ışığında çek.","s":"paleokastro","f":1},{"id":"mavimagara","n":"Mavi Mağara","it":"Γαλάζιο Σπήλαιο · Galazio Spilaio","t":["doga","foto"],"la":36.12586,"lo":29.57904,"far":true,"h":1.5,"tk":"oner","p":"Tekne ≈ 10–20 €","best":"Sabah erken","acik":"Adanın güneydoğu kıyısındaki Mavi Mağara, Akdeniz'in en büyük deniz mağaralarından biridir. Girişi deniz yüzeyinden yalnızca bir metre kadar yüksektir. Bu yüzden içeri küçük teknelerle, yolcular başlarını eğerek ya da teknenin içine uzanarak girer. İçeride tavan onlarca metre yükselir ve girişten süzülen güneş ışığı suyu parlak maviye boyar. Mağaraya Fokiali de denir, çünkü bir zamanlar Akdeniz fokları burada barınırdı.","tip":"Mağaraya yalnızca deniz sakinken ve sabah saatlerinde girilir. Tekneyi limandaki kaptanlarla bir gün önce konuş. Fiyatı binmeden sor. İçeride yüzmek için mayonu giy.","ph":"İçeriden girişe doğru, mavi ışığın suya vurduğu anı geniş açıyla çek.","s":"mavi-magara","f":1},{"id":"ro","n":"Ro Adası","it":"Ρω · Ro","t":["doga","tarihi","gizli"],"la":36.15508,"lo":29.49963,"far":true,"h":4,"tk":"free","p":"Tekne turu ücretli","best":"Sabah","acik":"Ro, Meis'in yaklaşık 9 kilometre batısındaki ıssız bir adacıktır. Burada yıllarca tek başına yaşayan Despina Ahladioti, 1982'deki ölümüne kadar her sabah adaya Yunan bayrağı çekti ve Yunanistan'da “Ro'nun Hanımefendisi” diye anılır. Mezarı adadadır. Bugün adada küçük bir askerî birlik bulunur. Tekne turları Ro'nun berrak koylarında yüzme molası verir.","tip":"Ro'ya düzenli sefer yoktur, limandaki kaptanlarla tekne turu ayarlanır. Bazı turlar Meis'in doğusundaki Strongili adacığına da uğrar. Burası Yunanistan'ın en doğu ucudur.","ph":"Adacığı ve tepesindeki bayrağı yaklaşan tekneden çek.","s":"ro-adasi","f":1}];
 var AREAS=[{"id":"liman","n":"Rıhtım (Kordoni)","la":36.1489,"lo":29.5918,"q":"Kastellorizo harbour","tags":["cift","solo","butik"],"price":"≈ 70–200 €","fr":"İlk kez gelenler, suyun kenarında kalmak isteyenler","plus":["Lokantalar, tekneler ve feribot kapıda","Denize kapının önünden girilir"],"minus":["Oda sayısı az, yazın aylar önce dolar","Akşamları lokantaların sesi gelir"],"metro":"Yürüme"},{"id":"perameria","n":"Pera Meria","la":36.1508,"lo":29.5893,"q":"Megisti, Kastellorizo","tags":["cift","lux"],"price":"≈ 100–250 €","fr":"Limanın karşı yakasında sessizlik isteyenler","plus":["Kasabaya karşıdan bakan manzara","Rıhtımın kalabalığından uzak"],"minus":["Lokantalara 10 dakika yürüme","Seçenek çok az"],"metro":"Yürüme"},{"id":"horafia","n":"Horafia ve Mandraki","la":36.14796,"lo":29.59443,"q":"Kastellorizo","tags":["butce","aile"],"price":"≈ 55–130 €","fr":"Daha uygun fiyat ve sakinlik arayanlar","plus":["Rıhtımdan daha ucuz pansiyonlar","Katedral meydanı ve Mandraki koyu yakın"],"minus":["Deniz manzarası az","Rıhtıma 5–10 dakika yürüme"],"metro":"Yürüme"}];
 var MONTHS=[{"m":"Ocak","hi":15,"lo":10,"rain":12,"crowd":1,"price":1,"wear":"Mont, şemsiye","note":"Ada çok sessizdir, lokantaların ve pansiyonların çoğu kapalıdır. Kaş feribotu haftada yalnızca bir iki gün çalışır."},{"m":"Şubat","hi":16,"lo":10,"rain":9,"crowd":1,"price":1,"wear":"Mont, şemsiye","note":"Yılın en sakin ayıdır. Gitmeden önce feribotun ve kalacağın yerin açık olduğunu doğrula."},{"m":"Mart","hi":18,"lo":12,"rain":6,"crowd":1,"price":1,"wear":"Ceket, rüzgârlık","note":"7 Mart, Onikiadalar'ın Yunanistan'a katılışının yıl dönümüdür ve resmî tatildir. 2027'de Temiz Pazartesi 15 Mart'tır."},{"m":"Nisan","hi":21,"lo":14,"rain":3,"crowd":2,"price":2,"wear":"Tişört ve ceket","note":"Feribot seferleri sıklaşır, lokantalar açılmaya başlar. 2027'de Büyük Cuma 30 Nisan'dadır. Yürüyüş için en güzel aydır."},{"m":"Mayıs","hi":26,"lo":18,"rain":2,"crowd":3,"price":3,"wear":"Tişört, akşam için hırka","note":"2027'de Ortodoks Paskalyası 2 Mayıs'tır. 21 Mayıs'ta adanın koruyucu azizlerinin yortusu kutlanır. Deniz ısınır, feribot her gün çalışır."},{"m":"Haziran","hi":30,"lo":22,"rain":0,"crowd":4,"price":4,"wear":"İnce kıyafet, şapka, mayo","note":"Deniz ılıktır ve sakin sabahlarda Mavi Mağara'ya girilir. Gezmek için en dengeli aydır."},{"m":"Temmuz","hi":33,"lo":25,"rain":0,"crowd":5,"price":5,"wear":"İnce kıyafet, şapka, mayo","note":"Çok sıcaktır. 20 Temmuz'daki İlyas Peygamber yortusunda adalılar giysileriyle denize atlar. Odalar aylar önce dolar."},{"m":"Ağustos","hi":33,"lo":25,"rain":0,"crowd":5,"price":5,"wear":"İnce kıyafet, şapka, mayo","note":"Avustralya'daki Meisliler adaya döner ve ada en kalabalık hâlini yaşar. Ay sonunda belgesel festivali yapılır."},{"m":"Eylül","hi":30,"lo":22,"rain":1,"crowd":4,"price":4,"wear":"Tişört, mayo","note":"Deniz en sıcak hâlindedir. 13 Eylül'de adanın 1943'teki kurtuluşu kutlanır. Kalabalık azalır."},{"m":"Ekim","hi":25,"lo":18,"rain":4,"crowd":2,"price":2,"wear":"Tişört ve ceket","note":"Denize hâlâ girilir. Ay sonunda feribot seferleri azalır ve lokantalar kapanmaya başlar."},{"m":"Kasım","hi":20,"lo":14,"rain":7,"crowd":1,"price":1,"wear":"Ceket, şemsiye","note":"Sezon biter. Müze kış saatlerine geçer, ada kendi sessiz hayatına döner."},{"m":"Aralık","hi":17,"lo":11,"rain":12,"crowd":1,"price":1,"wear":"Mont, şemsiye","note":"Rüzgârlı havada feribotlar iptal olabilir. 25 ve 26 Aralık'ta ve 1 Ocak'ta müze kapalıdır."}];
 var EVENTS=[[2,"7 Mart","Onikiadalar'ın Yunanistan'a katılışı","1948'deki birleşmenin yıl dönümü adada resmî tatildir ve rıhtımda tören yapılır.","RESMİ"],[2,"25 Mart","Bağımsızlık Günü","1821 ayaklanmasının yıl dönümünde rıhtımda okul çocuklarının geçit töreni yapılır.","RESMİ"],[3,"30 Nisan 2027","Büyük Cuma","Paskalyadan önceki cuma akşamı çiçeklerle süslü Epitafios alayı rıhtım boyunca yürür. Ertesi gece yarısı mumlar yakılır ve Paskalya kutlanır.","DİNİ"],[4,"21 Mayıs","Agios Konstantinos ve Eleni yortusu","Adanın koruyucu azizlerinin günü katedralde ayinle ve Horafia Meydanı'nda müzik, dans ve yemekle kutlanır.","DİNİ"],[6,"20 Temmuz","İlyas Peygamber yortusu","Adanın en eğlenceli geleneğinde herkes giysileriyle limana atlar ve rıhtımdan geçenler de suya atılır.","GELENEK"],[7,"Ağustos sonu","Beyond Borders Belgesel Festivali","Limanda kurulan açık hava perdelerinde bir hafta boyunca uluslararası belgeseller gösterilir.","SİNEMA"],[8,"13 Eylül","Meis'in kurtuluşu","Adanın 1943'te İtalyan yönetiminden çıkışının yıl dönümü törenlerle ve şenlikle kutlanır.","RESMİ"],[9,"28 Ekim","Ohi Günü","Yunanistan'ın 1940'ta İtalya'nın teslim olma çağrısına “hayır” demesinin yıl dönümünde rıhtımda geçit töreni yapılır.","RESMİ"]];
@@ -1306,7 +1306,7 @@ var BUDGET={"eko":{"konak":60,"yemek":25,"ulasim":2,"giris":5,"vergi":1.5},"orta
 var HATLAR=[];
 var SU=[];
 var PARKS=[];
-var VISA={"bordo":{"s1":"Yunanistan · Schengen","s2":"Vize gerekli","s3":"C tipi","h":"Bordo pasaportla Schengen vizesi gerekiyor.","b":"Kısa süreli (C tipi) Schengen vizesi, 180 günde 90 güne kadar kalmana izin verir ve bütün Schengen ülkelerinde geçerlidir. Başvuru adımları, belgeler ve ücretler Yunanistan vize rehberinde.","pts":["Başvuru: en erken 6 ay, en geç 15 gün önce","Karar: genelde 15 gün","Ücret: 90 € + başvuru merkezinin hizmet bedeli"],"proc":false,"mrz":"TUR"},"yesil":{"s1":"Yunanistan · Schengen","s2":"Vizesiz","s3":"90 gün / 180 gün","h":"Yeşil (hususi) pasaportla vize gerekmez.","b":"Hususi pasaport sahipleri Schengen bölgesine vizesiz girer. Yine de 180 günde 90 gün kuralı ve sınırdaki biyometrik kayıt geçerli.","pts":["Pasaportun son 10 yılda verilmiş ve dönüşten sonra 3 ay geçerli olmalı","Sınırda dönüş bileti ve konaklama sorulabilir","Seyahat sigortası zorunlu değil ama şiddetle önerilir"],"proc":false,"mrz":"TUR"},"gri":{"s1":"Yunanistan · Schengen","s2":"Vizesiz","s3":"90 gün / 180 gün","h":"Gri (hizmet) pasaportla vize gerekmez.","b":"Hizmet pasaportu sahipleri Schengen bölgesine vizesiz girer. Görev seyahatinde kurum yazısını yanında taşı. Durumu seyahatten önce konsolosluktan teyit et.","pts":["180 günde en fazla 90 gün","Sınırda seyahat amacı sorulabilir","Biyometrik giriş kaydı (EES) yapılır"],"proc":false,"mrz":"TUR"},"siyah":{"s1":"Yunanistan · Schengen","s2":"Vizesiz","s3":"Diplomatik","h":"Diplomatik pasaportla vize gerekmez.","b":"Diplomatik pasaport sahipleri vizesiz girer. Görevli olarak gidiyorsan ayrıca akreditasyon kuralları uygulanır.","pts":["180 günde en fazla 90 gün","Görev seyahatinde nota ve akreditasyon","Biyometrik giriş kaydı (EES) yapılır"],"proc":false,"mrz":"TUR"},"EU":{"s1":"Yunanistan · AB","s2":"Vize yok","s3":"Kimlik kartı yeterli","h":"AB vatandaşı olarak vize gerekmez.","b":"Geçerli kimlik kartı ya da pasaportla serbestçe girersin. Üç aya kadar kalmak için hiçbir işlem gerekmez, daha uzun kalacaksan oturma kaydı yaptırman gerekir. Avrupa Sağlık Sigortası Kartını (EHIC) yanına al.","pts":["Kimlik kartı ya da pasaport yeterli","EES kaydı AB vatandaşlarına uygulanmaz","Çifte vatandaşsan AB belgenle gir"],"proc":false,"mrz":"EUE"},"AZ":{"s1":"Dosya hazırlanıyor","s2":"Yakında","s3":"Azerbaycan pasaportu","h":"Azerbaycan pasaportu için dosya hazırlanıyor.","b":"Şimdilik vize bilgisi yalnızca Türkiye ve AB vatandaşları için hazır. Her uyruğun kendi vize sayfası hazırlanıyor.","pts":["Azerbaycan vatandaşları Schengen vizesine tabidir","Başvuru merkezi ve belge listesi hazırlanıyor"],"proc":false,"mrz":"AZE"},"XX":{"s1":"Dosya hazırlanıyor","s2":"Yakında","s3":"Diğer uyruklar","h":"Bu uyruk için dosya hazırlanıyor.","b":"Şimdilik vize bilgisi yalnızca Türkiye ve AB vatandaşları için hazır. Her uyruğun kendi vize sayfası hazırlanıyor.","pts":[],"proc":false,"mrz":"XXX"}};
+var VISA={"bordo":{"s1":"Yunanistan","s2":"Schengen vizesi gerekir","s3":"Turistik seyahat","h":"Schengen vizesi gerekir","b":"Türkiye’nin bordo (umuma mahsus) pasaportuyla kısa turistik ziyaret için kısa süreli Schengen vizesi gerekir.","pts":["Birden çok Schengen ülkesine gideceksen başvurunu ana varış ülkesine yap. Turistik bir rotada ülkelerde eşit süre kalacaksan ilk giriş ülkesinin yetkili temsilciliğine başvur.","Kalış sınırı, vizenin izin verdiği süre ve giriş sayısı içinde, Schengen bölgesinde herhangi bir 180 günde en fazla 90 gündür.","Bir Schengen ülkesinden geçerli oturum iznin veya uzun süreli vizen varsa diğer Schengen ülkelerine kısa ziyaret koşullarını ayrıca kontrol et."],"proc":false,"mrz":"TUR"},"yesil":{"s1":"Yunanistan","s2":"Kısa turistik ziyarette vizesiz","s3":"Turistik seyahat","h":"Kısa turistik ziyarette vizesiz","b":"Bu pasaportla kısa turistik seyahatte vize muafiyeti uygulanır. İzin verilen kalış süresini resmî kaynaktan kontrol et.","pts":[],"proc":false,"mrz":"TUR"},"gri":{"s1":"Yunanistan","s2":"Kısa turistik ziyarette vizesiz","s3":"Turistik seyahat","h":"Kısa turistik ziyarette vizesiz","b":"Bu pasaportla kısa turistik seyahatte vize muafiyeti uygulanır. İzin verilen kalış süresini resmî kaynaktan kontrol et.","pts":[],"proc":false,"mrz":"TUR"},"siyah":{"s1":"Yunanistan","s2":"Kısa turistik ziyarette vizesiz","s3":"Turistik seyahat","h":"Kısa turistik ziyarette vizesiz","b":"Bu pasaportla kısa turistik seyahatte vize muafiyeti uygulanır. İzin verilen kalış süresini resmî kaynaktan kontrol et.","pts":[],"proc":false,"mrz":"TUR"},"EU":{"s1":"Yunanistan","s2":"Giriş koşullarına bak","s3":"Turistik seyahat","h":"Pasaport türüne göre koşullar","b":"Güncel koşulları vize rehberindeki resmî kaynaktan kontrol et.","pts":[],"proc":false,"mrz":"EUE"},"GB":{"s1":"Yunanistan","s2":"Vizesiz · 90/180 gün","s3":"Turistik seyahat","h":"Vizesiz · 90/180 gün","b":"British citizen pasaportuyla turistik ziyaretlerde herhangi bir 180 günde en fazla 90 gün vizesiz kalabilirsin. Sınır, Schengen ülkelerindeki kısa ziyaretlerin toplamına uygulanır.","pts":["Schengen’e girdiğin gün pasaportunun verilişinin üzerinden 10 yıldan az geçmiş olmalı. Pasaport, bölgeden ayrılacağın tarihten sonra en az üç ay geçerli olmalı.","Ayrı bir seyahat izni uygulamasının seyahat tarihindeki durumunu Avrupa Birliği’nin resmî sayfasından kontrol et."],"proc":false,"mrz":"GBR"},"AZ":{"s1":"Yunanistan","s2":"Giriş koşullarına bak","s3":"Turistik seyahat","h":"Pasaport türüne göre koşullar","b":"Güncel koşulları vize rehberindeki resmî kaynaktan kontrol et.","pts":[],"proc":false,"mrz":"AZE"},"XX":{"s1":"Yunanistan","s2":"Giriş koşullarına bak","s3":"Turistik seyahat","h":"Pasaport türüne göre koşullar","b":"Güncel koşulları vize rehberindeki resmî kaynaktan kontrol et.","pts":[],"proc":false,"mrz":"XXX"},"US":{"s1":"Yunanistan","s2":"Vizesiz · 90/180 gün","s3":"Turistik seyahat","h":"Vizesiz · 90/180 gün","b":"ABD pasaportuyla kısa turistik ziyaret için Schengen vizesi gerekmez. Herhangi bir 180 günlük dönemde en fazla 90 gün kalabilirsin. Süre, Schengen ülkelerindeki kısa ziyaretlerin toplamıdır.","pts":["Pasaportun Schengen’e girişte son 10 yıl içinde verilmiş olmalı ve bölgeden ayrılacağın tarihten sonra en az üç ay geçerli olmalı.","Avrupa Seyahat Bilgi ve Yetkilendirme Sistemi’nin seyahat tarihindeki durumunu Avrupa Birliği’nin resmî sayfasından kontrol et."],"proc":false,"mrz":"US"},"CA":{"s1":"Yunanistan","s2":"Vizesiz · 90/180 gün","s3":"Turistik seyahat","h":"Vizesiz · 90/180 gün","b":"Kanada pasaportuyla kısa turistik gezi için Schengen vizesi gerekmez. Schengen ülkelerindeki kısa kalışların toplamı herhangi bir 180 günde 90 günü aşmamalı.","pts":[],"proc":false,"mrz":"CA"},"DE":{"s1":"Yunanistan","s2":"Vizesiz · AB vatandaşı","s3":"Turistik seyahat","h":"Vizesiz · AB vatandaşı","b":"Almanya pasaportuyla veya seyahate uygun ulusal kimlik kartıyla giriş yapabilirsin. Uzun kalış için yerel kayıt kuralları uygulanabilir.","pts":[],"proc":false,"mrz":"DE"},"AT":{"s1":"Yunanistan","s2":"Vizesiz · AB vatandaşı","s3":"Turistik seyahat","h":"Vizesiz · AB vatandaşı","b":"Avusturya pasaportuyla veya seyahate uygun ulusal kimlik kartıyla giriş yapabilirsin. Uzun kalış için yerel kayıt kuralları uygulanabilir.","pts":[],"proc":false,"mrz":"AT"},"BE":{"s1":"Yunanistan","s2":"Vizesiz · AB vatandaşı","s3":"Turistik seyahat","h":"Vizesiz · AB vatandaşı","b":"Belçika pasaportuyla veya seyahate uygun ulusal kimlik kartıyla giriş yapabilirsin. Uzun kalış için yerel kayıt kuralları uygulanabilir.","pts":[],"proc":false,"mrz":"BE"},"BG":{"s1":"Yunanistan","s2":"Vizesiz · AB vatandaşı","s3":"Turistik seyahat","h":"Vizesiz · AB vatandaşı","b":"Bulgaristan pasaportuyla veya seyahate uygun ulusal kimlik kartıyla giriş yapabilirsin. Uzun kalış için yerel kayıt kuralları uygulanabilir.","pts":[],"proc":false,"mrz":"BG"},"CZ":{"s1":"Yunanistan","s2":"Vizesiz · AB vatandaşı","s3":"Turistik seyahat","h":"Vizesiz · AB vatandaşı","b":"Çekya pasaportuyla veya seyahate uygun ulusal kimlik kartıyla giriş yapabilirsin. Uzun kalış için yerel kayıt kuralları uygulanabilir.","pts":[],"proc":false,"mrz":"CZ"},"DK":{"s1":"Yunanistan","s2":"Vizesiz · AB vatandaşı","s3":"Turistik seyahat","h":"Vizesiz · AB vatandaşı","b":"Danimarka pasaportuyla veya seyahate uygun ulusal kimlik kartıyla giriş yapabilirsin. Uzun kalış için yerel kayıt kuralları uygulanabilir.","pts":[],"proc":false,"mrz":"DK"},"EE":{"s1":"Yunanistan","s2":"Vizesiz · AB vatandaşı","s3":"Turistik seyahat","h":"Vizesiz · AB vatandaşı","b":"Estonya pasaportuyla veya seyahate uygun ulusal kimlik kartıyla giriş yapabilirsin. Uzun kalış için yerel kayıt kuralları uygulanabilir.","pts":[],"proc":false,"mrz":"EE"},"FI":{"s1":"Yunanistan","s2":"Vizesiz · AB vatandaşı","s3":"Turistik seyahat","h":"Vizesiz · AB vatandaşı","b":"Finlandiya pasaportuyla veya seyahate uygun ulusal kimlik kartıyla giriş yapabilirsin. Uzun kalış için yerel kayıt kuralları uygulanabilir.","pts":[],"proc":false,"mrz":"FI"},"FR":{"s1":"Yunanistan","s2":"Vizesiz · AB vatandaşı","s3":"Turistik seyahat","h":"Vizesiz · AB vatandaşı","b":"Fransa pasaportuyla veya seyahate uygun ulusal kimlik kartıyla giriş yapabilirsin. Uzun kalış için yerel kayıt kuralları uygulanabilir.","pts":[],"proc":false,"mrz":"FR"},"HR":{"s1":"Yunanistan","s2":"Vizesiz · AB vatandaşı","s3":"Turistik seyahat","h":"Vizesiz · AB vatandaşı","b":"Hırvatistan pasaportuyla veya seyahate uygun ulusal kimlik kartıyla giriş yapabilirsin. Uzun kalış için yerel kayıt kuralları uygulanabilir.","pts":[],"proc":false,"mrz":"HR"},"NL":{"s1":"Yunanistan","s2":"Vizesiz · AB vatandaşı","s3":"Turistik seyahat","h":"Vizesiz · AB vatandaşı","b":"Hollanda pasaportuyla veya seyahate uygun ulusal kimlik kartıyla giriş yapabilirsin. Uzun kalış için yerel kayıt kuralları uygulanabilir.","pts":[],"proc":false,"mrz":"NL"},"IE":{"s1":"Yunanistan","s2":"Vizesiz · AB vatandaşı","s3":"Turistik seyahat","h":"Vizesiz · AB vatandaşı","b":"İrlanda pasaportuyla veya seyahate uygun ulusal kimlik kartıyla giriş yapabilirsin. Uzun kalış için yerel kayıt kuralları uygulanabilir.","pts":[],"proc":false,"mrz":"IE"},"ES":{"s1":"Yunanistan","s2":"Vizesiz · AB vatandaşı","s3":"Turistik seyahat","h":"Vizesiz · AB vatandaşı","b":"İspanya pasaportuyla veya seyahate uygun ulusal kimlik kartıyla giriş yapabilirsin. Uzun kalış için yerel kayıt kuralları uygulanabilir.","pts":[],"proc":false,"mrz":"ES"},"SE":{"s1":"Yunanistan","s2":"Vizesiz · AB vatandaşı","s3":"Turistik seyahat","h":"Vizesiz · AB vatandaşı","b":"İsveç pasaportuyla veya seyahate uygun ulusal kimlik kartıyla giriş yapabilirsin. Uzun kalış için yerel kayıt kuralları uygulanabilir.","pts":[],"proc":false,"mrz":"SE"},"IT":{"s1":"Yunanistan","s2":"Vizesiz · AB vatandaşı","s3":"Turistik seyahat","h":"Vizesiz · AB vatandaşı","b":"İtalya vatandaşı olarak geçerli İtalya pasaportuyla veya seyahate uygun ulusal kimlik kartınla giriş yapabilirsin. Uzun süreli yaşam veya çalışma için yerel kayıt koşullarını kontrol et.","pts":[],"proc":false,"mrz":"IT"},"CY":{"s1":"Yunanistan","s2":"Vizesiz · AB vatandaşı","s3":"Turistik seyahat","h":"Vizesiz · AB vatandaşı","b":"Kıbrıs Cumhuriyeti pasaportuyla veya seyahate uygun ulusal kimlik kartıyla giriş yapabilirsin. Uzun kalış için yerel kayıt kuralları uygulanabilir.","pts":[],"proc":false,"mrz":"CY"},"LV":{"s1":"Yunanistan","s2":"Vizesiz · AB vatandaşı","s3":"Turistik seyahat","h":"Vizesiz · AB vatandaşı","b":"Letonya pasaportuyla veya seyahate uygun ulusal kimlik kartıyla giriş yapabilirsin. Uzun kalış için yerel kayıt kuralları uygulanabilir.","pts":[],"proc":false,"mrz":"LV"},"LT":{"s1":"Yunanistan","s2":"Vizesiz · AB vatandaşı","s3":"Turistik seyahat","h":"Vizesiz · AB vatandaşı","b":"Litvanya pasaportuyla veya seyahate uygun ulusal kimlik kartıyla giriş yapabilirsin. Uzun kalış için yerel kayıt kuralları uygulanabilir.","pts":[],"proc":false,"mrz":"LT"},"LU":{"s1":"Yunanistan","s2":"Vizesiz · AB vatandaşı","s3":"Turistik seyahat","h":"Vizesiz · AB vatandaşı","b":"Lüksemburg pasaportuyla veya seyahate uygun ulusal kimlik kartıyla giriş yapabilirsin. Uzun kalış için yerel kayıt kuralları uygulanabilir.","pts":[],"proc":false,"mrz":"LU"},"HU":{"s1":"Yunanistan","s2":"Vizesiz · AB vatandaşı","s3":"Turistik seyahat","h":"Vizesiz · AB vatandaşı","b":"Macaristan pasaportuyla veya seyahate uygun ulusal kimlik kartıyla giriş yapabilirsin. Uzun kalış için yerel kayıt kuralları uygulanabilir.","pts":[],"proc":false,"mrz":"HU"},"MT":{"s1":"Yunanistan","s2":"Vizesiz · AB vatandaşı","s3":"Turistik seyahat","h":"Vizesiz · AB vatandaşı","b":"Malta pasaportuyla veya seyahate uygun ulusal kimlik kartıyla giriş yapabilirsin. Uzun kalış için yerel kayıt kuralları uygulanabilir.","pts":[],"proc":false,"mrz":"MT"},"PL":{"s1":"Yunanistan","s2":"Vizesiz · AB vatandaşı","s3":"Turistik seyahat","h":"Vizesiz · AB vatandaşı","b":"Polonya pasaportuyla veya seyahate uygun ulusal kimlik kartıyla giriş yapabilirsin. Uzun kalış için yerel kayıt kuralları uygulanabilir.","pts":[],"proc":false,"mrz":"PL"},"PT":{"s1":"Yunanistan","s2":"Vizesiz · AB vatandaşı","s3":"Turistik seyahat","h":"Vizesiz · AB vatandaşı","b":"Portekiz pasaportuyla veya seyahate uygun ulusal kimlik kartıyla giriş yapabilirsin. Uzun kalış için yerel kayıt kuralları uygulanabilir.","pts":[],"proc":false,"mrz":"PT"},"RO":{"s1":"Yunanistan","s2":"Vizesiz · AB vatandaşı","s3":"Turistik seyahat","h":"Vizesiz · AB vatandaşı","b":"Romanya pasaportuyla veya seyahate uygun ulusal kimlik kartıyla giriş yapabilirsin. Uzun kalış için yerel kayıt kuralları uygulanabilir.","pts":[],"proc":false,"mrz":"RO"},"SK":{"s1":"Yunanistan","s2":"Vizesiz · AB vatandaşı","s3":"Turistik seyahat","h":"Vizesiz · AB vatandaşı","b":"Slovakya pasaportuyla veya seyahate uygun ulusal kimlik kartıyla giriş yapabilirsin. Uzun kalış için yerel kayıt kuralları uygulanabilir.","pts":[],"proc":false,"mrz":"SK"},"SI":{"s1":"Yunanistan","s2":"Vizesiz · AB vatandaşı","s3":"Turistik seyahat","h":"Vizesiz · AB vatandaşı","b":"Slovenya pasaportuyla veya seyahate uygun ulusal kimlik kartıyla giriş yapabilirsin. Uzun kalış için yerel kayıt kuralları uygulanabilir.","pts":[],"proc":false,"mrz":"SI"},"GR":{"s1":"Yunanistan","s2":"Vatandaş girişi","s3":"Turistik seyahat","h":"Vatandaş girişi","b":"Yunanistan pasaportuyla ülkene vatandaş olarak giriş yaparsın. Geçerli pasaportunu yanında taşı.","pts":[],"proc":false,"mrz":"GR"},"AL":{"s1":"Yunanistan","s2":"Biyometrik pasaportla vizesiz · 90/180 gün","s3":"Turistik seyahat","h":"Biyometrik pasaportla vizesiz · 90/180 gün","b":"Arnavutluk tarafından verilen biyometrik pasaportla kısa turistik gezi için Schengen vizesi gerekmez. Schengen ülkelerindeki kısa kalışların toplamı herhangi bir 180 günde 90 günü aşmamalı.","pts":["Biyometrik olmayan bir pasaport kullanıyorsan vize gerekip gerekmediğini yetkili temsilcilikten kontrol et."],"proc":false,"mrz":"AL"},"BA":{"s1":"Yunanistan","s2":"Biyometrik pasaportla vizesiz · 90/180 gün","s3":"Turistik seyahat","h":"Biyometrik pasaportla vizesiz · 90/180 gün","b":"Bosna-Hersek tarafından verilen biyometrik pasaportla kısa turistik gezi için Schengen vizesi gerekmez. Schengen ülkelerindeki kısa kalışların toplamı herhangi bir 180 günde 90 günü aşmamalı.","pts":["Biyometrik olmayan bir pasaport kullanıyorsan vize gerekip gerekmediğini yetkili temsilcilikten kontrol et."],"proc":false,"mrz":"BA"},"ME":{"s1":"Yunanistan","s2":"Biyometrik pasaportla vizesiz · 90/180 gün","s3":"Turistik seyahat","h":"Biyometrik pasaportla vizesiz · 90/180 gün","b":"Karadağ tarafından verilen biyometrik pasaportla kısa turistik gezi için Schengen vizesi gerekmez. Schengen ülkelerindeki kısa kalışların toplamı herhangi bir 180 günde 90 günü aşmamalı.","pts":["Biyometrik olmayan bir pasaport kullanıyorsan vize gerekip gerekmediğini yetkili temsilcilikten kontrol et."],"proc":false,"mrz":"ME"},"XK":{"s1":"Yunanistan","s2":"Biyometrik pasaportla vizesiz · 90/180 gün","s3":"Turistik seyahat","h":"Biyometrik pasaportla vizesiz · 90/180 gün","b":"Kosova tarafından verilen biyometrik pasaportla kısa turistik gezi için Schengen vizesi gerekmez. Schengen ülkelerindeki kısa kalışların toplamı herhangi bir 180 günde 90 günü aşmamalı.","pts":["Biyometrik olmayan bir pasaport kullanıyorsan vize gerekip gerekmediğini yetkili temsilcilikten kontrol et."],"proc":false,"mrz":"XK"},"MK":{"s1":"Yunanistan","s2":"Biyometrik pasaportla vizesiz · 90/180 gün","s3":"Turistik seyahat","h":"Biyometrik pasaportla vizesiz · 90/180 gün","b":"Kuzey Makedonya tarafından verilen biyometrik pasaportla kısa turistik gezi için Schengen vizesi gerekmez. Schengen ülkelerindeki kısa kalışların toplamı herhangi bir 180 günde 90 günü aşmamalı.","pts":["Biyometrik olmayan bir pasaport kullanıyorsan vize gerekip gerekmediğini yetkili temsilcilikten kontrol et."],"proc":false,"mrz":"MK"},"RS":{"s1":"Yunanistan","s2":"Biyometrik pasaportla vizesiz · 90/180 gün","s3":"Turistik seyahat","h":"Biyometrik pasaportla vizesiz · 90/180 gün","b":"Sırbistan tarafından verilen biyometrik pasaportla kısa turistik gezi için Schengen vizesi gerekmez. Schengen ülkelerindeki kısa kalışların toplamı herhangi bir 180 günde 90 günü aşmamalı.","pts":["Biyometrik olmayan bir pasaport kullanıyorsan vize gerekip gerekmediğini yetkili temsilcilikten kontrol et."],"proc":false,"mrz":"RS"}};
 var DOCS={"common":[],"calisan":[],"isveren":[],"ogrenci":[],"emekli":[]};
 var DOCT={};
 var SPOR="";
@@ -1326,8 +1326,14 @@ function togglePlan(id){var i=S.plan.indexOf(id);if(i>-1){S.plan.splice(i,1);S.v
 /* ============ BİÇİMLEME ============ */
 function fmtMin(m){m=Math.round(m);if(m<60)return m+" dk";var h=Math.floor(m/60),r=m%60;return r?h+" sa "+r+" dk":h+" sa";}
 function fmtH(h){return fmtMin(h*60);}
-function dec(n,d){return n.toFixed(d==null?1:d).replace(".",",");}
-function fmtDays(d){return d<=0.5?"yarım gün":dec(d,d%1?1:0)+" gün";}
+var englishPlan=document.documentElement.lang==="en";
+var italianPlan=document.documentElement.lang==="it";
+function dec(n,d){var value=n.toFixed(d==null?1:d);return englishPlan?value:value.replace(".",",");}
+function dayLabel(day){return englishPlan||italianPlan?"Day "+day:day+". gün";}
+function dayUnit(days){return englishPlan||italianPlan?(Number(days)===1?" day":" days"):" gün";}
+function placeUnit(places){return englishPlan||italianPlan?(places===1?" place":" places"):" yer";}
+function dayDuration(days){return days+dayUnit(days);}
+function fmtDays(d){return d<=0.5?"yarım gün":dayDuration(dec(d,d%1?1:0));}
 function eur(n){return Math.round(n).toLocaleString("tr-TR")+" €";}
 
 /* ============ COĞRAFYA VE SÜRE HESABI ============ */
@@ -1452,8 +1458,8 @@ function drawRotaMap(st){
   var it=st.n?st.it:[],bA=areaById[S.base]&&!areaById[S.base].far?areaById[S.base]:areaById[C.us],mapDays=[];
   it.forEach(function(d,i){if(d.some(function(x){return !x.p.far;}))mapDays.push(i);});
   if(mapDays.indexOf(rFocus)<0)rFocus=-1;
-  var chips=mapDays.length>1?'<div class="rchips" role="group" aria-label="Haritada gün seç"><button class="rchip" type="button" data-rday="-1" aria-pressed="'+(rFocus<0)+'">Tüm günler</button>'+mapDays.map(function(i){return '<button class="rchip" type="button" data-rday="'+i+'" aria-pressed="'+(rFocus===i)+'" style="--c:'+DAYV[i%4]+';--on-c:'+DAYON[i%4]+'"><i></i>'+(i+1)+'. gün</button>';}).join("")+'</div>':"";
-  var leg='<ul class="rleg">'+it.map(function(d,i){var far=d.every(function(x){return x.p.far;});return '<li style="--c:'+DAYV[i%4]+'"><span class="sw'+(far?" far":"")+'"></span>'+(i+1)+'. gün'+(far?': '+esc(d.map(function(x){return shortN(x.p);}).join(", "))+' (şehir dışı, haritada yok)':' · '+d.length+' yer')+'</li>';}).join("")+'<li><span class="hs"></span>Otelin: '+esc(bA.n)+'</li><li><span class="mt"></span>'+esc(C.toplu.harita.charAt(0).toLocaleUpperCase("tr")+C.toplu.harita.slice(1))+'</li></ul>';
+  var chips=mapDays.length>1?'<div class="rchips" role="group" aria-label="Haritada gün seç"><button class="rchip" type="button" data-rday="-1" aria-pressed="'+(rFocus<0)+'">Tüm günler</button>'+mapDays.map(function(i){return '<button class="rchip" type="button" data-rday="'+i+'" aria-pressed="'+(rFocus===i)+'" style="--c:'+DAYV[i%4]+';--on-c:'+DAYON[i%4]+'"><i></i>'+dayLabel(i+1)+'</button>';}).join("")+'</div>':"";
+  var leg='<ul class="rleg">'+it.map(function(d,i){var far=d.every(function(x){return x.p.far;});return '<li style="--c:'+DAYV[i%4]+'"><span class="sw'+(far?" far":"")+'"></span>'+dayLabel(i+1)+(far?': '+esc(d.map(function(x){return shortN(x.p);}).join(", "))+' (şehir dışı, haritada yok)':' · '+d.length+' yer')+'</li>';}).join("")+'<li><span class="hs"></span>Otelin: '+esc(bA.n)+'</li><li><span class="mt"></span>'+esc(C.toplu.harita.charAt(0).toLocaleUpperCase("tr")+C.toplu.harita.slice(1))+'</li></ul>';
   $("#rmapBox").innerHTML='<div class="rmapw">'+chips+routeMap({base:bA,route:it,focus:rFocus,visited:vis,label:st.n?"Rotanın haritası. Numaralar ziyaret sırasını, renkler günleri gösterir.":"Rota haritası"})+leg+'</div>';
 }
 function rHl(e,on){var t=e.target.closest&&e.target.closest("[data-pid]");if(!t)return;var id=t.getAttribute("data-pid");$$('#rdays [data-pid="'+id+'"],#rmapBox [data-pid="'+id+'"]').forEach(function(g){g.classList.toggle("hl",on);});}
@@ -1476,51 +1482,98 @@ var VW=[0,-61,900,562.5],VE=[386,112,170,106.25],curVB=VE.slice(),zoomed=true;
 function setVB(v){curVB=v;var w=$("#world");if(w)w.setAttribute("viewBox",v.map(function(n){return n.toFixed(2);}).join(" "));}
 function animVB(to,ms){var from=curVB.slice();if(reduce){setVB(to);return;}var t0=performance.now();function f(t){var k=Math.min(1,(t-t0)/ms),e=k<0.5?4*k*k*k:1-Math.pow(-2*k+2,3)/2;setVB(from.map(function(a,i){return a+(to[i]-a)*e;}));if(k<1)requestAnimationFrame(f);}requestAnimationFrame(f);}
 function mapFb(){var f=$("#mapFallback");f.textContent="Harita yüklenemedi. Gideceğin şehri varış alanından seçebilirsin.";f.hidden=false;}
-function renderWorld(){
+var planTercih=$("[data-plan-tercih]");
+var planDili=document.documentElement.lang;
+var planYerel=planDili==="en"||planDili==="it";
+function planKalkis(){return planTercih||planYerel ? window.seyyahTercih?.kalkisSehri() : {id:"istanbul",ad:"İstanbul",ulke:"TR",la:41.01,lo:28.97};}
+function planRotaYaz(){
+  var c=planKalkis();
+  $("#mapCap").textContent=c ? c.ad+" → "+C.ad+(c.id==="istanbul" ? " · uçuş "+C.ucus : "") : C.ad+(planTercih ? " · kalkış şehrini seyahat tercihlerinden seçebilirsin." : "");
+  $("#world").setAttribute("aria-label",c&&Number.isFinite(c.la) ? c.ad+" ile "+C.ad+" arasındaki uçuş çizgisi" : "Dünya haritasında "+C.ad);
+}
+function renderWorld(guncelle){
   var W=window.__WORLD,svg=$("#world");
   if(!W||!W.paths){mapFb();$("#mapToggle").hidden=true;return;}
   var ins=W.insets[0],bb=ins.bbox,Rr=6381372,c=(W.projection&&W.projection.centralMeridian)||11.5,dg=Math.PI/180;
   function proj(lat,lng){var x=Rr*(lng-c)*dg,y=-Rr*Math.log(Math.tan((45+0.4*lat)*dg))/0.8;return [(x-bb[0].x)/(bb[1].x-bb[0].x)*ins.width+(ins.left||0),(y-bb[0].y)/(bb[1].y-bb[0].y)*ins.height+(ins.top||0)];}
-  var s="";Object.keys(W.paths).forEach(function(code){var p=W.paths[code];s+='<path class="cty'+(code==="GR"?" it":"")+(code==="TR"?" tr":"")+'" data-c="'+code+'" data-n="'+esc(TRN[code]||p.name)+'" d="'+p.path+'"/>';});
-  var a=proj(41.01,28.97),b=proj(C.la,C.lo),mx=(a[0]+b[0])/2,my=Math.min(a[1],b[1])-12;
-  s+='<path class="arc" id="arc" d="M'+a[0].toFixed(2)+","+a[1].toFixed(2)+" Q"+mx.toFixed(2)+","+my.toFixed(2)+" "+b[0].toFixed(2)+","+b[1].toFixed(2)+'"/>';
-  s+='<circle class="cdot" cx="'+a[0].toFixed(2)+'" cy="'+a[1].toFixed(2)+'" r="1.3"/><circle class="cdot rm" cx="'+b[0].toFixed(2)+'" cy="'+b[1].toFixed(2)+'" r="1.6"/>';
-  s+='<text class="clab" x="'+(a[0]+2).toFixed(2)+'" y="'+(a[1]+4.2).toFixed(2)+'">İSTANBUL</text><text class="clab" x="'+(b[0]-2.5).toFixed(2)+'" y="'+(b[1]+5).toFixed(2)+'" text-anchor="end">'+esc(C.ad.toLocaleUpperCase("tr"))+'</text>';
+  var kalkis=planKalkis(), b=proj(C.la,C.lo), s="";
+  Object.keys(W.paths).forEach(function(code){var p=W.paths[code];s+='<path class="cty'+(code==="GR"?" it":"")+(kalkis&&code===kalkis.ulke?" tr":"")+'" data-c="'+code+'" data-n="'+esc(TRN[code]||p.name)+'" d="'+p.path+'"/>';});
+  if(kalkis&&Number.isFinite(kalkis.la)){
+    var a=proj(kalkis.la,kalkis.lo),mx=(a[0]+b[0])/2,my=Math.min(a[1],b[1])-12;
+    s+='<path class="arc" id="arc" d="M'+a[0].toFixed(2)+","+a[1].toFixed(2)+" Q"+mx.toFixed(2)+","+my.toFixed(2)+" "+b[0].toFixed(2)+","+b[1].toFixed(2)+'"/>';
+    s+='<circle class="cdot" cx="'+a[0].toFixed(2)+'" cy="'+a[1].toFixed(2)+'" r="1.3"/><text class="clab" x="'+(a[0]+2).toFixed(2)+'" y="'+(a[1]+4.2).toFixed(2)+'">'+esc(kalkis.ad.toLocaleUpperCase("tr"))+'</text>';
+  }
+  s+='<circle class="cdot rm" cx="'+b[0].toFixed(2)+'" cy="'+b[1].toFixed(2)+'" r="1.6"/><text class="clab" x="'+(b[0]-2.5).toFixed(2)+'" y="'+(b[1]+5).toFixed(2)+'" text-anchor="end">'+esc(C.ad.toLocaleUpperCase("tr"))+'</text>';
   svg.innerHTML=s;
+  if(planTercih||planYerel)planRotaYaz();
+  if(guncelle)return;
   if(!reduce){zoomed=false;setVB(VW);svg.classList.remove("z");$("#mapToggle").textContent=C.ek.ya+" yakınlaş";setTimeout(function(){zoomTo(true);},700);}else{svg.classList.add("z");}
 }
 function zoomTo(z){zoomed=z;animVB(z?VE:VW,1500);var svg=$("#world");if(z)setTimeout(function(){svg.classList.add("z");},900);else svg.classList.remove("z");$("#mapToggle").textContent=z?"Dünyayı gör":C.ek.ya+" yakınlaş";}
 
 /* ============ PASAPORT KİŞİSELLEŞTİRME ============ */
 function visaKey(){var n=$("#nat").value;return n==="TR"?$("#ptype").value:n;}
+function planKaynak(href){
+  var source=document.documentElement.dataset.trPath;
+  return new URL(href,source?new URL(source,location.origin):location.href).href;
+}
+function planBaglanti(href){var local=window.seyyahLocalizedLink||window.seyyahEnglishLink;return local?local(href).href:href;}
+function planVize(href){
+  var source=planKaynak(href);
+  return planBaglanti(window.seyyahTercih?window.seyyahTercih.vizeYolu(source,$("#nat").value,$("#ptype").value):source);
+}
 function applyPassport(anim){
   var n=$("#nat").value;$("#ptype").disabled=n!=="TR";
   var v=VISA[visaKey()],st=$("#stamp");
+  if(window.seyyahTercih){
+    $("#ptype").closest(".pf").hidden=n!=="TR";
+    $("#nat").closest(".pf").classList.toggle("pf-wide",n!=="TR");
+    var href=planVize("../../vize/");
+    $$("[data-plan-vize]").forEach(function(link){link.href=href;});
+    if(planTercih)$("#planVizeDurum").textContent=v.h;
+  }
   st.innerHTML='<span class="s1">'+v.s1+'</span><span class="s2">'+v.s2+'</span><span class="s3">'+v.s3+'</span>';
   if(anim&&!reduce){st.classList.remove("thump");void st.offsetWidth;st.classList.add("thump");}
   $("#visaPanel").innerHTML='<div class="stamp"><span class="s1">'+v.s1+'</span><span class="s2">'+v.s2+'</span><span class="s3">'+v.s3+'</span></div><div><h3>'+v.h+'</h3><p>'+v.b+'</p>'+(v.pts.length?'<ul class="ticks">'+v.pts.map(function(x){return "<li>"+x+"</li>";}).join("")+'</ul>':"")+'</div>';
-  $("#visaProc").hidden=!v.proc;
+  $("#visaProc").hidden=!v.proc||(window.seyyahTercih&&window.seyyahTercih.oku().ikamet!=="TR");
 }
 
 /* ============ KEŞFET ============ */
 var cat="tarihi";
 function placeRow(p){
   var on=inPlan(p.id);
-  var ft=p.f?"url(/seyyah-site/varlik/img/meis/y-"+p.id+"-k.jpg)":"url(/seyyah-site/varlik/img/meis/"+(CIMG[p.t[0]]||"hero")+".jpg)";
+  var ft=p.f?"url(https://foto.roadislife.com/meis/y-"+p.id+"-k.jpg)":"url(https://foto.roadislife.com/meis/"+(CIMG[p.t[0]]||"hero")+".jpg)";
   return '<li class="pl"><a class="pl-ft" href="../'+p.s+'/" style="background-image:'+ft+'" aria-hidden="true" tabindex="-1"></a><div><h4><a href="../'+p.s+'/">'+esc(p.n)+'</a></h4><span class="it">'+esc(p.it)+'</span>'+(p.acik?'<p class="ac" id="ac-'+p.id+'">'+esc(p.acik)+'</p><button class="dev" type="button" data-dev="ac-'+p.id+'" aria-expanded="false">Devamını oku</button>':"")+'<p class="ph"><b>İPUCU</b>'+esc(p.tip)+'</p>'+(p.ph&&cat==="foto"?'<p class="ph"><b>KARE</b>'+esc(p.ph)+'</p>':"")+'</div>'+
   '<dl class="meta"><dt>Süre</dt><dd>'+fmtH(p.h)+'</dd><dt>Bilet</dt><dd><span class="tk tk-'+p.tk+'">'+TK[p.tk]+'</span> '+esc(p.p)+'</dd><dt>En iyi</dt><dd>'+esc(p.best)+'</dd></dl>'+
   '<div><button class="add" type="button" data-add="'+p.id+'" aria-pressed="'+on+'">'+(on?"Rotanda ✓":"+ Rotama ekle")+'</button></div></li>';
 }
+function biletBtn(p){
+  if(p.ara)return '<a class="btn" href="'+p.ara[1]+'" target="_blank" rel="noopener sponsored">Bilet al ↗</a><small class="muted"> Komisyonlu bağlantı ('+esc(p.ara[0])+')</small>';
+  if(p.url)return '<a class="btn" href="'+p.url+'" target="_blank" rel="noopener">'+(p.tk==="etkinlik"?"Program ve ziyaret bilgisi":"Bilet al")+' ↗</a>';
+  return '<span class="muted">Gişede</span>';
+}
+function renderSepet(){
+  var el=$("#sepet");if(!el)return;
+  var ord={sart:0,oner:1,gise:2,etkinlik:3};
+  var rows=S.plan.map(function(id){return byId[id];}).filter(function(p){return p&&p.tk!=="free";}).sort(function(a,b){return ord[a.tk]-ord[b.tk];});
+  if(!rows.length){el.innerHTML="";return;}
+  var sart=rows.filter(function(p){return p.tk==="sart";});
+  el.innerHTML='<div class="sub"><h3>Sepetim: bilet düğmeleri</h3>'+(sart.length?'<p class="sub-lead"><b>Önce bunları al:</b> '+sart.map(function(p){return esc(p.n);}).join(", ")+' için rezervasyon şart. Gişede aynı gün bilet çoğu zaman kalmıyor, günler önceden al.</p>':'<p class="sub-lead">Rotandaki yerlerin bilet bağlantıları tek yerde.</p>')+'<div class="tbl"><table><thead><tr><th>Yer</th><th>Durum</th><th>Ücret</th><th></th></tr></thead><tbody>'+rows.map(function(p){return '<tr><td><b>'+esc(p.n)+'</b></td><td><span class="tk tk-'+p.tk+'">'+TK[p.tk]+'</span></td><td>'+esc(p.p)+'</td><td>'+biletBtn(p)+'</td></tr>';}).join("")+'</tbody></table></div></div>';
+}
+function biletHtml(){
+    var ord={sart:0,oner:1,gise:2};
+    var rows=PLACES.filter(function(p){return p.tk!=="free";}).sort(function(a,b){return ord[a.tk]-ord[b.tk];});
+    return '<p class="catsum">Hangi yer için önceden bilet almalısın? <b>'+rows.filter(function(p){return p.tk==="sart";}).length+' yerde rezervasyon şart.</b></p><div class="tbl"><table><thead><tr><th>Yer</th><th>Durum</th><th>Ücret</th><th>Süre</th><th>Resmi bilet</th><th></th></tr></thead><tbody>'+
+      rows.map(function(p){var on=inPlan(p.id);return '<tr><td><b>'+esc(p.n)+'</b></td><td><span class="tk tk-'+p.tk+'">'+TK[p.tk]+'</span><br><small class="muted">'+TKNOT[p.tk]+'</small></td><td>'+esc(p.p)+'</td><td>'+fmtH(p.h)+'</td><td>'+biletBtn(p)+'</td><td><button class="add" type="button" data-add="'+p.id+'" aria-pressed="'+on+'">'+(on?"✓":"+")+'</button></td></tr>';}).join("")+'</tbody></table></div><p class="note">Ücretler yaklaşık, gitmeden resmi siteden kontrol et. Biletleri yalnızca tabloda bağlantısı verilen sitelerden al. Komisyonlu olanlar etiketlidir, başka aracı sitelerde aynı bilet daha pahalıya satılabiliyor.</p>';
+}
+function renderBilet(){var b=$("#biletTbl");if(b)b.innerHTML=biletHtml();}
 function renderKesfet(){
-  $("#catTabs").innerHTML=CATS.map(function(c){return '<button class="ctile" type="button" role="tab" data-cat="'+c[0]+'" aria-selected="'+(c[0]===cat)+'" style="--img:url(/seyyah-site/varlik/img/meis/'+CIMG[c[0]]+'.jpg)"><span>'+c[1]+'</span></button>';}).join("");
-  var hd=$('[data-sec="kesfet"] .ch-head');if(hd)hd.style.setProperty("--img","url(/seyyah-site/varlik/img/meis/"+CIMG[cat]+".jpg)");
+  $("#catTabs").innerHTML=CATS.map(function(c){return '<button class="ctile" type="button" role="tab" data-cat="'+c[0]+'" aria-selected="'+(c[0]===cat)+'" style="--img:url(https://foto.roadislife.com/meis/'+CIMG[c[0]]+'.jpg)"><span>'+c[1]+'</span></button>';}).join("");
+  var hd=$('[data-sec="kesfet"] .ch-head');if(hd)hd.style.setProperty("--img","url(https://foto.roadislife.com/meis/"+CIMG[cat]+".jpg)");
   var cn=CATS.filter(function(c){return c[0]===cat;})[0];$("#kesfetCat").textContent="Şehri keşfet · "+cn[1];
   var box=$("#catBody");
   if(cat==="bilet"){
-    var ord={sart:0,oner:1,gise:2};
-    var rows=PLACES.filter(function(p){return p.tk!=="free";}).sort(function(a,b){return ord[a.tk]-ord[b.tk];});
-    box.innerHTML='<p class="catsum">Hangi yer için önceden bilet almalısın? <b>'+rows.filter(function(p){return p.tk==="sart";}).length+' yerde rezervasyon şart.</b></p><div class="tbl"><table><thead><tr><th>Yer</th><th>Durum</th><th>Ücret</th><th>Süre</th><th>Resmi bilet</th><th></th></tr></thead><tbody>'+
-      rows.map(function(p){var on=inPlan(p.id);return '<tr><td><b>'+esc(p.n)+'</b></td><td><span class="tk tk-'+p.tk+'">'+TK[p.tk]+'</span><br><small class="muted">'+TKNOT[p.tk]+'</small></td><td>'+esc(p.p)+'</td><td>'+fmtH(p.h)+'</td><td>'+(p.url?'<a href="'+p.url+'" target="_blank" rel="noopener">'+p.url.replace(/^https?:\/\/(www\.)?/,"")+' ↗</a>':'<span class="muted">Gişede</span>')+'</td><td><button class="add" type="button" data-add="'+p.id+'" aria-pressed="'+on+'">'+(on?"✓":"+")+'</button></td></tr>';}).join("")+'</tbody></table></div><p class="note">Ücretler yaklaşık, gitmeden resmi siteden kontrol et. Biletleri yalnızca tabloda bağlantısı verilen resmi sitelerden al. Aracı sitelerde aynı bilet daha pahalıya satılabiliyor.</p>';
+    box.innerHTML=biletHtml();
     return;
   }
   var list=PLACES.filter(function(p){return p.t.indexOf(cat)>-1;});
@@ -1531,7 +1584,7 @@ function renderKesfet(){
 function planStats(){var days=itinerary(S.plan,S.base);var hrs=S.plan.reduce(function(a,id){return a+(byId[id]?byId[id].h:0);},0);return {n:S.plan.length,hrs:hrs,days:days.length,it:days};}
 function renderPlanbar(st){
   $("#planbar").innerHTML=st.n?'<span><span class="lab">Rotan</span>&nbsp; <b>'+st.n+' yer</b> · ziyaret '+fmtH(st.hrs)+' · ≈ <b>'+st.days+' gün</b>'+(S.sample?' <span class="lab">(örnek)</span>':"")+'</span><a href="#rotam">Rotamı gör →</a>':'<span>Rotan boş. Beğendiğin yerleri ekle, kaç gün süreceğini hesaplayalım.</span>';
-  $("#navBadge").textContent=st.n;$("#navBadge").hidden=!st.n;
+  var nb=$("#navBadge"),nn=S.sample?0:st.n;if(nb){nb.textContent=nn;nb.hidden=!nn;}
 }
 
 /* ============ PLANLA ============ */
@@ -1539,11 +1592,12 @@ var mo=new Date().getMonth(),tripN=3,ttype="aile",budgetTouched=false;
 function renderMonths(){
   $("#months").innerHTML=MONTHS.map(function(m,i){var cr="";for(var k=0;k<m.crowd;k++)cr+="<i></i>";return '<button type="button" class="mo'+(i===mo?" on":"")+'" data-mo="'+i+'" aria-pressed="'+(i===mo)+'" aria-label="'+m.m+', en yüksek '+m.hi+' derece"><span class="t">'+m.hi+'°</span><span class="bar" style="height:'+Math.round(m.hi/33*150)+'px"></span><span class="cr">'+cr+'</span><span class="ab">'+MAB[i]+'</span></button>';}).join("");
   var m=MONTHS[mo];
-  $("#moDetail").innerHTML='<span class="lab">'+(mo===new Date().getMonth()?"Bu ay":"Seçilen ay")+'</span><h4>'+m.m+'</h4><dl><dt>Sıcaklık</dt><dd>'+m.hi+'° / '+m.lo+'° ortalama</dd><dt>Yağış</dt><dd>Ayda ≈ '+m.rain+' yağışlı gün</dd><dt>Kalabalık</dt><dd>'+LEVEL[m.crowd]+'</dd><dt>Fiyatlar</dt><dd>'+LEVEL[m.price]+'</dd><dt>Ne giyilir</dt><dd>'+m.wear+'</dd></dl><p>'+m.note+'</p>';
+  var yagis=(englishPlan||italianPlan)&&m.rain===1?' rainy day per month</dd><dt>Kalabalık</dt><dd>':' yağışlı gün</dd><dt>Kalabalık</dt><dd>';
+  $("#moDetail").innerHTML='<span class="lab">'+(mo===new Date().getMonth()?"Bu ay":"Seçilen ay")+'</span><h4>'+m.m+'</h4><dl><dt>Sıcaklık</dt><dd>'+m.hi+'° / '+m.lo+'° ortalama</dd><dt>Yağış</dt><dd>Ayda ≈ '+m.rain+yagis+LEVEL[m.crowd]+'</dd><dt>Fiyatlar</dt><dd>'+LEVEL[m.price]+'</dd><dt>Ne giyilir</dt><dd>'+m.wear+'</dd></dl><p>'+m.note+'</p>';
 }
 function renderTrips(){
-  $("#tripTabs").innerHTML=Object.keys(TRIPS).map(Number).map(function(n){return '<button class="tab" type="button" role="tab" data-trip="'+n+'" aria-selected="'+(n===tripN)+'">'+n+' gün</button>';}).join("");
-  $("#tripDays").innerHTML=TRIPS[tripN].map(function(d,i){var h=d.s.reduce(function(a,id){return a+byId[id].h;},0);return '<div class="day"><span class="lab">'+(i+1)+'. gün'+(h?' · ziyaret ≈ '+fmtH(h):"")+'</span><h4>'+d.t+'</h4>'+(d.s.length?'<ol>'+d.s.map(function(id){return "<li>"+esc(byId[id].n)+"</li>";}).join("")+'</ol>':'<p class="x">'+d.x+'</p>')+'</div>';}).join("");
+  $("#tripTabs").innerHTML=Object.keys(TRIPS).map(Number).map(function(n){return '<button class="tab" type="button" role="tab" data-trip="'+n+'" aria-selected="'+(n===tripN)+'">'+dayDuration(n)+'</button>';}).join("");
+  $("#tripDays").innerHTML=TRIPS[tripN].map(function(d,i){var h=d.s.reduce(function(a,id){return a+byId[id].h;},0);return '<div class="day"><span class="lab">'+dayLabel(i+1)+(h?' · ziyaret ≈ '+fmtH(h):"")+'</span><h4>'+d.t+'</h4>'+(d.s.length?'<ol>'+d.s.map(function(id){return "<li>"+esc(byId[id].n)+"</li>";}).join("")+'</ol>':'<p class="x">'+d.x+'</p>')+'</div>';}).join("");
   $("#tripToast").textContent="";
 }
 function renderTypes(){
@@ -1558,7 +1612,7 @@ function renderBudget(st){
   var parts={},tot=0;Object.keys(B).forEach(function(k){var v=B[k]*days*ppl;if(k==="konak"&&ppl===1)v*=1.6;parts[k]=v;tot+=v;});
   $("#budgetOut").innerHTML='<div class="btot"><div><span class="lab">Toplam</span><br><b>'+eur(tot)+'</b></div><div><span class="lab">Kişi başı</span><br><b style="font-size:1.8rem">'+eur(tot/ppl)+'</b></div><div><span class="lab">Kişi başı günlük</span><br><b style="font-size:1.8rem">'+eur(tot/ppl/days)+'</b></div></div>'+
     '<div class="stack" aria-hidden="true">'+Object.keys(parts).map(function(k){return '<span style="width:'+(parts[k]/tot*100).toFixed(1)+'%;background:'+BLAB[k][1]+'"></span>';}).join("")+'</div>'+
-    '<div class="bl">'+Object.keys(parts).map(function(k){return '<i style="background:'+BLAB[k][1]+'"></i><span>'+BLAB[k][0]+'</span><span class="v">'+eur(parts[k])+'</span>';}).join("")+'</div><p class="note">'+days+' gün, '+ppl+' kişi. Tutarlar yaklaşık: konaklama, yemek, şehir içi ulaşım, giriş ücretleri ve konaklama vergisi.</p>';
+    '<div class="bl">'+Object.keys(parts).map(function(k){return '<i style="background:'+BLAB[k][1]+'"></i><span>'+BLAB[k][0]+'</span><span class="v">'+eur(parts[k])+'</span>';}).join("")+'</div><p class="note">'+dayDuration(days)+', '+ppl+' kişi. Tutarlar yaklaşık: konaklama, yemek, şehir içi ulaşım, giriş ücretleri ve konaklama vergisi.</p>';
 }
 function renderMatrix(){
   var ids=C.matris.map(function(x){return x[0];}),sh={};C.matris.forEach(function(x){sh[x[0]]=x[1];});
@@ -1567,7 +1621,7 @@ function renderMatrix(){
 }
 function renderEvents(){var now=new Date().getMonth();$("#events").innerHTML=EVENTS.map(function(e){return '<li'+(e[0]===now?' class="now"':"")+'><span class="em">'+MONTHS[e[0]].m+'</span><span class="ed">'+e[1]+'</span><span class="en"><b>'+e[2]+'</b><span>'+e[3]+'</span></span><span class="et">'+e[4]+'</span></li>';}).join("");}
 function renderDaytrips(){$("#daytrips").innerHTML=DAYTRIPS.map(function(d){return '<div class="dt"><h4>'+d.n+'</h4><p>'+d.w+'</p><dl class="meta"><dt>Nasıl</dt><dd>'+d.how+'</dd><dt>Süre</dt><dd>'+d.t+'</dd><dt>Maliyet</dt><dd>'+d.c+'</dd></dl></div>';}).join("");}
-function renderHowLong(st){$("#hlYou").innerHTML='<span class="lab">Senin rotan</span><b>'+(st.n?st.days+" gün":"—")+'</b><p>'+(st.n?st.n+" yer, ziyaret süresi "+fmtH(st.hrs)+". <a href=\"#rotam\">Gün gün gör</a>":"Henüz yer eklemedin. <a href=\"#kesfet\">Keşfet'ten ekle</a>")+'</p>';}
+function renderHowLong(st){$("#hlYou").innerHTML='<span class="lab">Senin rotan</span><b>'+(st.n?dayDuration(st.days):"—")+'</b><p>'+(st.n?st.n+placeUnit(st.n)+", ziyaret süresi "+fmtH(st.hrs)+". <a href=\"#rotam\">Gün gün gör</a>":"Henüz yer eklemedin. <a href=\"#kesfet\">Keşfet'ten ekle</a>")+'</p>';}
 
 /* ============ KONAKLAMA ============ */
 var aTag="all",selArea=null;
@@ -1575,7 +1629,7 @@ function renderAreas(){
   $("#areaTabs").innerHTML=ATAGS.map(function(t){return '<button class="tab" type="button" role="tab" data-atag="'+t[0]+'" aria-selected="'+(t[0]===aTag)+'">'+t[1]+'</button>';}).join("");
   var list=AREAS.filter(function(a){return aTag==="all"||a.tags.indexOf(aTag)>-1;});
   var tl={};ATAGS.forEach(function(t){tl[t[0]]=t[1];});
-  $("#areas").innerHTML=list.map(function(a){var here=S.base===a.id;return '<li class="ar'+(here?" here":"")+'"><div><h4>'+a.n+'</h4><p class="for">'+a.fr+'</p><div class="tags">'+a.tags.map(function(t){return "<span>"+tl[t]+"</span>";}).join("")+'</div></div><div class="pm"><div><h4 class="mini">Artıları</h4><ul class="ticks ok">'+a.plus.map(function(x){return "<li>"+x+"</li>";}).join("")+'</ul></div><div><h4 class="mini">Eksileri</h4><ul class="ticks bad">'+a.minus.map(function(x){return "<li>"+x+"</li>";}).join("")+'</ul></div></div><div class="side"><span class="lab">Gecelik, yaklaşık</span><span class="price">'+a.price+'</span><span class="lab">'+a.metro+'</span><a class="btn" href="https://www.booking.com/searchresults.tr.html?ss='+encodeURIComponent(a.q)+'" target="_blank" rel="noopener">Otelleri gör ↗</a>'+(a.far?"":'<button class="btn ghost" type="button" data-base="'+a.id+'">'+(here?"Burada kalıyorum ✓":"Burada kalacağım")+'</button>')+'</div></li>';}).join("");
+  $("#areas").innerHTML=list.map(function(a){var here=S.base===a.id;return '<li class="ar'+(here?" here":"")+'"><div><h4>'+a.n+'</h4><p class="for">'+a.fr+'</p><div class="tags">'+a.tags.map(function(t){return "<span>"+tl[t]+"</span>";}).join("")+'</div></div><div class="pm"><div><h4 class="mini">Artıları</h4><ul class="ticks ok">'+a.plus.map(function(x){return "<li>"+x+"</li>";}).join("")+'</ul></div><div><h4 class="mini">Eksileri</h4><ul class="ticks bad">'+a.minus.map(function(x){return "<li>"+x+"</li>";}).join("")+'</ul></div></div><div class="side"><span class="lab">Gecelik, yaklaşık</span><span class="price">'+a.price+'</span><span class="lab">'+a.metro+'</span><a class="btn" href="https://www.booking.com/searchresults.tr.html?ss='+encodeURIComponent(a.q)+'" target="_blank" rel="noopener sponsored">Otelleri gör ↗</a><small class="muted">Komisyonlu bağlantı (Booking.com)</small>'+(a.far?"":'<button class="btn ghost" type="button" data-base="'+a.id+'">'+(here?"Burada kalıyorum ✓":"Burada kalacağım")+'</button>')+'</div></li>';}).join("");
 }
 function renderRank(){
   var plan=S.plan.map(function(id){return byId[id];}).filter(function(p){return p&&!p.far;});
@@ -1597,7 +1651,7 @@ function renderCalc(){
   if(a===b){$("#calcOut").innerHTML='<p class="rec">Aynı yeri seçtin. Başka bir varış noktası seç.</p>';$("#calcMap").innerHTML=romeMap({stations:true,label:C.ad+" "+C.toplu.harita});return;}
   var r=travel(a,b),w=r.walk<=22?"walk":(r.metro&&r.metro.min<=r.taxi+20?"metro":"taxi");
   var rec=w==="walk"?"Yürü. "+fmtMin(r.walk)+" sürer ve yol boyunca "+C.ek.yi+" görürsün.":w==="metro"?C.toplu.fiil+" ("+fmtMin(r.metro.min)+", "+C.toplu.bilet+"): "+r.metro.desc+".":r.metro?C.taksi.ad+" en hızlısı ("+fmtMin(r.taxi)+"). Bütçen dar ise "+C.toplu.kisa+": "+r.metro.desc+".":C.toplu.yok;
-  $("#calcOut").innerHTML='<div class="cout"><div class="cm"><span class="lab">Kuş uçuşu</span><b>'+dec(r.k)+' km</b><small>Yürüme yolu ≈ '+dec(r.k*1.3)+' km</small></div><div class="cm'+(w==="walk"?" win":"")+'"><span class="lab">Yürüyerek</span><b>'+fmtMin(r.walk)+'</b></div><div class="cm'+(w==="metro"?" win":"")+'"><span class="lab">'+esc(C.toplu.ad)+'</span><b>'+(r.metro?fmtMin(r.metro.min):"—")+'</b><small>'+(r.metro?esc(r.metro.desc):"Yakın istasyon yok ya da yürümek daha hızlı")+'</small></div><div class="cm'+(w==="taxi"?" win":"")+'"><span class="lab">'+esc(C.taksi.ad)+'</span><b>'+fmtMin(r.taxi)+'</b><small>≈ '+r.fareLo+'–'+r.fareHi+' €</small></div></div><p class="rec"><b>Önerimiz:</b> '+rec+'</p>';
+  $("#calcOut").innerHTML='<div class="cout"><div class="cm"><span class="lab">Kuş uçuşu</span><b>'+dec(r.k)+' km</b><small>Yürüme yolu ≈ '+dec(r.k*1.3)+' km</small></div><div class="cm'+(w==="walk"?" win":"")+'"><span class="lab">Yürüyerek</span><b>'+fmtMin(r.walk)+'</b></div><div class="cm'+(w==="metro"?" win":"")+'"><span class="lab">'+esc(C.toplu.ad)+'</span><b>'+(r.metro?fmtMin(r.metro.min):"—")+'</b><small>'+(r.metro?esc(r.metro.desc):"Yakın istasyon yok ya da yürümek daha hızlı")+'</small></div><div class="cm'+(w==="taxi"?" win":"")+'"><span class="lab">'+esc(C.taksi.ad)+'</span><b>'+fmtMin(r.taxi)+'</b><small>≈ '+r.fareLo+'–'+r.fareHi+' '+(C.taksi.pb||'€')+'</small></div></div><p class="rec"><b>Önerimiz:</b> '+rec+'</p>';
   $("#calcMap").innerHTML=romeMap({stations:false,from:a,to:b,label:a.n+" ile "+b.n+" arası"});
 }
 
@@ -1630,24 +1684,39 @@ function printPdf(){
 function renderRotam(st){
   var vis={};S.visited.forEach(function(v){vis[v]=1;});
   var done=S.plan.filter(function(id){return vis[id];}).length;
-  $("#rsum").innerHTML='<div><b>'+st.n+'</b> <span>yer</span></div><div><b>'+(st.n?st.days:0)+'</b> <span>gün</span></div><div><b>'+fmtH(st.hrs)+'</b> <span>ziyaret</span></div><div><b>'+done+'/'+st.n+'</b> <span>gezildi</span></div>'+(S.sample?'<span class="tmp">örnek rota</span>':"");
+  $("#rsum").innerHTML='<div><b>'+st.n+'</b> <span>'+placeUnit(st.n).trim()+'</span></div><div><b>'+(st.n?st.days:0)+'</b> <span>'+dayUnit(st.n?st.days:0).trim()+'</span></div><div><b>'+fmtH(st.hrs)+'</b> <span>ziyaret</span></div><div><b>'+done+'/'+st.n+'</b> <span>gezildi</span></div>'+(S.sample?'<span class="tmp">örnek rota</span>':"");
   $("#baseSel").innerHTML=AREAS.filter(function(a){return !a.far;}).map(function(a){return '<option value="'+a.id+'"'+(a.id===S.base?" selected":"")+'>'+esc(a.n)+'</option>';}).join("");
-  if(!st.n){$("#rdays").innerHTML='<div class="empty"><b>Rotan boş.</b><p>Keşfet bölümünden yer ekle ya da hazır bir planı rotana aktar.</p><div class="btnrow"><a class="btn" href="#kesfet">Keşfet\'e git</a><a class="btn ghost" href="#planla">Hazır planlar</a></div></div>';drawRotaMap(st);return;}
+  if(!st.n){$("#rdays").innerHTML='<div class="empty"><b>Rotan boş.</b><p>Gezilecek yerler sayfasından yer ekle ya da hazır bir planı rotana aktar.</p><div class="btnrow"><a class="btn" href="../gezilecek-yerler/">Gezilecek yerler</a><a class="btn ghost" href="#tripTabs">Hazır planlar</a></div></div>';drawRotaMap(st);return;}
   var cls=["","l-b","l-c","l-s"];
   $("#rdays").innerHTML=st.it.map(function(d,i){var n0=st.it.slice(0,i).reduce(function(a,dd){return a+dd.length;},0);var hrs=d.reduce(function(a,x){return a+x.p.h+(x.leg?x.leg.best/60:0);},0);var title=d.length===1&&d[0].p.far?"Şehir dışı":"Gün planı";return '<section class="dline '+cls[i%4]+'"><header><span><span class="dn">'+(i+1)+'. gün</span><span class="dh">'+title+'</span></span><span class="lab">≈ '+fmtH(hrs)+'</span></header><ol>'+d.map(function(x,j){var leg="";if(x.leg){var m=x.leg.metro&&x.leg.metro.min<x.leg.walk;leg=(j===0?"Konaklamadan ":"")+(m?"metroyla "+fmtMin(x.leg.metro.min):"yürüyerek "+fmtMin(x.leg.walk));}else{leg="Yarım gün ayır";}return '<li class="'+(vis[x.p.id]?"done":"")+'" data-pid="'+x.p.id+'" data-n="'+(n0+j+1)+'"><span class="leg">'+leg+'</span><div class="st"><label><input type="checkbox" data-visit="'+x.p.id+'"'+(vis[x.p.id]?" checked":"")+'><span class="nm">'+esc(x.p.n)+'</span></label><span class="lab">'+fmtH(x.p.h)+' · '+TK[x.p.tk]+'</span><button class="rm" type="button" data-add="'+x.p.id+'">Çıkar</button></div></li>';}).join("")+'</ol></section>';}).join("");
   drawRotaMap(st);
 }
 
 /* ============ GÜNCELLEME VE YÖNLENDİRME ============ */
-function update(){var st=planStats();renderKesfet();renderPlanbar(st);renderHowLong(st);renderTypes();renderBudget(st);renderAreas();renderRank();renderRotam(st);renderBag();}
-var CH=["vize","kesfet","planla","konaklama","havalimani","ulasim","yerel","bilgi","rotam"];
+function update(){var st=planStats();renderKesfet();renderPlanbar(st);renderBilet();renderHowLong(st);renderTypes();renderBudget(st);renderAreas();renderRank();renderRotam(st);renderSepet();renderBag();}
+/* Menüdeki bölümler (22 Kas 2026): her biri bir ya da birkaç bölümü birlikte gösterir. Keşfet → Gezilecek yerler sayfası, vize → ülke vize sayfası.
+   Eski adresler (#havalimani, #rotam, #yerel) ve bölüm içi çapalar (#valiz) kendi grubunu açıp oraya kayar. #gun-2 hazır 2 günlük planı açar. */
+var GRUP={konaklama:["konaklama"],ulasim:["havalimani","ulasim"],planla:["planla","rotam"],bilgi:["bilgi","yerel"]};
+function grubu(s){for(var g in GRUP)if(GRUP[g].indexOf(s)>-1)return g;return null;}
 function route(scroll){
-  var h=location.hash.slice(1);if(CH.indexOf(h)<0)h="vize";
-  $$("[data-sec]").forEach(function(s){s.hidden=s.getAttribute("data-sec")!==h;});
-  var z=$(".zemin"),b=BGIMG[h];if(z)z.style.setProperty("--zemin",b?"url(/seyyah-site/varlik/img/meis/z-"+b+".jpg)":"none");
+  var h="",hedef=null,g,el,sec,gm;try{h=decodeURIComponent(location.hash.slice(1));}catch(x){}
+  if(h==="vize"){location.replace(planVize("../../vize/"));return;}
+  if(h==="kesfet"){location.replace(planBaglanti(planKaynak("../gezilecek-yerler/")));return;}
+  gm=/^gun-(\d+)$/.exec(h);
+  if(gm){if(TRIPS[gm[1]]){tripN=+gm[1];renderTrips();}h="planla";hedef=$("#tripTabs");}
+  else if(!GRUP[h]){
+    g=grubu(h);
+    if(g){hedef=$('[data-sec="'+h+'"]');h=g;}
+    else{el=h&&document.getElementById(h);sec=el&&el.closest("[data-sec]");g=sec&&grubu(sec.getAttribute("data-sec"));if(g){hedef=el;h=g;}else h="planla";}
+  }
+  $$("[data-sec]").forEach(function(s){s.hidden=GRUP[h].indexOf(s.getAttribute("data-sec"))<0;});
+  var z=$(".zemin"),b=BGIMG[h];if(z)z.style.setProperty("--zemin",b?"url(https://foto.roadislife.com/meis/z-"+b+".jpg)":"none");
   $$("[data-nav]").forEach(function(a){if(a.getAttribute("data-nav")===h)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current");});
   var a=$('[data-nav="'+h+'"]'),mi=$("#metroIn");if(a&&mi){var li=a.parentNode;mi.scrollTo({left:li.offsetLeft-mi.clientWidth/2+li.clientWidth/2,behavior:reduce?"auto":"smooth"});}
-  if(scroll){var nav=$(".nav"),y=$("#chapters").getBoundingClientRect().top+window.scrollY-(nav?nav.offsetHeight:0)+1;if(window.scrollY>y-2||scroll==="force")window.scrollTo({top:y,behavior:reduce?"auto":"smooth"});}
+  var nav=$(".smenu"),off=nav?nav.offsetHeight:0;
+  if(hedef&&hedef.id==="planTercihleri"&&planTercih)planTercih.open=true;
+  if(hedef){window.scrollTo({top:hedef.getBoundingClientRect().top+window.scrollY-off-12,behavior:reduce?"auto":"smooth"});}
+  else if(scroll){var y=$("#chapters").getBoundingClientRect().top+window.scrollY-off+1;if(window.scrollY>y-2||scroll==="force")window.scrollTo({top:y,behavior:reduce?"auto":"smooth"});}
 }
 
 /* ============ OLAYLAR ============ */
@@ -1665,13 +1734,17 @@ document.addEventListener("click",function(e){
   t=e.target.closest("[data-base]");if(t){S.base=t.getAttribute("data-base");selArea=S.base;save();update();return;}
   t=e.target.closest("[data-doc]");if(t){renderDocs(t.getAttribute("data-doc"));return;}
   t=e.target.closest("[data-ap]");if(t){var ap=t.getAttribute("data-ap");$$("[data-ap]").forEach(function(b){b.setAttribute("aria-selected",String(b===t));});$$("[data-apsec]").forEach(function(s){s.hidden=s.getAttribute("data-apsec")!==ap;});return;}
-  t=e.target.closest(".cty");if(t){var c=t.getAttribute("data-c"),n=t.getAttribute("data-n");$("#mapCap").textContent=c==="GR"?"Yunanistan · "+C.ad+" dosyası açık":c==="TR"?"Türkiye · çıkış noktası":n+" · dosya hazırlanıyor";if(c==="GR"){location.hash="vize";}return;}
+  t=e.target.closest(".cty");if(t){var c=t.getAttribute("data-c"),n=t.getAttribute("data-n"),k=planKalkis();$("#mapCap").textContent=c==="GR"?"Yunanistan · "+C.ad+" dosyası açık":k&&c===k.ulke?n+" · çıkış noktası":n+" · dosya hazırlanıyor";if(c==="GR"){location.hash="vize";}return;}
 });
-$("#world").addEventListener("mouseover",function(e){var t=e.target.closest(".cty");if(!t)return;var c=t.getAttribute("data-c");$("#mapCap").textContent=t.getAttribute("data-n")+(c==="GR"?" · "+C.ad+" dosyası hazır":c==="TR"?" · çıkış":" · yakında");});
+$("#world").addEventListener("mouseover",function(e){var t=e.target.closest(".cty");if(!t)return;var c=t.getAttribute("data-c"),k=planKalkis();$("#mapCap").textContent=t.getAttribute("data-n")+(c==="GR"?" · "+C.ad+" dosyası hazır":k&&c===k.ulke?" · çıkış":" · yakında");});
 $("#mapToggle").addEventListener("click",function(){zoomTo(!zoomed);});
-$("#nat").addEventListener("change",function(){applyPassport(true);});
-$("#ptype").addEventListener("change",function(){applyPassport(true);});
-$("#dest").addEventListener("change",function(){var v=this.value.trim().toLocaleLowerCase("tr");var hit=null;(C.sehirler||[]).forEach(function(x){if(v&&x.ad.toLocaleLowerCase("tr").indexOf(v.split(",")[0].trim())===0)hit=x;});if(!v||hit&&hit.id===C.id){$("#mapCap").textContent="İstanbul → "+C.ad+" · uçuş "+C.ucus;}else if(hit&&hit.url){$("#mapCap").textContent=hit.ad+" dosyası açılıyor…";location.href=hit.url;}else{$("#mapCap").textContent=this.value+" · bu şehrin dosyası hazırlanıyor. Şimdilik "+C.ek.nin+" dosyasına bak.";}});
+function planPasaportDegisti(){
+  if(window.seyyahTercih)window.seyyahTercih.kaydet({pasaport:$("#nat").value,tur:$("#ptype").value});
+  applyPassport(true);
+}
+$("#nat").addEventListener("change",planPasaportDegisti);
+$("#ptype").addEventListener("change",planPasaportDegisti);
+$("#dest").addEventListener("change",function(){var v=this.value.trim().toLocaleLowerCase("tr");var hit=null;(C.sehirler||[]).forEach(function(x){if(v&&x.ad.toLocaleLowerCase("tr").indexOf(v.split(",")[0].trim())===0)hit=x;});if(!v||hit&&hit.id===C.id){planRotaYaz();}else if(hit&&hit.url){$("#mapCap").textContent=hit.ad+" dosyası açılıyor…";location.href=planBaglanti(planKaynak(hit.url));}else{$("#mapCap").textContent=this.value+" · bu şehrin dosyası hazırlanıyor. Şimdilik "+C.ek.nin+" dosyasına bak.";}});
 $("#tripAdd").addEventListener("click",function(){var add=[];TRIPS[tripN].forEach(function(d){d.s.forEach(function(id){if(!inPlan(id)&&add.indexOf(id)<0)add.push(id);});});S.plan=S.plan.concat(add);S.sample=false;save();update();$("#tripToast").textContent=add.length?add.length+" yer rotana eklendi.":"Bu plandaki yerler zaten rotanda.";});
 $("#bDays").addEventListener("input",function(){budgetTouched=true;renderBudget();});
 $("#bPeople").addEventListener("input",function(){renderBudget();});
@@ -1692,9 +1765,23 @@ $("#bagGun").addEventListener("change",function(e){var v=Math.max(1,Math.min(30,
 document.addEventListener("click",function(e){if(e.target.closest("[data-pdf]"))printPdf();});
 
 /* ============ BAŞLAT ============ */
+if(window.seyyahTercih){
+  var pasSec=window.seyyahTercih.oku();
+  if(Array.from($("#nat").options).some(function(o){return o.value===pasSec.pasaport;}))$("#nat").value=pasSec.pasaport;
+  if(["bordo","yesil","gri","siyah"].includes(pasSec.tur))$("#ptype").value=pasSec.tur;
+  if(planTercih)window.seyyahTercih.bagla(planTercih,function(ikamet){
+    document.dispatchEvent(new Event("seyyah:seyahat-tercih"));
+    var kur=$("#planKur"),tr=ikamet==="TR";
+    kur.hidden=!tr&&ikamet!=="GB";
+    kur.textContent=tr?"Avrupa Merkez Bankası · Avro / Türk lirası ↗":"Avrupa Merkez Bankası · Avro / sterlin ↗";
+    kur.href="https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-"+(tr?"try":"gbp")+".en.html";
+    planRotaYaz();
+    if($("#world").firstElementChild)renderWorld(true);
+  });
+}
 applyPassport(false);renderDocs("calisan");renderMonths();renderTrips();renderMatrix();renderEvents();renderDaytrips();renderBag();calcOpts();renderCalc();
 $("#metroMap").innerHTML=romeMap({stations:true,landmarks:true,label:C.ad+" "+C.toplu.harita});
-$$("[data-sec]").forEach(function(sec){var h=$(".ch-head",sec);if(h)h.style.setProperty("--img","url(/seyyah-site/varlik/img/meis/"+SIMG[sec.getAttribute("data-sec")]+".jpg)");});
+$$("[data-sec]").forEach(function(sec){var h=$(".ch-head",sec);if(h)h.style.setProperty("--img","url(https://foto.roadislife.com/meis/"+SIMG[sec.getAttribute("data-sec")]+".jpg)");});
 update();route(false);
 try{renderWorld();}catch(err){mapFb();}
 var rt;window.addEventListener("resize",function(){clearTimeout(rt);rt=setTimeout(drawGuil,150);});
