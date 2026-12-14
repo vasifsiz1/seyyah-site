@@ -319,13 +319,18 @@ h4.mini{font-family:var(--f-mono);font-size:.72rem;letter-spacing:.09em;text-tra
 .btn.ghost{background:transparent;color:var(--ink)}
 .btn.ghost:hover{background:var(--ochre-soft)}
 .toast{font-family:var(--f-mono);font-size:.74rem;color:var(--ok)}
+#paylasToast{display:block;margin-top:4px}
+.kutu-sig{margin-top:22px;padding:18px 20px;border:1px dashed currentColor;border-radius:14px;opacity:.95}
+.kutu-sig h3{margin:0 0 6px}.kutu-sig p{margin:0 0 10px;font-size:.92rem}
+.kutu-sig ul{list-style:none;margin:0;padding:0}.kutu-sig li{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:8px 0;border-top:1px solid rgba(127,127,127,.25)}
 .calcf{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:12px;margin-bottom:16px}
 .fld label{display:block;font-family:var(--f-mono);font-size:.64rem;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);margin-bottom:4px}
 .fld select,.fld input{width:100%;font:500 1rem var(--f-body);color:var(--ink);background:var(--card);border:1px solid var(--rule);padding:9px 10px;border-radius:2px;min-width:0}
 .seg{display:flex;border:1px solid var(--rule);background:var(--card)}
 .seg label{flex:1;text-align:center;padding:9px 6px;cursor:pointer;font-size:.9rem;border-right:1px solid var(--rule);margin:0;text-transform:none;letter-spacing:0;font-family:var(--f-body);color:var(--ink)}
 .seg label:last-child{border-right:0}
-.seg input{position:absolute;opacity:0;pointer-events:none}
+.seg label{position:relative}
+.seg input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;pointer-events:none}
 .seg label:has(input:checked){background:var(--ink);color:var(--paper)}
 .seg label:has(input:focus-visible){outline:2px solid var(--stamp);outline-offset:-2px}
 .btot{display:flex;flex-wrap:wrap;gap:6px 28px;align-items:baseline;margin-bottom:14px}
@@ -677,6 +682,45 @@ footer{border-top:0;background:var(--paper-2);border-radius:28px 28px 0 0;margin
 .rleg .sw.far{background:repeating-linear-gradient(90deg,var(--c) 0 5px,transparent 5px 9px)}
 .rleg .hs{width:14px;height:14px;border-radius:4px;background:var(--ink)}
 .rleg .mt{width:22px;height:4px;border-radius:2px;background:linear-gradient(90deg,var(--line-a) 0 33%,var(--line-b) 33% 66%,var(--line-c) 66%);opacity:.5}
+/* Telefonda tablolar kart (14 Ara) */
+@media (max-width:640px){
+  table.kartla{min-width:0!important;width:100%}
+  table.kartla thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+  table.kartla,table.kartla tbody,table.kartla tr,table.kartla td,table.kartla tbody th{display:block}
+  table.kartla tr{padding:12px 0;border-bottom:1px solid var(--rule)}
+  table.kartla tr:last-child{border-bottom:0}
+  table.kartla td,table.kartla tbody th{border:0!important;padding:3px 0!important;text-align:left}
+  table.kartla td:first-child,table.kartla tbody th:first-child{font-size:1.02rem;padding-bottom:6px!important}
+  table.kartla td:not(:first-child)[data-et]::before{content:attr(data-et);display:block;font-size:.68rem;letter-spacing:.06em;text-transform:uppercase;opacity:.65;margin-bottom:1px}
+  .tablo:has(table.kartla){overflow:visible;padding:4px 14px}
+  .tbl:has(table.kartla){overflow:visible}
+}
+@media (max-width:640px){table.kartla td:not(:first-child)[data-et]{display:grid;grid-template-columns:88px 1fr;gap:10px;align-items:baseline}table.kartla td:not(:first-child)[data-et]::before{margin:0}}
+@media (max-width:640px){table.kartla td:not(:first-child)[data-et]{grid-template-columns:88px minmax(0,1fr);white-space:normal;overflow-wrap:anywhere}table.kartla td>*{max-width:100%;box-sizing:border-box}table.kartla .btn{white-space:normal}}
+/* Bugün ekranı (15 Ara 2026) */
+.bg-kart{background:#fff;color:#17233B;border:1px solid #E8E5DE;border-radius:18px;padding:18px 20px;margin:16px 0;max-width:760px}
+.bg-kart .lab{color:#596579}
+.bg-kart h3,.bg-kart b{color:#17233B}
+.bg-kart .btn.ghost,.bg-kart .rm{background:#fff;color:#17233B;border:1.5px solid #17233B;box-shadow:none}
+.bg-kart .btn:not(.ghost){background:#FFC83D;color:#17233B}
+.bg-yakin a{color:#17233B}
+.bg-kart h3{margin:.15em 0 .2em;font-size:1.35em;line-height:1.2}
+.bg-say{display:flex;flex-wrap:wrap;gap:6px 18px;margin:10px 0 0;padding:0;list-style:none}
+.bg-say b{font-size:1.15em}
+.bg-btn{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.bg-btn .btn,.bg-btn button{min-height:44px}
+.bg-yakin{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.bg-yakin a{border:1px solid #E8E5DE;border-radius:99px;padding:8px 13px;text-decoration:none;color:inherit;font-size:.92em;min-height:40px;display:inline-flex;align-items:center;background:#FAF8F3}
+.bg-prog{list-style:none;padding:0;margin:6px 0 0}
+.bg-prog li{display:grid;grid-template-columns:52px minmax(0,1fr) auto;gap:10px;align-items:center;padding:10px 0;border-top:1px solid #E8E5DE}
+.bg-prog time{font-variant-numeric:tabular-nums;font-weight:700}
+.bg-prog .nm{display:block;font-weight:600}
+.bg-prog li.done .nm{text-decoration:line-through;opacity:.55}
+.bg-prog li.atla .nm{opacity:.45}
+.bg-prog li.sira{background:#FFF6DC;border-radius:10px;padding-left:8px;padding-right:8px}
+.bg-prog .rm{white-space:nowrap}
+.bg-tarih{display:flex;flex-wrap:wrap;gap:10px;align-items:end;margin-top:12px}
+.bg-tarih input{min-height:44px}
 /* Şehir menüsü (22 Kas 2026): şehir sayfası, gezilecek yerler, yer sayfaları, yeme içme ve planlayıcıda aynı 6 bölüm + Rotam.
    Sitede site.css'e (build.ts), planlayıcıda (tek dosya) şablonun <style>'ına eklenir (planlayici/uret.ts). Belirteçler iki yerde de aynı adlı. */
 .smenu{position:sticky;top:env(safe-area-inset-top,0px);z-index:60;background:color-mix(in srgb,var(--paper) 92%,transparent);-webkit-backdrop-filter:saturate(1.4) blur(12px);backdrop-filter:saturate(1.4) blur(12px);border-bottom:1px solid var(--rule)}
@@ -754,8 +798,7 @@ html:has(.smenu){scroll-padding-top:76px}
       <p class="now" id="romeNow"><span>Biarritz'te saat <b id="rnT">--:--</b></span><span id="rnV">Kışın İstanbul'dan 2 saat geri</span><span>Gün batımı <b id="rnS">--:--</b></span></p>
       <div class="pfields" role="group" aria-label="Pasaport bilgileri">
         <div class="pf"><label for="nat">Pasaportun</label><div class="sel"><select id="nat">
-  <optgroup label="Türkiye, Birleşik Krallık ve Kuzey Amerika"><option value="TR" data-pasaport-kod="TR" selected>Türkiye</option><option value="GB" data-pasaport-kod="GB">Birleşik Krallık · British citizen</option><option value="US" data-pasaport-kod="US">Amerika Birleşik Devletleri</option><option value="CA" data-pasaport-kod="CA">Kanada</option></optgroup><optgroup label="Avrupa Birliği ülkeleri"><option value="DE" data-pasaport-kod="DE">Almanya</option><option value="AT" data-pasaport-kod="AT">Avusturya</option><option value="BE" data-pasaport-kod="BE">Belçika</option><option value="BG" data-pasaport-kod="BG">Bulgaristan</option><option value="CZ" data-pasaport-kod="CZ">Çekya</option><option value="DK" data-pasaport-kod="DK">Danimarka</option><option value="EE" data-pasaport-kod="EE">Estonya</option><option value="FI" data-pasaport-kod="FI">Finlandiya</option><option value="FR" data-pasaport-kod="FR">Fransa</option><option value="HR" data-pasaport-kod="HR">Hırvatistan</option><option value="NL" data-pasaport-kod="NL">Hollanda</option><option value="IE" data-pasaport-kod="IE">İrlanda</option><option value="ES" data-pasaport-kod="ES">İspanya</option><option value="SE" data-pasaport-kod="SE">İsveç</option><option value="IT" data-pasaport-kod="IT">İtalya</option><option value="CY" data-pasaport-kod="CY">Kıbrıs Cumhuriyeti</option><option value="LV" data-pasaport-kod="LV">Letonya</option><option value="LT" data-pasaport-kod="LT">Litvanya</option><option value="LU" data-pasaport-kod="LU">Lüksemburg</option><option value="HU" data-pasaport-kod="HU">Macaristan</option><option value="MT" data-pasaport-kod="MT">Malta</option><option value="PL" data-pasaport-kod="PL">Polonya</option><option value="PT" data-pasaport-kod="PT">Portekiz</option><option value="RO" data-pasaport-kod="RO">Romanya</option><option value="SK" data-pasaport-kod="SK">Slovakya</option><option value="SI" data-pasaport-kod="SI">Slovenya</option><option value="GR" data-pasaport-kod="GR">Yunanistan</option></optgroup><optgroup label="Batı Balkan ülkeleri"><option value="AL" data-pasaport-kod="AL">Arnavutluk</option><option value="BA" data-pasaport-kod="BA">Bosna-Hersek</option><option value="ME" data-pasaport-kod="ME">Karadağ</option><option value="XK" data-pasaport-kod="XK">Kosova</option><option value="MK" data-pasaport-kod="MK">Kuzey Makedonya</option><option value="RS" data-pasaport-kod="RS">Sırbistan</option></optgroup>
-  <option value="AZ">Azerbaycan</option><option value="XX">Diğer ülkeler</option>
+  <option value="TR" selected>Türkiye</option>
 </select></div></div><div class="pf"><label for="ptype">Pasaport türü</label><div class="sel"><select id="ptype">
   <option value="bordo">Bordo · umuma mahsus</option><option value="yesil">Yeşil · hususi</option>
   <option value="gri">Gri · hizmet</option><option value="siyah">Siyah · diplomatik</option>
@@ -1275,13 +1318,24 @@ html:has(.smenu){scroll-padding-top:76px}
   <div id="sepet"></div>
   <div class="calcf" style="margin-top:18px;max-width:640px">
     <div class="fld"><label for="baseSel">Konakladığım bölge</label><select id="baseSel"></select></div>
+    <div class="fld"><label for="gunSel">Kaç gün kalıyorum</label><select id="gunSel"><option value="0">Sınır yok (yerlere göre)</option><option value="1">1 gün</option><option value="2">2 gün</option><option value="3">3 gün</option><option value="4">4 gün</option><option value="5">5 gün</option><option value="6">6 gün</option><option value="7">7 gün</option><option value="8">8 gün</option><option value="10">10 gün</option><option value="14">14 gün</option></select></div>
+    <div class="fld"><label for="tempoSel">Gezi temposu</label><select id="tempoSel"><option value="6">Sakin · günde ≈ 6 saat</option><option value="8">Dengeli · günde ≈ 8 saat</option><option value="10">Yoğun · günde ≈ 10 saat</option></select></div>
+    <div class="fld"><label for="basTarih">Varış günüm</label><input type="date" id="basTarih" class="bas-tarih"></div>
+    <div class="fld" style="align-self:end"><a class="btn" href="#bugun">Bugün ekranı</a></div>
     <div class="fld" style="align-self:end"><button class="btn ghost" type="button" id="clearPlan">Rotayı temizle</button></div>
+    <div class="fld" style="align-self:end"><button class="btn ghost" type="button" id="paylas">Rotayı paylaş</button><span class="toast" id="paylasToast" aria-live="polite"></span></div>
     <div class="fld" style="align-self:end"><button class="btn" type="button" data-pdf>Planı PDF indir</button></div>
   </div>
   <div class="rgrid">
     <div id="rdays"></div>
     <div id="rmapBox"></div>
   </div>
+  <div id="sigmayan"></div>
+</section>
+
+<section class="ch wrap" data-sec="bugun" aria-labelledby="h-bugun" hidden>
+  <header class="ch-head"><div><p class="lab">Yolculuk sırasında</p><h2 id="h-bugun">Bugün</h2><p class="ch-lead">Rotan günlere bölündü; bu ekran o günün programını, sıradaki durağını ve yakındaki ihtiyaçlarını gösterir. Bilgiler yalnız bu telefonda saklanır.</p></div></header>
+  <div id="bugunIc"></div>
 </section>
 
 </main>
@@ -1353,8 +1407,15 @@ var areaById={};AREAS.forEach(function(a){areaById[a.id]=a;});
 
 /* ============ DURUM ============ */
 var LS="seyyah-"+C.id+"-v1";
-var S={plan:C.ornekPlan.slice(),visited:[],base:C.us,sample:true,bag:[],bagMo:new Date().getMonth(),bagGun:0};
+var S={plan:C.ornekPlan.slice(),visited:[],base:C.us,sample:true,bag:[],bagMo:new Date().getMonth(),bagGun:0,gun:0,tempo:8,bas:"",atla:{}};
 try{var saved=JSON.parse(localStorage.getItem(LS));if(saved&&Array.isArray(saved.plan)){S=Object.assign(S,saved);}}catch(e){}
+var paylasilan=false;
+(function(){try{var q=new URLSearchParams(location.search),r=q.get("rota");if(r===null)return;
+  var ids=r.split(",").filter(function(id){return byId[id];});if(!ids.length)return;
+  S.plan=ids;S.visited=[];S.sample=false;if(areaById[q.get("b")])S.base=q.get("b");
+  var g=+q.get("g");S.gun=g>0&&g<31?g:0;var t=+q.get("t");S.tempo=[6,8,10].indexOf(t)>-1?t:8;
+  var d=q.get("d");if(/^\d{4}-\d{2}-\d{2}$/.test(d||""))S.bas=d;paylasilan=true;save();history.replaceState(null,"",location.pathname+"#rotam");}catch(e){}})();
+function rotaLinki(){var q="?rota="+S.plan.join(",")+"&b="+encodeURIComponent(S.base)+(S.gun?"&g="+S.gun:"")+(S.tempo!==8?"&t="+S.tempo:"")+(S.bas?"&d="+S.bas:"");return location.origin+location.pathname+q+"#rotam";}
 function save(){try{localStorage.setItem(LS,JSON.stringify(S));}catch(e){}}
 function inPlan(id){return S.plan.indexOf(id)>-1;}
 function togglePlan(id){var i=S.plan.indexOf(id);if(i>-1){S.plan.splice(i,1);S.visited=S.visited.filter(function(v){return v!==id;});}else{S.plan.push(id);}S.sample=false;save();update();}
@@ -1386,14 +1447,14 @@ function travel(a,b){
   var T=C.taksi,road=k*1.35,taxi=road/(T.hiz||17)*60+(T.ek||4),fare=T.acilis+road*T.km;
   return {k:k,walk:walk,metro:metro,taxi:taxi,fareLo:Math.max(T.min,Math.round(fare)),fareHi:Math.round(fare*1.3)+2,best:Math.min(walk,metro?metro.min:Infinity)};
 }
-function itinerary(ids,baseId){
+function itinerary(ids,baseId){var cap=S.tempo||8;
   var pts=ids.map(function(id){return byId[id];}).filter(Boolean);
   var near=pts.filter(function(p){return !p.far;}),far=pts.filter(function(p){return p.far;});
   var start=areaById[baseId]&&!areaById[baseId].far?areaById[baseId]:areaById[C.us];
   var cur=start,rest=near.slice(),order=[];
   while(rest.length){var bi=0,bd=Infinity;rest.forEach(function(p,i){var d=km(cur,p);if(d<bd){bd=d;bi=i;}});cur=rest.splice(bi,1)[0];order.push(cur);}
   var days=[],day=[],hrs=0,prev=start;
-  order.forEach(function(p){var leg=travel(prev,p);if(day.length&&hrs+leg.best/60+p.h>8){days.push(day);day=[];hrs=0;prev=start;leg=travel(prev,p);}day.push({p:p,leg:leg});hrs+=leg.best/60+p.h;prev=p;});
+  order.forEach(function(p){var leg=travel(prev,p);if(day.length&&hrs+leg.best/60+p.h>cap){days.push(day);day=[];hrs=0;prev=start;leg=travel(prev,p);}day.push({p:p,leg:leg});hrs+=leg.best/60+p.h;prev=p;});
   if(day.length)days.push(day);
   far.forEach(function(p){days.push([{p:p,leg:null}]);});
   return days;
@@ -1617,10 +1678,15 @@ function renderKesfet(){
   var days=Math.max(0.5,Math.ceil(hrs*1.3/7*2)/2);
   box.innerHTML=(cat==="spor"&&SPOR?SPOR:"")+'<p class="catsum"><b>'+list.length+' yer</b> · toplam ziyaret süresi '+fmtH(hrs)+' · hepsini gezmek ≈ <b>'+fmtDays(days)+'</b></p><ul class="places">'+list.map(placeRow).join("")+'</ul>';
 }
-function planStats(){var days=itinerary(S.plan,S.base);var hrs=S.plan.reduce(function(a,id){return a+(byId[id]?byId[id].h:0);},0);return {n:S.plan.length,hrs:hrs,days:days.length,it:days};}
+function oncelik(id){var ks=Object.keys(TRIPS).map(Number).sort(function(a,b){return a-b;});for(var i=0;i<ks.length;i++){if(TRIPS[ks[i]].some(function(d){return d.s.indexOf(id)>-1;}))return i;}return 99;}
+function sigdir(){var ids=S.plan.filter(function(id){return byId[id];});if(!S.gun)return {tut:ids,alt:[]};
+  var sira=ids.map(function(id,i){return [oncelik(id),i,id];}).sort(function(a,b){return a[0]-b[0]||a[1]-b[1];}).map(function(x){return x[2];});
+  var tut=[],alt=[];sira.forEach(function(id){if(itinerary(tut.concat(id),S.base).length<=S.gun)tut.push(id);else alt.push(id);});
+  return {tut:ids.filter(function(id){return tut.indexOf(id)>-1;}),alt:alt};}
+function planStats(){var sg=sigdir();var days=itinerary(sg.tut,S.base);var hrs=sg.tut.reduce(function(a,id){return a+byId[id].h;},0);return {n:sg.tut.length,hrs:hrs,days:days.length,it:days,alt:sg.alt,tut:sg.tut};}
 function renderPlanbar(st){
   $("#planbar").innerHTML=st.n?'<span><span class="lab">Rotan</span>&nbsp; <b>'+st.n+' yer</b> · ziyaret '+fmtH(st.hrs)+' · ≈ <b>'+st.days+' gün</b>'+(S.sample?' <span class="lab">(örnek)</span>':"")+'</span><a href="#rotam">Rotamı gör →</a>':'<span>Rotan boş. Beğendiğin yerleri ekle, kaç gün süreceğini hesaplayalım.</span>';
-  var nb=$("#navBadge"),nn=S.sample?0:st.n;if(nb){nb.textContent=nn;nb.hidden=!nn;}
+  var nb=$("#navBadge"),nn=S.sample?0:S.plan.length;if(nb){nb.textContent=nn;nb.hidden=!nn;}
 }
 
 /* ============ PLANLA ============ */
@@ -1665,7 +1731,7 @@ function renderAreas(){
   $("#areaTabs").innerHTML=ATAGS.map(function(t){return '<button class="tab" type="button" role="tab" data-atag="'+t[0]+'" aria-selected="'+(t[0]===aTag)+'">'+t[1]+'</button>';}).join("");
   var list=AREAS.filter(function(a){return aTag==="all"||a.tags.indexOf(aTag)>-1;});
   var tl={};ATAGS.forEach(function(t){tl[t[0]]=t[1];});
-  $("#areas").innerHTML=list.map(function(a){var here=S.base===a.id;return '<li class="ar'+(here?" here":"")+'"><div><h4>'+a.n+'</h4><p class="for">'+a.fr+'</p><div class="tags">'+a.tags.map(function(t){return "<span>"+tl[t]+"</span>";}).join("")+'</div></div><div class="pm"><div><h4 class="mini">Artıları</h4><ul class="ticks ok">'+a.plus.map(function(x){return "<li>"+x+"</li>";}).join("")+'</ul></div><div><h4 class="mini">Eksileri</h4><ul class="ticks bad">'+a.minus.map(function(x){return "<li>"+x+"</li>";}).join("")+'</ul></div></div><div class="side"><span class="lab">Gecelik, yaklaşık</span><span class="price">'+a.price+'</span><span class="lab">'+a.metro+'</span><a class="btn" href="https://www.booking.com/searchresults.tr.html?ss='+encodeURIComponent(a.q)+'" target="_blank" rel="noopener sponsored">Otelleri gör ↗</a><small class="muted">Komisyonlu bağlantı (Booking.com)</small>'+(a.far?"":'<button class="btn ghost" type="button" data-base="'+a.id+'">'+(here?"Burada kalıyorum ✓":"Burada kalacağım")+'</button>')+'</div></li>';}).join("");
+  $("#areas").innerHTML=list.map(function(a){var here=S.base===a.id;return '<li class="ar'+(here?" here":"")+'"><div><h4>'+a.n+'</h4><p class="for">'+a.fr+'</p><div class="tags">'+a.tags.map(function(t){return "<span>"+tl[t]+"</span>";}).join("")+'</div></div><div class="pm"><div><h4 class="mini">Artıları</h4><ul class="ticks ok">'+a.plus.map(function(x){return "<li>"+x+"</li>";}).join("")+'</ul></div><div><h4 class="mini">Eksileri</h4><ul class="ticks bad">'+a.minus.map(function(x){return "<li>"+x+"</li>";}).join("")+'</ul></div></div><div class="side"><span class="lab">Gecelik, yaklaşık</span><span class="price">'+a.price+'</span>'+(a.metro?'<span class="lab">'+a.metro+'</span>':'')+'<a class="btn" href="https://www.booking.com/searchresults.tr.html?ss='+encodeURIComponent(a.q)+'" target="_blank" rel="noopener sponsored">Otelleri gör ↗</a><small class="muted">Komisyonlu bağlantı (Booking.com)</small>'+(a.far?"":'<button class="btn ghost" type="button" data-base="'+a.id+'">'+(here?"Burada kalıyorum ✓":"Burada kalacağım")+'</button>')+'</div></li>';}).join("");
 }
 function renderRank(){
   var plan=S.plan.map(function(id){return byId[id];}).filter(function(p){return p&&!p.far;});
@@ -1719,8 +1785,10 @@ function printPdf(){
 /* ============ BENİM ROMA'M ============ */
 function renderRotam(st){
   var vis={};S.visited.forEach(function(v){vis[v]=1;});
-  var done=S.plan.filter(function(id){return vis[id];}).length;
+  var done=(st.tut||[]).filter(function(id){return vis[id];}).length;
   $("#rsum").innerHTML='<div><b>'+st.n+'</b> <span>'+placeUnit(st.n).trim()+'</span></div><div><b>'+(st.n?st.days:0)+'</b> <span>'+dayUnit(st.n?st.days:0).trim()+'</span></div><div><b>'+fmtH(st.hrs)+'</b> <span>ziyaret</span></div><div><b>'+done+'/'+st.n+'</b> <span>gezildi</span></div>'+(S.sample?'<span class="tmp">örnek rota</span>':"");
+  $("#gunSel").value=String(S.gun||0);$("#tempoSel").value=String(S.tempo||8);
+  $("#sigmayan").innerHTML=st.alt&&st.alt.length?'<div class="kutu-sig"><h3>'+S.gun+' güne sığmayanlar ('+st.alt.length+')</h3><p>Bunlar seçtiğin süreye ve tempoya sığmadı. Vaktin kalırsa alternatif olarak dursun; istersen birini çıkarıp yerine bunu ekle ya da gün sayısını artır.</p><ul>'+st.alt.map(function(id){var p=byId[id];return '<li><span>'+esc(p.n)+' <span class="lab">'+fmtH(p.h)+'</span></span><button class="rm" type="button" data-add="'+id+'">Rotadan çıkar</button></li>';}).join("")+'</ul></div>':"";
   $("#baseSel").innerHTML=AREAS.filter(function(a){return !a.far;}).map(function(a){return '<option value="'+a.id+'"'+(a.id===S.base?" selected":"")+'>'+esc(a.n)+'</option>';}).join("");
   if(!st.n){$("#rdays").innerHTML='<div class="empty"><b>Rotan boş.</b><p>Gezilecek yerler sayfasından yer ekle ya da hazır bir planı rotana aktar.</p><div class="btnrow"><a class="btn" href="../gezilecek-yerler/">Gezilecek yerler</a><a class="btn ghost" href="#tripTabs">Hazır planlar</a></div></div>';drawRotaMap(st);return;}
   var cls=["","l-b","l-c","l-s"];
@@ -1728,11 +1796,49 @@ function renderRotam(st){
   drawRotaMap(st);
 }
 
+/* ============ BUGÜN (15 Ara 2026) ============
+   Varış günü (S.bas) + günlere bölünmüş rota (planStats().it) → bugünün programı. Hesap yok; her şey localStorage'da.
+   S.atla yalnız bugünün anahtarını tutar. Adres boşken yolculuk sürüyorsa açılışta bu bölüm gelir. */
+function gunNo(){if(!S.bas)return null;var a=S.bas.split("-").map(Number);if(a.length<3||!a[0])return null;var n=new Date();return Math.round((new Date(n.getFullYear(),n.getMonth(),n.getDate())-new Date(a[0],a[1]-1,a[2]))/864e5);}
+function bugunAktif(){var g=gunNo();if(g===null||g<0)return false;var st=planStats();return st.n>0&&g<st.it.length;}
+function bugunKey(){var n=new Date();return n.getFullYear()+"-"+(n.getMonth()+1)+"-"+n.getDate();}
+function hm(m){m=Math.round(m);var h=Math.floor(m/60)%24,r=m%60;return (h<10?"0":"")+h+"."+(r<10?"0":"")+r;}
+function yakin(q,p){return "https://www.google.com/maps/search/"+encodeURIComponent(q)+"/@"+p.la+","+p.lo+",17z";}
+function yolTarif(p,leg){var m=leg&&leg.metro&&leg.metro.min<leg.walk;return "https://www.google.com/maps/dir/?api=1&destination="+p.la+","+p.lo+"&travelmode="+(m?"transit":"walking");}
+function yakinlar(p){return '<div class="bg-yakin" aria-label="Yakında">'+[["🍝 Yemek","restaurants"],["☕ Kahve","cafe"],["🚻 Tuvalet","public toilet"],["💊 Eczane","pharmacy"],["🏧 ATM","atm"]].map(function(y){return '<a href="'+yakin(y[1],p)+'" target="_blank" rel="noopener">'+y[0]+'</a>';}).join("")+'</div>';}
+function tarihKutu(etiket){return '<div class="bg-tarih"><div class="fld"><label for="basTarih2">'+etiket+'</label><input type="date" id="basTarih2" class="bas-tarih" value="'+esc(S.bas||"")+'"></div></div>';}
+function gunProgram(d,vis,sk,siraId,salt){var t=9*60;return '<ol class="bg-prog">'+d.map(function(x){if(x.leg)t+=x.leg.best;var bas=t;t+=x.p.h*60;var c=vis[x.p.id]?"done":sk.indexOf(x.p.id)>-1?"atla":x.p.id===siraId?"sira":"";
+  var yol=x.leg?((x.leg.metro&&x.leg.metro.min<x.leg.walk)?"metroyla "+fmtMin(x.leg.metro.min):"yürüyerek "+fmtMin(x.leg.walk)):"yarım gün ayır";
+  return '<li class="'+c+'"><time>'+(x.leg?hm(bas):"")+'</time><span><span class="nm">'+esc(x.p.n)+'</span><span class="lab">'+fmtH(x.p.h)+' · '+yol+(x.p.tk==="sart"?' · 🎟️ rezervasyon':'')+'</span></span>'+
+  (salt?'':vis[x.p.id]?'<span class="lab">gezildi</span>':'<button class="rm" type="button" data-atla="'+x.p.id+'">'+(c==="atla"?"Geri al":"Atla")+'</button>')+'</li>';}).join("")+'</ol>';}
+function renderBugun(st){var el=$("#bugunIc");if(!el)return;$("#basTarih").value=S.bas||"";
+  if(!st.n){el.innerHTML='<div class="bg-kart"><h3>Rotan boş</h3><p>Önce gezmek istediğin yerleri rotana ekle; bu ekran onları günlere bölüp her sabah o günün programını gösterir.</p><div class="bg-btn"><a class="btn" href="#rotam">Rotama git</a></div></div>';return;}
+  var g=gunNo(),vis={};S.visited.forEach(function(v){vis[v]=1;});
+  if(g===null){el.innerHTML='<div class="bg-kart"><h3>Yolculuğun ne zaman başlıyor?</h3><p>Varış gününü seç; o günden itibaren burada her gün için ayrı program görürsün.</p>'+tarihKutu("Varış günüm")+'</div>';return;}
+  if(g<0){el.innerHTML='<div class="bg-kart"><p class="lab">Geri sayım</p><h3>Yolculuğuna '+(-g)+' gün kaldı ✈️</h3><p>'+esc(C.ad)+' rotan '+st.it.length+' güne bölündü. İlk günün programı aşağıda; rezervasyon şart olan yerlerin biletlerini şimdiden almayı unutma.</p>'+tarihKutu("Varış günüm")+'</div><div class="bg-kart"><p class="lab">1. gün</p>'+gunProgram(st.it[0],vis,[],null,true)+'</div>';return;}
+  if(g>=st.it.length){var dn=(st.tut||[]).filter(function(id){return vis[id];}).length;el.innerHTML='<div class="bg-kart"><h3>'+esc(C.ad)+' yolculuğun bitti 👋</h3><p>Rotandaki '+st.n+' yerin '+dn+' tanesini gezdin. Yeni bir yolculuk için varış gününü değiştirebilirsin.</p>'+tarihKutu("Yeni varış günü")+'</div>';return;}
+  var d=st.it[g],k=bugunKey(),sk=(S.atla&&S.atla[k])||[],sira=null;
+  d.forEach(function(x){if(!sira&&!vis[x.p.id]&&sk.indexOf(x.p.id)<0)sira=x;});
+  var saat=new Date().getHours(),sel=saat<12?"Günaydın! ☀️":saat<18?"İyi günler! 🌤️":"İyi akşamlar! 🌙";
+  var yolDk=d.reduce(function(a,x){return a+(x.leg?x.leg.best:0);},0),ziy=d.reduce(function(a,x){return a+x.p.h;},0),rez=d.filter(function(x){return x.p.tk==="sart";}).length;
+  var h='<div class="bg-kart"><p class="lab">'+sel+'</p><h3>'+esc(C.ad)+' yolculuğunun '+(g+1)+'. günü'+(g+1===st.it.length?' (son gün)':'')+'</h3><ul class="bg-say"><li><b>'+d.length+'</b> durak</li><li><b>'+fmtH(ziy)+'</b> ziyaret</li><li><b>'+fmtMin(yolDk)+'</b> yolda</li>'+(rez?'<li><b>'+rez+'</b> rezervasyon</li>':'')+'</ul></div>';
+  if(sira){var p=sira.p,lg=sira.leg,yol=lg?((lg.metro&&lg.metro.min<lg.walk)?"Metroyla ≈ "+fmtMin(lg.metro.min):"Yürüyerek ≈ "+fmtMin(lg.walk))+(d[0]===sira?" (konaklamandan)":" (önceki duraktan)"):"Şehir dışı: yarım gün ayır";
+    h+='<div class="bg-kart"><p class="lab">Sıradaki durağın</p><h3>'+esc(p.n)+'</h3><ul class="bg-say"><li>🚶 '+yol+'</li><li>⏱️ '+fmtH(p.h)+'</li>'+(p.tk==="sart"?'<li>🎟️ Rezervasyon şart</li>':'')+'</ul>'+(p.best?'<p class="lab" style="margin-top:8px">En iyi zaman: '+esc(p.best)+'</p>':'')+
+    '<div class="bg-btn"><a class="btn" href="'+yolTarif(p,lg)+'" target="_blank" rel="noopener">Yol tarifi al</a>'+(p.url&&p.tk!=="free"?'<a class="btn ghost" href="'+esc(p.url)+'" target="_blank" rel="noopener">Bilet sayfası</a>':'')+'<button class="btn ghost" type="button" data-gittim="'+p.id+'">Gittim ✓</button><button class="btn ghost" type="button" data-atla="'+p.id+'">Atla</button></div>'+yakinlar(p)+'</div>';}
+  else{var son=d[d.length-1].p;h+='<div class="bg-kart"><h3>Bugünün durakları tamam 🎉</h3><p>Akşam için çevrede bir şey mi arıyorsun?</p>'+yakinlar(son)+'</div>';}
+  h+='<div class="bg-kart"><p class="lab">Bugünün programı · saatler tahminî, 09.00 başlangıçla</p>'+gunProgram(d,vis,sk,sira&&sira.p.id)+'</div>';
+  el.innerHTML=h;}
+document.addEventListener("click",function(e){var t=e.target.closest("[data-gittim],[data-atla]");if(!t)return;var id=t.getAttribute("data-gittim")||t.getAttribute("data-atla");
+  if(t.hasAttribute("data-gittim")){if(S.visited.indexOf(id)<0)S.visited.push(id);}
+  else{var k=bugunKey(),a=(S.atla&&S.atla[k])||[],i=a.indexOf(id);if(i<0)a.push(id);else a.splice(i,1);S.atla={};S.atla[k]=a;}
+  save();update();});
+document.addEventListener("change",function(e){var t=e.target;if(t.classList&&t.classList.contains("bas-tarih")){S.bas=t.value||"";save();update();}});
+
 /* ============ GÜNCELLEME VE YÖNLENDİRME ============ */
-function update(){var st=planStats();renderKesfet();renderPlanbar(st);renderBilet();renderHowLong(st);renderTypes();renderBudget(st);renderAreas();renderRank();renderRotam(st);renderSepet();renderBag();}
+function update(){var st=planStats();renderKesfet();renderPlanbar(st);renderBilet();renderHowLong(st);renderTypes();renderBudget(st);renderAreas();renderRank();renderRotam(st);renderBugun(st);renderSepet();renderBag();}
 /* Menüdeki bölümler (22 Kas 2026): her biri bir ya da birkaç bölümü birlikte gösterir. Keşfet → Gezilecek yerler sayfası, vize → ülke vize sayfası.
    Eski adresler (#havalimani, #rotam, #yerel) ve bölüm içi çapalar (#valiz) kendi grubunu açıp oraya kayar. #gun-2 hazır 2 günlük planı açar. */
-var GRUP={konaklama:["konaklama"],ulasim:["havalimani","ulasim"],planla:["planla","rotam"],bilgi:["bilgi","yerel"]};
+var GRUP={bugun:["bugun"],konaklama:["konaklama"],ulasim:["havalimani","ulasim"],planla:["planla","rotam"],bilgi:["bilgi","yerel"]};
 function grubu(s){for(var g in GRUP)if(GRUP[g].indexOf(s)>-1)return g;return null;}
 function route(scroll){
   var h="",hedef=null,g,el,sec,gm;try{h=decodeURIComponent(location.hash.slice(1));}catch(x){}
@@ -1743,7 +1849,7 @@ function route(scroll){
   else if(!GRUP[h]){
     g=grubu(h);
     if(g){hedef=$('[data-sec="'+h+'"]');h=g;}
-    else{el=h&&document.getElementById(h);sec=el&&el.closest("[data-sec]");g=sec&&grubu(sec.getAttribute("data-sec"));if(g){hedef=el;h=g;}else h="planla";}
+    else{el=h&&document.getElementById(h);sec=el&&el.closest("[data-sec]");g=sec&&grubu(sec.getAttribute("data-sec"));if(g){hedef=el;h=g;}else h=(!h&&bugunAktif())?"bugun":"planla";}
   }
   $$("[data-sec]").forEach(function(s){s.hidden=GRUP[h].indexOf(s.getAttribute("data-sec"))<0;});
   var z=$(".zemin"),b=BGIMG[h];if(z)z.style.setProperty("--zemin",b?"url(https://foto.roadislife.com/biarritz/z-"+b+".jpg)":"none");
@@ -1788,6 +1894,13 @@ $("#bStyle").addEventListener("change",function(){renderBudget();});
 $("#cFrom").addEventListener("change",renderCalc);$("#cTo").addEventListener("change",renderCalc);
 $("#baseSel").addEventListener("change",function(){S.base=this.value;selArea=S.base;save();update();});
 ["#rdays","#rmapBox"].forEach(function(q){$(q).addEventListener("mouseover",function(e){rHl(e,true);});$(q).addEventListener("mouseout",function(e){rHl(e,false);});});
+if(paylasilan)$("#paylasToast").textContent="Sana gönderilen rota açıldı.";
+$("#gunSel").addEventListener("change",function(){S.gun=+this.value;save();update();});
+$("#tempoSel").addEventListener("change",function(){S.tempo=+this.value;save();update();});
+$("#paylas").addEventListener("click",function(){var l=rotaLinki(),t=$("#paylasToast");
+  if(!S.plan.length){t.textContent="Önce rotana yer ekle.";return;}
+  if(navigator.share){navigator.share({title:C.ad+" rotam",url:l}).catch(function(){});return;}
+  (navigator.clipboard?navigator.clipboard.writeText(l):Promise.reject()).then(function(){t.textContent="Bağlantı kopyalandı.";},function(){window.prompt("Bu bağlantıyı kopyala:",l);});});
 $("#clearPlan").addEventListener("click",function(){S.plan=[];S.visited=[];S.sample=false;save();update();});
 document.addEventListener("change",function(e){
   var t=e.target;
@@ -1825,6 +1938,20 @@ try{matchMedia("(prefers-color-scheme: dark)").addEventListener("change",drawGui
 new MutationObserver(drawGuil).observe(document.documentElement,{attributes:true,attributeFilter:["data-theme"]});
 if(document.fonts&&document.fonts.ready)document.fonts.ready.then(drawGuil);
 })();
+/* Telefonda tablolar kart olur (14 Ara): başlık hücresi her satırda etiket olarak yazılır. Yalnız .tablo/.tbl içindeki, başlıklı ve en az 3 sütunlu tablolar. */
+(function () {
+  function etiketle() {
+    document.querySelectorAll(".tablo > table:not([class]), .tbl > table:not([class])").forEach(function (t) {
+      var th = t.tHead && t.tHead.rows[0];
+      if (!th || th.cells.length < 3) return;
+      var ad = [].map.call(th.cells, function (c) { return c.textContent.trim(); });
+      t.classList.add("kartla");
+      [].forEach.call(t.tBodies, function (b) { [].forEach.call(b.rows, function (r) { [].forEach.call(r.cells, function (c, i) { if (ad[i] && !c.hasAttribute("data-et")) c.setAttribute("data-et", ad[i]); }); }); });
+    });
+  }
+  etiketle();
+  var bek; new MutationObserver(function () { clearTimeout(bek); bek = setTimeout(etiketle, 120); }).observe(document.body, { childList: true, subtree: true });
+})();
 </script>
 
 <script>
@@ -1853,5 +1980,20 @@ if(document.fonts&&document.fonts.ready)document.fonts.ready.then(drawGuil);
 })();
 </script>
 
+<nav class="alt-bar" aria-label="Hızlı menü"><a href="/seyyah-site/"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 11 12 4l9 7M5 10v10h5v-6h4v6h5V10"/></svg><span>Ana sayfa</span></a><a href="/seyyah-site/#ara-g"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10.5 4a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13zM20 20l-4.8-4.8"/></svg><span>Ara</span></a><a class="alt-rota" href="#rotam"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 19a2 2 0 1 0 0-4 2 2 0 0 0 0 4zM18 9a2 2 0 1 0 0-4 2 2 0 0 0 0 4zM6 15V9a3 3 0 0 1 3-3h3M18 9v6a3 3 0 0 1-3 3h-3"/></svg><span>Rotam</span></a><a href="/seyyah-site/#ulkeler"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM3 12h18M12 3c2.5 2.5 3.5 5.5 3.5 9s-1 6.5-3.5 9c-2.5-2.5-3.5-5.5-3.5-9s1-6.5 3.5-9z"/></svg><span>Ülkeler</span></a><a href="/seyyah-site/fransa/biarritz/"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 20V9l5-3v14M9 20V4l6 3v13M15 20v-9l5 2v7M2 20h20"/></svg><span>Şehir</span></a></nav><button class="basa" type="button" aria-label="Sayfa başına dön" hidden>↑</button><style>/* Alt menü (telefon) ve sayfa başına dön (14 Ara) */
+.alt-bar{display:none}
+.basa{position:fixed;right:16px;bottom:20px;z-index:40;width:46px;height:46px;border-radius:50%;border:0;background:#17233B;color:#fff;font-size:1.3rem;font-weight:700;box-shadow:0 6px 18px rgba(8,25,60,.35);cursor:pointer}
+.basa[hidden]{display:none}
+.basa:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+@media (max-width:760px){
+  body{padding-bottom:calc(64px + env(safe-area-inset-bottom))}
+  .alt-bar{display:grid;grid-template-columns:repeat(5,1fr);position:fixed;left:0;right:0;bottom:0;z-index:50;background:rgba(255,255,255,.97);border-top:1px solid #E8E5DE;padding:6px 4px calc(6px + env(safe-area-inset-bottom));box-shadow:0 -6px 20px rgba(8,25,60,.12)}
+  .alt-bar a,.alt-bar button{display:flex;flex-direction:column;align-items:center;gap:3px;min-height:48px;justify-content:center;background:none;border:0;font:inherit;font-size:.7rem;font-weight:600;color:#17233B;text-decoration:none;cursor:pointer;-webkit-tap-highlight-color:transparent}
+  .alt-bar svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+  .alt-bar [aria-current="page"]{color:#2164C5}
+  .alt-bar .alt-rota{background:#FFC83D;border-radius:14px;margin:-14px 4px 0;box-shadow:0 6px 16px rgba(8,25,60,.2)}
+  .basa{bottom:calc(76px + env(safe-area-inset-bottom));width:42px;height:42px}
+}
+@media print{.alt-bar,.basa{display:none!important}}.alt-bar{--sun:#FFC83D}</style><script>(function(){var b=document.querySelector(".basa");if(!b)return;var a=false;function k(){var y=scrollY>innerHeight*1.5;if(y!==a){a=y;b.hidden=!a;}}addEventListener("scroll",k,{passive:true});k();b.addEventListener("click",function(){scrollTo({top:0,behavior:"smooth"});});})();</script>
 </body>
 </html>

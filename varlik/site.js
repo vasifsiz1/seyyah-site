@@ -156,7 +156,7 @@
     var secim = tercihler.oku();
     if (Array.from(uy.options).some(function (o) { return o.value === secim.pasaport; })) uy.value = secim.pasaport;
     if (["bordo", "yesil", "gri", "siyah"].includes(secim.tur)) tr.value = secim.tur;
-    tercihler.bagla(pas.querySelector("[data-seyahat-tercih]"));
+    var tercihAlan = pas.querySelector("[data-seyahat-tercih]"); if (tercihAlan) tercihler.bagla(tercihAlan);
     var pasGuncelle = function (anim) {
       var turkiye = uy.value === "TR";
       tr.disabled = !turkiye;
@@ -195,7 +195,7 @@
       if (anaDil && (!vh || acik)) git.removeAttribute("hreflang");
       // ikinci düğme seçilen ülkenin vize sayfasına gider; ülke seçilmediyse ilk bağlantı kalır; vize sayfası olmayan ülkede gizlenir
       if (vz) {
-        vz.hidden = !!u && (!vh || !acik || (yabanciVizeProfili(uy.value) && !rota));
+        vz.hidden = !u || (!vh || !acik || (yabanciVizeProfili(uy.value) && !rota));
         vizeBaglantisi(vz, vh || vzIlk, anaDil ? (!u ? anaDil.metin.visas : anaDil.metin.visaDetails) : (!u ? "Vize rehberleri" : "Vize ayrıntıları"));
       }
       if (anim && !sakin) { dg.classList.remove("vur"); void dg.offsetWidth; dg.classList.add("vur"); }
@@ -499,4 +499,83 @@
     sec.addEventListener("change", guncelle);
     guncelle();
   });
+})();
+
+/* Ana sayfa araması (14 Ara): şehir/ülke adını yazınca öneri; Enter ilk sonuca gider. Türkçe harf ve aksan fark etmez. */
+(function () {
+  var f = document.querySelector("[data-ara]");
+  if (!f) return;
+  var g = f.querySelector("input"), l = f.querySelector(".ara-liste"), bos = f.querySelector(".ara-bos");
+  var veri = JSON.parse(f.querySelector("[data-ara-veri]").textContent);
+  var sade = function (x) { return x.toLocaleLowerCase("tr").replace(/ı/g, "i").normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9 ]/g, " ").trim(); };
+  veri.forEach(function (v) { v.s = sade(v.a); });
+  var sonuc = [], sec = -1;
+  function ciz() {
+    var q = sade(g.value);
+    sonuc = !q ? [] : veri.map(function (v) {
+      var p = v.s.indexOf(q);
+      return p < 0 ? null : [p === 0 ? 0 : v.s.indexOf(" " + q) >= 0 ? 1 : 2, v];
+    }).filter(Boolean).sort(function (a, b) { return a[0] - b[0] || (a[1].t === "Ülke" ? -1 : 0) - (b[1].t === "Ülke" ? -1 : 0) || a[1].a.length - b[1].a.length; }).slice(0, 8).map(function (x) { return x[1]; });
+    sec = sonuc.length ? 0 : -1;
+    l.innerHTML = sonuc.map(function (v, i) {
+      var a = document.createElement("a"); a.href = v.u; a.textContent = v.a;
+      var s = document.createElement("small"); s.textContent = v.t; a.appendChild(s);
+      return '<li role="option" id="ara-o' + i + '" aria-selected="' + (i === sec) + '">' + a.outerHTML + "</li>";
+    }).join("");
+    l.hidden = !sonuc.length;
+    bos.hidden = !q || sonuc.length > 0;
+    g.setAttribute("aria-expanded", String(!l.hidden));
+    isaretle();
+  }
+  function isaretle() {
+    [].forEach.call(l.children, function (li, i) { li.setAttribute("aria-selected", String(i === sec)); });
+    if (sec >= 0) g.setAttribute("aria-activedescendant", "ara-o" + sec); else g.removeAttribute("aria-activedescendant");
+  }
+  g.addEventListener("input", ciz);
+  g.addEventListener("keydown", function (e) {
+    if (!sonuc.length) return;
+    if (e.key === "ArrowDown") { sec = (sec + 1) % sonuc.length; isaretle(); e.preventDefault(); }
+    else if (e.key === "ArrowUp") { sec = (sec - 1 + sonuc.length) % sonuc.length; isaretle(); e.preventDefault(); }
+    else if (e.key === "Escape") { l.hidden = true; g.setAttribute("aria-expanded", "false"); }
+  });
+  f.addEventListener("submit", function (e) {
+    e.preventDefault();
+    if (!sonuc.length) ciz();
+    if (sonuc.length) location.href = sonuc[Math.max(sec, 0)].u;
+  });
+  document.addEventListener("click", function (e) { if (!f.contains(e.target)) { l.hidden = true; g.setAttribute("aria-expanded", "false"); } });
+})();
+
+/* Telefonda tablolar kart olur (14 Ara): başlık hücresi her satırda etiket olarak yazılır. Yalnız .tablo/.tbl içindeki, başlıklı ve en az 3 sütunlu tablolar. */
+(function () {
+  function etiketle() {
+    document.querySelectorAll(".tablo > table:not([class]), .tbl > table:not([class])").forEach(function (t) {
+      var th = t.tHead && t.tHead.rows[0];
+      if (!th || th.cells.length < 3) return;
+      var ad = [].map.call(th.cells, function (c) { return c.textContent.trim(); });
+      t.classList.add("kartla");
+      [].forEach.call(t.tBodies, function (b) { [].forEach.call(b.rows, function (r) { [].forEach.call(r.cells, function (c, i) { if (ad[i] && !c.hasAttribute("data-et")) c.setAttribute("data-et", ad[i]); }); }); });
+    });
+  }
+  etiketle();
+  var bek; new MutationObserver(function () { clearTimeout(bek); bek = setTimeout(etiketle, 120); }).observe(document.body, { childList: true, subtree: true });
+})();
+
+/* Telefonda alt menü ve sayfa başına dön (14 Ara) */
+(function () {
+  document.querySelectorAll("[data-alt-ac]").forEach(function (b) {
+    b.addEventListener("click", function () {
+      var d = document.querySelector(b.getAttribute("data-alt-ac"));
+      if (!d) return;
+      window.scrollTo({ top: 0, behavior: "smooth" });
+      setTimeout(function () { d.open = true; var s = d.querySelector("summary"); if (s) s.focus({ preventScroll: true }); }, 0);
+    });
+  });
+  if (location.hash === "#ara-g") { var g = document.getElementById("ara-g"); if (g) setTimeout(function () { g.focus(); g.scrollIntoView({ block: "center" }); }, 50); }
+  var basa = document.querySelector(".basa");
+  if (!basa) return;
+  var ac = false;
+  function bak() { var yeni = window.scrollY > window.innerHeight * 1.5; if (yeni !== ac) { ac = yeni; basa.hidden = !ac; } }
+  window.addEventListener("scroll", bak, { passive: true }); bak();
+  basa.addEventListener("click", function () { window.scrollTo({ top: 0, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" }); });
 })();

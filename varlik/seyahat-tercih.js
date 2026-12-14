@@ -18,6 +18,7 @@
   };
 
   function kalkisSehri() {
+    if (!en && !it && !fr) return null; // Türkçe sitede seyahat tercihleri kapalı (14 Ara)
     if (tercih.kalkis) {
       var ad = tercih.kalkis.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
       if (ad === "london" || ad === "londres") ad = "londra";
@@ -43,9 +44,11 @@
       url.pathname += pasaportlar[pasaport].yol + "/";
       url.hash = "";
     } else {
-      if (rota.eski) { url.pathname += "turkiye/"; url.hash = ""; }
       var profil = pasaport === "TR" ? tur : pasaport;
-      if (["yesil", "gri", "siyah", "EU", "AZ", "XX"].includes(profil)) {
+      var ozelProfil = ["yesil", "gri", "siyah", "EU", "AZ", "XX"].includes(profil);
+      // bordo Türkiye pasaportu eski ayrıntılı rehberde kalır (14 Ara); yalnız özel pasaport türleri genel sayfaya gider
+      if (rota.eski && ozelProfil) { url.pathname += "turkiye/"; url.hash = ""; }
+      if (ozelProfil) {
         url.searchParams.set("pasaport", profil);
         url.hash = "";
       }

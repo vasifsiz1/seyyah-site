@@ -1382,6 +1382,86 @@ a.kart:nth-child(even):hover{transform:translateY(-4px) rotate(.8deg)}
   .doseme small{margin:0 6px 6px;padding:3px 8px;font-size:.68rem}
 }
 
+/* Alt sayfa kapakları (14 Ara): ulaşım, vize, konaklama, mekânlar, planlayıcı ince; gezilecek yerler orta. Bilgiye çabuk inilsin. */
+.kapak.kapak-ince .kapak-in{padding-block:clamp(22px,2.6vw,34px) clamp(34px,3.6vw,46px)}
+.kapak.kapak-ince .panel{max-width:620px;padding:clamp(18px,2vw,26px)}
+.kapak.kapak-ince .dev{font-size:clamp(1.9rem,3.6vw,3rem);margin-block:4px 8px}
+.kapak.kapak-ince .merhaba{font-size:clamp(1.2rem,1.8vw,1.5rem)}
+.kapak.kapak-ince .giris{font-size:1rem}
+.kapak.kapak-orta .kapak-in{padding-block:clamp(30px,3.6vw,48px) clamp(42px,4.6vw,62px)}
+.kapak.kapak-orta .dev{font-size:clamp(2.3rem,5vw,4rem)}
+@media (max-width:700px){
+  .kapak.kapak-ince:not(.net) .kapak-in{padding-top:clamp(64px,20vw,96px)}
+  .kapak.kapak-orta:not(.net) .kapak-in{padding-top:clamp(100px,32vw,150px)}
+}
+/* Ana sayfa araması (14 Ara) */
+.ara{position:relative;margin-block:14px 18px}
+.ara-kutu{position:relative;display:flex;gap:6px;background:#fff;border-radius:14px;padding:5px;box-shadow:0 6px 18px rgba(8,25,60,.18)}
+.ara-kutu input{flex:1;min-width:0;border:0;background:none;font:inherit;font-size:1.02rem;color:#17233B;padding:10px 12px;outline:none}
+.ara-kutu:focus-within{box-shadow:0 0 0 3px var(--sun),0 6px 18px rgba(8,25,60,.18)}
+.ara-kutu .btn{margin:0;padding:10px 18px}
+.ara-liste{position:absolute;z-index:20;left:0;right:0;top:calc(100% + 6px);list-style:none;margin:0;padding:6px;background:#fff;border-radius:14px;box-shadow:0 14px 36px rgba(8,25,60,.3);max-height:340px;overflow:auto}
+.ara-liste a{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:10px 12px;border-radius:10px;color:#17233B;text-decoration:none;font-weight:600}
+.ara-liste small{color:#596579;font-weight:400}
+.ara-liste li[aria-selected="true"] a,.ara-liste a:hover{background:#FAF3DC}
+.ara-bos{margin:8px 2px 0;font-size:.9rem;color:rgba(255,255,255,.9)}
+.ara-cip{margin:10px 2px 0;font-size:.92rem;color:rgba(255,255,255,.75)}
+.ara-cip a{color:#fff;font-weight:600;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.4)}
+.ara-cip a:hover{border-color:var(--sun)}
+/* Gezilecek yer rozetleri (14 Ara) */
+.rozetler{display:flex;flex-wrap:wrap;gap:5px;margin:0 0 6px}
+.rz{font-size:.72rem;font-weight:700;line-height:1;padding:5px 8px;border-radius:999px;background:#E8E5DE;color:#17233B}
+.rz-one{background:#FFC83D;color:#17233B}
+/* Telefonda tablolar kart (14 Ara) */
+@media (max-width:640px){
+  table.kartla{min-width:0!important;width:100%}
+  table.kartla thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+  table.kartla,table.kartla tbody,table.kartla tr,table.kartla td,table.kartla tbody th{display:block}
+  table.kartla tr{padding:12px 0;border-bottom:1px solid var(--rule)}
+  table.kartla tr:last-child{border-bottom:0}
+  table.kartla td,table.kartla tbody th{border:0!important;padding:3px 0!important;text-align:left}
+  table.kartla td:first-child,table.kartla tbody th:first-child{font-size:1.02rem;padding-bottom:6px!important}
+  table.kartla td:not(:first-child)[data-et]::before{content:attr(data-et);display:block;font-size:.68rem;letter-spacing:.06em;text-transform:uppercase;opacity:.65;margin-bottom:1px}
+  .tablo:has(table.kartla){overflow:visible;padding:4px 14px}
+  .tbl:has(table.kartla){overflow:visible}
+}
+@media (max-width:640px){table.kartla td:not(:first-child)[data-et]{display:grid;grid-template-columns:88px 1fr;gap:10px;align-items:baseline}table.kartla td:not(:first-child)[data-et]::before{margin:0}}
+/* Alt menü (telefon) ve sayfa başına dön (14 Ara) */
+.alt-bar{display:none}
+.basa{position:fixed;right:16px;bottom:20px;z-index:40;width:46px;height:46px;border-radius:50%;border:0;background:#17233B;color:#fff;font-size:1.3rem;font-weight:700;box-shadow:0 6px 18px rgba(8,25,60,.35);cursor:pointer}
+.basa[hidden]{display:none}
+.basa:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+@media (max-width:760px){
+  body{padding-bottom:calc(64px + env(safe-area-inset-bottom))}
+  .alt-bar{display:grid;grid-template-columns:repeat(5,1fr);position:fixed;left:0;right:0;bottom:0;z-index:50;background:rgba(255,255,255,.97);border-top:1px solid #E8E5DE;padding:6px 4px calc(6px + env(safe-area-inset-bottom));box-shadow:0 -6px 20px rgba(8,25,60,.12)}
+  .alt-bar a,.alt-bar button{display:flex;flex-direction:column;align-items:center;gap:3px;min-height:48px;justify-content:center;background:none;border:0;font:inherit;font-size:.7rem;font-weight:600;color:#17233B;text-decoration:none;cursor:pointer;-webkit-tap-highlight-color:transparent}
+  .alt-bar svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+  .alt-bar [aria-current="page"]{color:#2164C5}
+  .alt-bar .alt-rota{background:#FFC83D;border-radius:14px;margin:-14px 4px 0;box-shadow:0 6px 16px rgba(8,25,60,.2)}
+  .basa{bottom:calc(76px + env(safe-area-inset-bottom));width:42px;height:42px}
+}
+@media print{.alt-bar,.basa{display:none!important}}
+@media (max-width:760px){.ust-ulke .ust-panel,.ust-mob .ust-panel{max-height:calc(100dvh - 80px - 84px - env(safe-area-inset-bottom));overflow-y:auto}}
+@media (max-width:640px){table.kartla td:not(:first-child)[data-et]{grid-template-columns:88px minmax(0,1fr);white-space:normal;overflow-wrap:anywhere}table.kartla td>*{max-width:100%;box-sizing:border-box}table.kartla .btn{white-space:normal}}
+/* Editoryal bölümler ve bölge tablosu (15 Ara 2026; sayfalar.ts edNot, edBolumler, konakTablo) */
+.ed-not{max-width:72ch;display:grid;gap:12px;font-size:1.06rem;line-height:1.7}
+.ed-not p{margin:0}
+.ed-not p:first-child::first-letter{font-size:2.6em;font-weight:800;float:left;line-height:.9;margin:4px 8px 0 0;color:var(--sky-ink)}
+.ed-gun{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:14px}
+.ed-gun .kutu{color:inherit;text-decoration:none;gap:6px}
+.ed-gun .kutu h3{margin:0;font-size:1.08rem;font-weight:800}
+.ed-gun .kutu p{margin:0;color:var(--muted)}
+.ed-gun a.kutu:hover{border-color:var(--sky-ink)}
+.ed-gun .git{margin-top:auto;font-weight:700;color:var(--sky-ink);font-size:.9rem}
+.ed-liste{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:12px 32px}
+.ed-liste li{position:relative;padding-left:26px;line-height:1.6}
+.ed-liste li::before{content:"✓";position:absolute;left:0;top:0;color:var(--sky-ink);font-weight:800}
+.ed-tuzak .kutu h3{margin:0;font-size:1.05rem;font-weight:800}
+.ed-tuzak .kutu p{margin:0}
+.ed-tablo{margin-bottom:8px}
+.ed-tablo-not{margin:0 0 22px}
+.ed-tablo td:nth-child(2){white-space:nowrap}
+.ed-tablo td:first-child a{color:inherit}
 
 /* Nerede kalınır ve Ulaşım sayfaları (Şehir menüsü Aşama 2, 24 Kas 2026).
    Planlayıcının metinleri (metin-arac.ts: konakAlt, havalimani, kararlar, hatlar, ulAlt) burada da okunur.
