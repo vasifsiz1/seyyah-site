@@ -352,7 +352,7 @@ h4.mini{font-family:var(--f-mono);font-size:.72rem;letter-spacing:.09em;text-tra
 .mx td.d{color:var(--muted)}
 .ev{list-style:none;padding:0;border-top:1px solid var(--ink)}
 .ev li{display:grid;grid-template-columns:90px 120px minmax(0,1fr) auto;gap:6px 16px;padding:11px 0;border-bottom:1px solid var(--rule);align-items:baseline}
-@media (max-width:700px){.ev li{grid-template-columns:minmax(0,1fr) auto}.ev .em,.ev .ed{grid-column:1/2}}
+@media (max-width:700px){.ev li{grid-template-columns:auto minmax(0,1fr) auto;gap:4px 10px}.ev .em{grid-area:1/1}.ev .ed{grid-area:1/2}.ev .et{grid-area:1/3;justify-self:end}.ev .en{grid-area:2/1/3/4}} /* 16 Ara: telefonda ay + tarih + etiket bir satır, başlık altta (üst üste biniyordu) */
 .ev li.now{background:var(--ochre-soft)}
 .ev .em{font-family:var(--f-mono);font-size:.72rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
 .ev .ed{font-weight:600;font-size:.92rem}
@@ -469,6 +469,7 @@ h4.mini{font-family:var(--f-mono);font-size:.72rem;letter-spacing:.09em;text-tra
 .rsum{display:flex;flex-wrap:wrap;gap:8px 28px;align-items:baseline;margin-top:24px;padding-bottom:16px;border-bottom:1px solid var(--ink)}
 .rsum b{font-family:var(--f-display);font-weight:800;font-size:2.4rem;line-height:1}
 .rsum span{color:var(--muted)}
+.rsum .rsum-not{flex-basis:100%;margin:0;font-size:.95rem;color:var(--muted)}.rsum .rsum-not a{color:var(--ink);font-weight:700}
 .rgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;margin-top:24px;align-items:start}
 @media (max-width:900px){.rgrid{grid-template-columns:minmax(0,1fr)}}
 .dline{--c:var(--line-a);margin-bottom:26px}
@@ -1560,13 +1561,17 @@ function biletBtn(p){
   if(p.url)return '<a class="btn" href="'+p.url+'" target="_blank" rel="noopener">'+(p.tk==="etkinlik"?"Program ve ziyaret bilgisi":"Bilet al")+' ↗</a>';
   return '<span class="muted">Gişede</span>';
 }
+/* Ortak bilet (16 Ara): ücreti "… biletine dahil" olan yer, aynı bilet sitesine giden başka bir yerle birlikteyse ayrı bilet istemez
+   (Roma Forumu → Kolezyum). Ayrı düğme gösterilmez, rezervasyon sayısına girmez. */
+function anaBilet(p,liste){var D=/biletine dahil/i;if(!p.url||!D.test(p.p||"")||/ayrı bilet/i.test(p.p||""))return null;for(var i=0;i<liste.length;i++){var q=liste[i];if(q!==p&&q.url===p.url&&!D.test(q.p||""))return q;}return null;}
+function biletHucre(p,liste){var a=anaBilet(p,liste);return a?'<span class="muted">'+esc(a.n)+' biletiyle girilir</span>':biletBtn(p);}
 function renderSepet(st){
   var el=$("#sepet");if(!el)return;st=st||planStats();
   var ord={sart:0,oner:1,gise:2,etkinlik:3};
   var rows=sepetYerleri(st).sort(function(a,b){return ord[a.tk]-ord[b.tk];});
   if(!rows.length){el.innerHTML="";return;}
-  var sart=rows.filter(function(p){return p.tk==="sart";});
-  el.innerHTML='<div class="sub"><h3>Sepetim: bilet düğmeleri</h3>'+(sart.length?'<p class="sub-lead"><b>Önce bunları al:</b> '+sart.map(function(p){return esc(p.n);}).join(", ")+' için rezervasyon şart. Gişede aynı gün bilet çoğu zaman kalmıyor, günler önceden al.</p>':'<p class="sub-lead">Rotandaki yerlerin bilet bağlantıları tek yerde.</p>')+((st.alt&&st.alt.length)||(st.kap&&st.kap.length)?'<p class="note">Programa sığmayan ya da şu an kapalı olan yerler bu listede yok.</p>':'')+'<div class="tbl"><table><thead><tr><th>Yer</th><th>Durum</th><th>Ücret</th><th></th></tr></thead><tbody>'+rows.map(function(p){return '<tr><td><b><a href="../'+p.s+'/">'+esc(p.n)+'</a></b></td><td><span class="tk tk-'+p.tk+'">'+TK[p.tk]+'</span></td><td>'+esc(p.p)+'</td><td>'+biletBtn(p)+'</td></tr>';}).join("")+'</tbody></table></div>'+kartHtml(st)+'</div>';
+  var sart=rows.filter(function(p){return p.tk==="sart"&&!anaBilet(p,rows);});
+  el.innerHTML='<div class="sub"><h3>Sepetim: bilet düğmeleri</h3>'+(sart.length?'<p class="sub-lead"><b>Önce bunları al:</b> '+sart.map(function(p){return esc(p.n);}).join(", ")+' için rezervasyon şart. Gişede aynı gün bilet çoğu zaman kalmıyor, günler önceden al.</p>':'<p class="sub-lead">Rotandaki yerlerin bilet bağlantıları tek yerde.</p>')+((st.alt&&st.alt.length)||(st.kap&&st.kap.length)?'<p class="note">Programa sığmayan ya da şu an kapalı olan yerler bu listede yok.</p>':'')+'<div class="tbl"><table><thead><tr><th>Yer</th><th>Durum</th><th>Ücret</th><th></th></tr></thead><tbody>'+rows.map(function(p){return '<tr><td><b><a href="../'+p.s+'/">'+esc(p.n)+'</a></b></td><td><span class="tk tk-'+p.tk+'">'+TK[p.tk]+'</span></td><td>'+esc(p.p)+'</td><td>'+biletHucre(p,rows)+'</td></tr>';}).join("")+'</tbody></table></div>'+kartHtml(st)+'</div>';
 }
 /* Kart sana kazandırır mı: plandaki kart kapsamındaki yerlerin tek tek toplamı ile kart fiyatı (site/veri/kartlar.ts) */
 function kartHtml(st){
@@ -1602,13 +1607,14 @@ function kartHtml(st){
 function biletHtml(){
     var ord={sart:0,oner:1,gise:2};
     var rows=PLACES.filter(function(p){return p.tk!=="free";}).sort(function(a,b){return ord[a.tk]-ord[b.tk];});
-    return '<p class="catsum">Hangi yer için önceden bilet almalısın? <b>'+rows.filter(function(p){return p.tk==="sart";}).length+' yerde rezervasyon şart.</b>'+sifirBtn()+'</p><div class="tbl"><table><thead><tr><th>Yer</th><th>Durum</th><th>Ücret</th><th>Süre</th><th>Resmi bilet</th><th></th></tr></thead><tbody>'+
-      rows.map(function(p){var on=inPlan(p.id);return '<tr><td><b><a href="../'+p.s+'/">'+esc(p.n)+'</a></b></td><td><span class="tk tk-'+p.tk+'">'+TK[p.tk]+'</span><br><small class="muted">'+TKNOT[p.tk]+'</small></td><td>'+esc(p.p)+'</td><td>'+fmtH(p.h)+'</td><td>'+biletBtn(p)+'</td><td><button class="add" type="button" data-add="'+p.id+'" aria-pressed="'+on+'">'+(on?"✓":"+")+'</button></td></tr>';}).join("")+'</tbody></table></div><p class="note">Ücretler yaklaşık, gitmeden resmi siteden kontrol et. Biletleri yalnızca tabloda bağlantısı verilen sitelerden al. Komisyonlu olanlar etiketlidir, başka aracı sitelerde aynı bilet daha pahalıya satılabiliyor.</p>';
+    return '<p class="catsum">Hangi yer için önceden bilet almalısın? <b>'+rows.filter(function(p){return p.tk==="sart"&&!anaBilet(p,rows);}).length+' yerde rezervasyon şart.</b>'+sifirBtn()+'</p><div class="tbl"><table><thead><tr><th>Yer</th><th>Durum</th><th>Ücret</th><th>Süre</th><th>Resmi bilet</th><th></th></tr></thead><tbody>'+
+      rows.map(function(p){var on=inPlan(p.id);return '<tr><td><b><a href="../'+p.s+'/">'+esc(p.n)+'</a></b></td><td><span class="tk tk-'+p.tk+'">'+TK[p.tk]+'</span><br><small class="muted">'+TKNOT[p.tk]+'</small></td><td>'+esc(p.p)+'</td><td>'+fmtH(p.h)+'</td><td>'+biletHucre(p,rows)+'</td><td><button class="add" type="button" data-add="'+p.id+'" aria-pressed="'+on+'">'+(on?"✓":"+")+'</button></td></tr>';}).join("")+'</tbody></table></div><p class="note">Ücretler yaklaşık, gitmeden resmi siteden kontrol et. Biletleri yalnızca tabloda bağlantısı verilen sitelerden al. Komisyonlu olanlar etiketlidir, başka aracı sitelerde aynı bilet daha pahalıya satılabiliyor.</p>';
 }
 function renderBilet(){var b=$("#biletTbl");if(b)b.innerHTML=biletHtml();}
 /* Rotayı tek tıkla sıfırla (16 Ara): yer listesi ve bilet tablosunda; Rotam'daki "Rotayı temizle" ile aynı iş */
 function sifirBtn(){return S.plan.length?' <button class="add sifirla" type="button" data-sifirla>Rotayı sıfırla ('+S.plan.length+')</button>':'';}
-document.addEventListener("click",function(e){if(!e.target.closest("[data-sifirla]"))return;if(confirm("Rotandaki "+S.plan.length+" yer kaldırılsın mı?"))$("#clearPlan").click();});
+document.addEventListener("click",function(e){if(!e.target.closest("[data-sifirla]"))return;$("#clearPlan").click();});
+document.addEventListener("click",function(e){if(!e.target.closest("[data-geri-getir]"))return;try{var y=JSON.parse(localStorage.getItem(LS+"-yedek"));if(y&&Array.isArray(y.plan)){S=Object.assign(S,y);localStorage.removeItem(LS+"-yedek");save();update();}}catch(er){}});
 function renderKesfet(){
   $("#catTabs").innerHTML=CATS.map(function(c){return '<button class="ctile" type="button" role="tab" data-cat="'+c[0]+'" aria-selected="'+(c[0]===cat)+'" style="--img:url(https://foto.roadislife.com/holbox/'+CIMG[c[0]]+'.jpg)"><span>'+c[1]+'</span></button>';}).join("");
   var hd=$('[data-sec="kesfet"] .ch-head');if(hd)hd.style.setProperty("--img","url(https://foto.roadislife.com/holbox/"+CIMG[cat]+".jpg)");
@@ -1632,10 +1638,10 @@ function sigdir(){var hep=S.plan.filter(function(id){return byId[id];}),kap=hep.
    p.ohr: OSM opening_hours'tan derlenen kurallar (uret.ts ohCoz), p.oh: ham ifade. Kaynak: site/veri/acilis/ (tools/acilis-osm.mjs).
    Gün tarihi: varış günü (S.bas) varsa gerçek tarih, yoksa yaklaşan çarşamba (tipik gün). */
 function ohAralik(p,dt){if(!p||!p.ohr)return null;var md=(dt.getMonth()+1)*100+dt.getDate(),wd=(dt.getDay()+6)%7,r=[];
-  p.ohr.forEach(function(k){if(!(k[1]&(1<<wd)))return;if(k[0]&&!k[0].some(function(a){return a[0]<=a[1]?(md>=a[0]&&md<=a[1]):(md>=a[0]||md<=a[1]);}))return;r=k[2];});return r;}
+  p.ohr.forEach(function(k){if(!(k[1]&(1<<wd)))return;if(k[3]){var dn=dt.getDate(),son=new Date(dt.getFullYear(),dt.getMonth()+1,0).getDate();if(!k[3].some(function(n){return n>0?Math.ceil(dn/7)===n:dn>son+7*n;}))return;}if(k[0]&&!k[0].some(function(a){return a[0]<=a[1]?(md>=a[0]&&md<=a[1]):(md>=a[0]||md<=a[1]);}))return;r=k[2];});return r;}
 function gunTarih(i){if(S.bas){var a=S.bas.split("-").map(Number);if(a[0])return new Date(a[0],a[1]-1,a[2]+i);}var d=new Date();d.setDate(d.getDate()+(9-d.getDay())%7);return d;}
 var GUNAD=["Pzt","Sal","Çar","Per","Cum","Cmt","Paz"],OHCEV={Mo:"Pzt",Tu:"Sal",We:"Çar",Th:"Per",Fr:"Cum",Sa:"Cmt",Su:"Paz",PH:"resmî tatil",off:"kapalı",closed:"kapalı",Jan:"Oca",Feb:"Şub",Mar:"Mar",Apr:"Nis",May:"May",Jun:"Haz",Jul:"Tem",Aug:"Ağu",Sep:"Eyl",Oct:"Eki",Nov:"Kas",Dec:"Ara"};
-function ohMetin(p){return p.oh==="24/7"?"her zaman açık":String(p.oh).replace(/(Mo|Tu|We|Th|Fr|Sa|Su|PH|off|closed|Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)/g,function(m){return OHCEV[m];}).replace(/:(dd)/g,".$1").replace(/;s*/g," · ");}
+function ohMetin(p){return p.oh==="24/7"?"her zaman açık":String(p.oh).replace(/\[-1\]/g," (ayın son)").replace(/(Mo|Tu|We|Th|Fr|Sa|Su|PH|off|closed|Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)/g,function(m){return OHCEV[m];}).replace(/:(dd)/g,".$1").replace(/;s*/g," · ");}
 function ohBugun(ar){return !ar?"":!ar.length?"kapalı":ar.map(function(a){return hm(a[0])+"–"+hm(Math.min(a[1],1440)===1440&&a[0]===0?1439:a[1]);}).join(", ");}
 function kapaliGunler(p){if(!p.ohr)return "";var d=new Date(),k=[];for(var i=0;i<7;i++){var x=new Date(d.getFullYear(),d.getMonth(),d.getDate()+i);var ar=ohAralik(p,x);if(ar&&!ar.length)k.push((x.getDay()+6)%7);}return k.length&&k.length<7?k.sort().map(function(i){return GUNAD[i];}).join(", ")+" kapalı":"";}
 var TC={};function legC(a,b,ak){var k=ak+">"+b.id;return TC[k]||(TC[k]=travel(a,b));}
@@ -1738,13 +1744,13 @@ function renderAreas(){
   $("#areas").innerHTML=list.map(function(a){var here=S.base===a.id;return '<li class="ar'+(here?" here":"")+'"><div><h4>'+a.n+'</h4><p class="for">'+a.fr+'</p><div class="tags">'+a.tags.map(function(t){return "<span>"+tl[t]+"</span>";}).join("")+'</div></div><div class="pm"><div><h4 class="mini">Artıları</h4><ul class="ticks ok">'+a.plus.map(function(x){return "<li>"+x+"</li>";}).join("")+'</ul></div><div><h4 class="mini">Eksileri</h4><ul class="ticks bad">'+a.minus.map(function(x){return "<li>"+x+"</li>";}).join("")+'</ul></div></div><div class="side"><span class="lab">Gecelik, yaklaşık</span><span class="price">'+a.price+'</span>'+(a.metro?'<span class="lab">'+a.metro+'</span>':'')+'<a class="btn" href="https://www.booking.com/searchresults.tr.html?ss='+encodeURIComponent(a.q)+(OTL?'&amp;'+OTL.p+'='+encodeURIComponent(OTL.k):'')+'" target="_blank" rel="noopener'+(OTL?' sponsored':'')+'">Otelleri gör ↗</a>'+(OTL?'<small class="muted">Komisyonlu bağlantı (Booking.com), fiyat senin için değişmez</small>':'')+(a.far?"":'<button class="btn ghost" type="button" data-base="'+a.id+'">'+(here?"Burada kalıyorum ✓":"Burada kalacağım")+'</button>')+'</div></li>';}).join("");
 }
 function renderRank(){
-  var plan=S.plan.map(function(id){return byId[id];}).filter(function(p){return p&&!p.far;});
+  var plan=sigdir().tut.map(function(id){return byId[id];}).filter(function(p){return p&&!p.far;});
   var cands=AREAS.filter(function(a){return !a.far;});
   if(!selArea)selArea=S.base;
   if(!plan.length){$("#rankLead").textContent="Rotana yer ekleyince her bölgenin rotana ortalama uzaklığını burada hesaplarız.";$("#rank").innerHTML="";$("#kMap").innerHTML=romeMap({areas:cands,sel:selArea,all:true,landmarks:false,label:"Konaklama bölgeleri haritası"});return;}
   var rows=cands.map(function(a){var tot=plan.reduce(function(s,p){return s+travel(a,p).best;},0);return {a:a,avg:tot/plan.length};}).sort(function(x,y){return x.avg-y.avg;});
   var max=rows[rows.length-1].avg;
-  $("#rankLead").innerHTML="Rotandaki "+plan.length+" yere ortalama ulaşım süresi, yürüme ya da metroyla hangisi kısaysa. En iyi seçenek: <b>"+rows[0].a.n+"</b>.";
+  $("#rankLead").innerHTML="Programındaki "+plan.length+" yere ortalama ulaşım süresi, yürüme ya da metroyla hangisi kısaysa. En iyi seçenek: <b>"+rows[0].a.n+"</b>.";
   $("#rank").innerHTML=rows.map(function(r,i){return '<li class="'+(r.a.id===selArea?"on":"")+'"><button type="button" data-sel="'+r.a.id+'"><span><span class="nm">'+r.a.n+'</span>'+(i===0?'<span class="best">Rotana en uygun</span>':"")+(r.a.id===S.base?'<span class="best" style="color:var(--ochre)">Konaklaman</span>':"")+'</span><span class="tr"><i style="width:'+(r.avg/max*100).toFixed(1)+'%"></i></span><span class="v">ort. '+fmtMin(r.avg)+'</span></button></li>';}).join("");
   $("#kMap").innerHTML=romeMap({areas:cands,sel:selArea,spoke:areaById[selArea],plan:plan,landmarks:false,label:areaById[selArea].n+" ile rotandaki yerler arası bağlantılar"});
 }
@@ -1790,11 +1796,11 @@ function printPdf(){
 function renderRotam(st){
   var vis={};S.visited.forEach(function(v){vis[v]=1;});
   var done=(st.tut||[]).filter(function(id){return vis[id];}).length;
-  $("#rsum").innerHTML='<div><b>'+st.n+'</b> <span>'+placeUnit(st.n).trim()+'</span></div><div><b>'+(st.n?st.days:0)+'</b> <span>'+dayUnit(st.n?st.days:0).trim()+'</span></div><div><b>'+fmtH(st.hrs)+'</b> <span>ziyaret</span></div><div><b>'+done+'/'+st.n+'</b> <span>gezildi</span></div>'+(S.sample?'<span class="tmp">örnek rota</span>':"");
+  $("#rsum").innerHTML='<div><b>'+st.n+'</b> <span>'+placeUnit(st.n).trim()+'</span></div><div><b>'+(st.n?st.days:0)+'</b> <span>'+dayUnit(st.n?st.days:0).trim()+'</span></div><div><b>'+fmtH(st.hrs)+'</b> <span>ziyaret</span></div><div><b>'+done+'/'+st.n+'</b> <span>gezildi</span></div>'+(S.sample?'<span class="tmp">örnek rota</span>':"")+((st.alt&&st.alt.length)||(st.kap&&st.kap.length)?'<p class="rsum-not">'+S.plan.length+' yer seçtin · '+st.n+' yer programında'+(st.alt&&st.alt.length?' · <a href="#sigmayan">'+st.alt.length+' yer sığmadı</a>':"")+(st.kap&&st.kap.length?' · <a href="#sigmayan">'+st.kap.length+' yer kapalı</a>':"")+'</p>':"");
   $("#gunSel").value=String(S.gun||0);$("#tempoSel").value=String(S.tempo||8);
   $("#sigmayan").innerHTML=(st.kap&&st.kap.length?'<div class="kutu-sig"><h3>Şu an kapalı olanlar ('+st.kap.length+')</h3><p>Bu yerler tadilatta ya da geçici olarak kapalı; programa ve bilet listesine alınmadı. Açılış tarihini yer sayfasından kontrol et.</p><ul>'+st.kap.map(function(id){var p=byId[id];return '<li><span>'+esc(p.n)+'</span><button class="rm" type="button" data-add="'+id+'">Rotadan çıkar</button></li>';}).join("")+'</ul></div>':"")+(st.alt&&st.alt.length?'<div class="kutu-sig"><h3>'+S.gun+' güne sığmayanlar ('+st.alt.length+')</h3><p>Bunlar seçtiğin süreye ve tempoya sığmadı. Vaktin kalırsa alternatif olarak dursun; istersen birini çıkarıp yerine bunu ekle ya da gün sayısını artır.</p><ul>'+st.alt.map(function(id){var p=byId[id];return '<li><span>'+esc(p.n)+' <span class="lab">'+fmtH(p.h)+'</span></span><button class="rm" type="button" data-add="'+id+'">Rotadan çıkar</button></li>';}).join("")+'</ul></div>':"");
   $("#baseSel").innerHTML=AREAS.filter(function(a){return !a.far;}).map(function(a){return '<option value="'+a.id+'"'+(a.id===S.base?" selected":"")+'>'+esc(a.n)+'</option>';}).join("");
-  if(!st.n){$("#rdays").innerHTML='<div class="empty"><b>Rotan boş.</b><p>Gezilecek yerler sayfasından yer ekle ya da hazır bir planı rotana aktar.</p><div class="btnrow"><a class="btn" href="../gezilecek-yerler/">Gezilecek yerler</a><a class="btn ghost" href="#tripTabs">Hazır planlar</a></div></div>';drawRotaMap(st);return;}
+  if(!st.n){$("#rdays").innerHTML='<div class="empty"><b>Rotan boş.</b><p>Gezilecek yerler sayfasından yer ekle ya da hazır bir planı rotana aktar.</p><div class="btnrow">'+(localStorage.getItem(LS+"-yedek")?'<button class="btn" type="button" data-geri-getir>Silinen rotayı geri getir</button>':"")+'<a class="btn" href="../gezilecek-yerler/">Gezilecek yerler</a><a class="btn ghost" href="#tripTabs">Hazır planlar</a></div></div>';drawRotaMap(st);return;}
   var cls=["","l-b","l-c","l-s"];function gunSecenek(i,n){var m=S.gun?Math.max(n,Math.min(S.gun,n+1)):n+1,o="";for(var k=0;k<m;k++)o+='<option value="'+k+'"'+(k===i?" selected":"")+'>'+(k+1)+'. gün</option>';return o;}
   $("#rdays").innerHTML=st.it.map(function(d,i){var n0=st.it.slice(0,i).reduce(function(a,dd){return a+dd.length;},0);var hrs=d.reduce(function(a,x){return a+x.p.h+(x.leg?x.leg.best/60:0);},0);var title=d.length===1&&d[0].p.far?"Şehir dışı":"Gün planı";var ogle=ogleSira(d);return '<section class="dline '+cls[i%4]+'"><header><span><span class="dn">'+(i+1)+'. gün'+(S.bas&&d.tarih?' · '+d.tarih.getDate()+'.'+(d.tarih.getMonth()+1)+' '+GUNAD[(d.tarih.getDay()+6)%7]:'')+'</span><span class="dh">'+title+'</span></span><span class="lab">≈ '+fmtH(hrs)+(ogle>-1?' + öğle arası':'')+(hrs>(S.tempo||8)+0.25?' · dolu gün':'')+'</span></header><ol>'+d.map(function(x,j){var leg="";if(x.leg){leg=(j===0?"Konaklamadan ":"")+yolMetni(x.leg);}else{leg="Yarım gün ayır";}return (j===ogle?'<li class="ogle"><span class="leg">🍝 Öğle arası ≈ 1 sa</span></li>':'')+'<li class="'+(vis[x.p.id]?"done":"")+'" data-pid="'+x.p.id+'" data-n="'+(n0+j+1)+'"><span class="leg">'+leg+'</span><div class="st"><label><input type="checkbox" data-visit="'+x.p.id+'"'+(vis[x.p.id]?" checked":"")+'><span class="nm">'+esc(x.p.n)+'</span></label><span class="lab">'+(x.bas!=null&&!x.p.far?hm(x.bas)+' · ':'')+fmtH(x.p.h)+' · '+TK[x.p.tk]+(x.p.kp&&KPNOT[x.p.kp]?' · ⚠️ '+KPNOT[x.p.kp]:'')+(x.ar&&x.ar.length&&!(x.ar[0][0]===0&&x.ar[0][1]>=1440)?' · açık '+ohBugun(x.ar):'')+(!S.bas&&kapaliGunler(x.p)?' · '+kapaliGunler(x.p):'')+(x.sorun?' · ⚠️ '+x.sorun:'')+'</span>'+(x.leg?'<select class="tasi" data-tasi-sec="'+x.p.id+'" aria-label="'+esc(x.p.n)+' hangi günde">'+gunSecenek(i,st.it.length)+'</select>':'')+'<button class="rm" type="button" data-add="'+x.p.id+'">Çıkar</button></div></li>';}).join("")+'</ol></section>';}).join("");
   drawRotaMap(st);
@@ -1916,7 +1922,7 @@ $("#paylas").addEventListener("click",function(){var l=rotaLinki(),t=$("#paylasT
   if(!S.plan.length){t.textContent="Önce rotana yer ekle.";return;}
   if(navigator.share){navigator.share({title:C.ad+" rotam",url:l}).catch(function(){});return;}
   (navigator.clipboard?navigator.clipboard.writeText(l):Promise.reject()).then(function(){t.textContent="Bağlantı kopyalandı.";},function(){window.prompt("Bu bağlantıyı kopyala:",l);});});
-$("#clearPlan").addEventListener("click",function(){S.plan=[];S.visited=[];S.tasi={};S.gun=0;S.sample=false;save();update();});
+$("#clearPlan").addEventListener("click",function(){if(!S.plan.length||!confirm("Rotandaki "+S.plan.length+" yer kaldırılsın mı?"))return;try{localStorage.setItem(LS+"-yedek",JSON.stringify({plan:S.plan,visited:S.visited,tasi:S.tasi,gun:S.gun,sample:S.sample}));}catch(er){}S.plan=[];S.visited=[];S.tasi={};S.gun=0;S.sample=false;save();update();});
 document.addEventListener("change",function(e){
   var t=e.target;
   if(t.hasAttribute("data-visit")){var id=t.getAttribute("data-visit");if(t.checked){if(S.visited.indexOf(id)<0)S.visited.push(id);}else S.visited=S.visited.filter(function(v){return v!==id;});save();renderRotam(planStats());}

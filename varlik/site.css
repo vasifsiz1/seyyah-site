@@ -1536,6 +1536,27 @@ a.kart:nth-child(even):hover{transform:translateY(-4px) rotate(.8deg)}
   .ust-ulke .ust-panel{position:fixed;top:64px;left:12px;right:12px;min-width:0;max-height:calc(100dvh - 160px)}
 }
 
+/* Telefon düzeni (16 Ara): kapak kartı kısa, bilgi şeridi tek sütun ve sade. */
+@media (max-width:600px){
+  .ana-in{padding-top:clamp(96px,30vw,130px)}
+  .kapak:not(.net):not(.kapak-ince):not(.kapak-orta) .kapak-in{padding-top:clamp(96px,30vw,130px);padding-bottom:40px}
+  .kapak .panel{padding:16px 18px 18px;border-radius:22px}
+  .kapak .kirinti{margin-bottom:6px}
+  .kapak[style*="--img"] .dev{font-size:2.7rem;margin-block:2px 8px}
+  .kapak .merhaba{font-size:1.2rem}
+  .kapak .giris{font-size:.94rem;line-height:1.45}
+  .hap{gap:6px;margin-top:10px}
+  .hap span{padding:4px 10px;font-size:.8rem}
+  .kacgun{margin-top:12px}
+  .kacgun .btn{padding:8px 16px}
+  .ana-in .panel{padding:16px 16px 18px}
+  .panel:has(.kacgun)>.lab,.panel:has(.kacgun)>.giris{display:none}
+  .serit{grid-template-columns:1fr;gap:6px;padding-top:18px}
+  .serit div{display:grid;grid-template-columns:6.5rem minmax(0,1fr);column-gap:12px;align-items:baseline;padding:10px 14px;border-radius:12px;background:color-mix(in srgb,var(--fc) 20%,var(--paper))}
+  .serit .lab{grid-row:span 2;margin:0}
+  .serit b,.serit small{grid-column:2}
+}
+
 /* Nerede kalınır ve Ulaşım sayfaları (Şehir menüsü Aşama 2, 24 Kas 2026).
    Planlayıcının metinleri (metin-arac.ts: konakAlt, havalimani, kararlar, hatlar, ulAlt) burada da okunur.
    Kurallar planlayici/sablon.html'den alındı, sitenin öbür sınıflarına karışmasın diye .pb kapsamında. */

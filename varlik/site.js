@@ -133,10 +133,14 @@
       var b = e.target.closest("button"); if (!b) return;
       if (b.hasAttribute("data-kat")) { katSec(b.getAttribute("data-kat")); try { history.replaceState(null, "", kat === "hepsi" ? location.pathname : "#" + kat); } catch (x) {} }
       else if (b.hasAttribute("data-hiz")) { var h = b.getAttribute("data-hiz"); hiz[h] = !hiz[h]; b.setAttribute("aria-pressed", hiz[h] ? "true" : "false"); }
+      try { sessionStorage.setItem(SUZ_K, JSON.stringify({ kat: kat, hiz: hiz })); } catch (x) {}
       suzUygula();
     });
+    // Seçilen süzgeçler sekme boyunca saklanır: bir yere girip geri dönünce (16 Ara) aynı liste gelir
+    var SUZ_K = "seyyah-suzgec:" + location.pathname;
     var hs = ""; try { hs = decodeURIComponent(location.hash.slice(1)); } catch (x) {}
     if (hs) katSec(ESKI_KAT[hs] || hs);
+    else { try { var sk = JSON.parse(sessionStorage.getItem(SUZ_K) || "null"); if (sk) { if (sk.kat) katSec(sk.kat); hiz = sk.hiz || {}; suz.querySelectorAll("[data-hiz]").forEach(function (x) { x.setAttribute("aria-pressed", hiz[x.getAttribute("data-hiz")] ? "true" : "false"); }); } } catch (x) {} }
     suzUygula();
   }
 
@@ -412,8 +416,8 @@
   }
 /* Ana sayfa ülke kartları: pasaport kartındaki uyruk + tür → her ülkenin vize rozeti; vizesizler öne geçer */
   var uk = document.querySelector("[data-ulkeler]"), pk = document.querySelector("[data-pasaport]");
-  if (uk && pk) {
-    var rozet = function (grup, uy, tr) {
+  /* Vize rozeti kuralları ortak (16 Ara): Nereye gitsem? ve Karşılaştır da kayıtlı pasaportla aynı sonucu gösterir */
+  var rozet = window.seyyahVizeRozet = function (grup, uy, tr) {
       if (uy === "GB" && grup === "it") return ["Turizmde vizesiz · 90/180 gün", "serbest"];
       if (grup === "mx") return uy === "TR" ? (tr === "yesil" || tr === "gri" ? ["Meksika vizesi gerekir", "vize"] : tr === "siyah" ? ["Vizesiz", "serbest"] : ["Ücretsiz e-izin (SAE)", "serbest"]) : uy === "EU" ? ["Vizesiz · 180 gün", "serbest"] : uy === "AZ" ? ["Meksika vizesi gerekir", "vize"] : uy ? ["Uyruğuna göre değişir", "bilinmez"] : ["Vize durumu için uyruğunu seç", "bilinmez"];
       if (grup === "gb") return uy === "TR" ? (tr === "siyah" ? ["Büyükelçilikten teyit et", "bilinmez"] : ["BK vizesi gerekir", "vize"]) : uy === "EU" ? ["ETA · 6 aya kadar", "serbest"] : uy === "AZ" ? ["BK vizesi gerekir", "vize"] : uy ? ["Uyruğuna göre değişir", "bilinmez"] : ["Vize durumu için uyruğunu seç", "bilinmez"];
@@ -426,6 +430,7 @@
       if (uy === "AZ") return grup === "tr" ? ["Vizesiz · 90 gün", "serbest"] : ["Schengen vizesi gerekir", "vize"];
       return uy ? ["Uyruğuna göre değişir", "bilinmez"] : ["Vize durumu için uyruğunu seç", "bilinmez"];
     };
+  if (uk && pk) {
     var kartlar = Array.prototype.slice.call(uk.querySelectorAll("[data-vize]"));
     var ukGuncelle = function () {
       var uy = pk.elements.uyruk.value, tr = pk.elements.tur.value;
@@ -434,7 +439,7 @@
         var sonuc = rota && uy && (k.getAttribute("data-vize-ulke") !== "italya" || (uy !== "GB" && yabanciVizeProfili(uy))) ? rotaSonuc(rota, uy, tr) : null;
         var r = sonuc ? [sonuc.kisa, sonuc.renk] : rozet(k.getAttribute("data-vize"), uy, tr), e = k.querySelector("[data-vize-rozet]");
         e.textContent = rozetMetni(r[0], r[1]); e.className = "etiket vz-" + r[1];
-        k.style.order = r[1] === "vize" || r[1] === "bilinmez" ? 10 + i : i;
+        k.style.order = r[1] === "vize" || r[1] === "bilinmez" ? 1000 + i : i; // vizeliler her zaman vizesizlerin ardından
       });
     };
     pk.addEventListener("change", ukGuncelle);
@@ -501,6 +506,23 @@
   });
 })();
 
+/* Rota planla sayfası: bu tarayıcıdaki kayıtlı rotalar (16 Ara). Örnek rota ve boş rota sayılmaz. */
+(function () {
+  var k = document.querySelector("[data-kayitli]"); if (!k) return;
+  var V = JSON.parse(k.querySelector("[data-kayitli-veri]").textContent), out = [];
+  try {
+    for (var i = 0; i < localStorage.length; i++) {
+      var ad = localStorage.key(i), m = ad && ad.match(/^seyyah-(.+)-v1$/); if (!m || !V[m[1]]) continue;
+      var s = JSON.parse(localStorage.getItem(ad) || "null"); if (!s || s.sample || !Array.isArray(s.plan) || !s.plan.length) continue;
+      out.push([V[m[1]][0], V[m[1]][1], s.plan.length]);
+    }
+  } catch (e) {}
+  if (!out.length) return;
+  out.sort(function (a, b) { return b[2] - a[2]; });
+  k.querySelector("[data-kayitli-liste]").innerHTML = out.map(function (r) { var a = document.createElement("a"); a.href = r[1] + "#rotam"; a.textContent = r[0] + " · " + r[2] + " yer"; return a.outerHTML; }).join("");
+  k.hidden = false;
+})();
+
 /* Ana sayfa araması (14 Ara): şehir/ülke adını yazınca öneri; Enter ilk sonuca gider. Türkçe harf ve aksan fark etmez. */
 (function () {
   var f = document.querySelector("[data-ara]");
@@ -508,14 +530,16 @@
   var g = f.querySelector("input"), l = f.querySelector(".ara-liste"), bos = f.querySelector(".ara-bos");
   var veri = JSON.parse(f.querySelector("[data-ara-veri]").textContent);
   var sade = function (x) { return x.toLocaleLowerCase("tr").replace(/ı/g, "i").normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9 ]/g, " ").trim(); };
-  veri.forEach(function (v) { v.s = sade(v.a); });
+  veri.forEach(function (v) { v.s = [sade(v.a)].concat((v.e || []).map(sade)); });
   var sonuc = [], sec = -1;
   function ciz() {
     var q = sade(g.value);
+    // Sıra: baştan eşleşen > kelime başı > içinde; sonra ülke, sonra popüler şehir (istan → İstanbul, İstanköy değil), sonra kısa ad
     sonuc = !q ? [] : veri.map(function (v) {
-      var p = v.s.indexOf(q);
-      return p < 0 ? null : [p === 0 ? 0 : v.s.indexOf(" " + q) >= 0 ? 1 : 2, v];
-    }).filter(Boolean).sort(function (a, b) { return a[0] - b[0] || (a[1].t === "Ülke" ? -1 : 0) - (b[1].t === "Ülke" ? -1 : 0) || a[1].a.length - b[1].a.length; }).slice(0, 8).map(function (x) { return x[1]; });
+      var en = 9;
+      v.s.forEach(function (s) { var p = s.indexOf(q); if (p >= 0) en = Math.min(en, p === 0 ? 0 : s.indexOf(" " + q) >= 0 ? 1 : 2); });
+      return en === 9 ? null : [en, v];
+    }).filter(Boolean).sort(function (a, b) { return a[0] - b[0] || (a[1].t === "Ülke" ? -1 : 0) - (b[1].t === "Ülke" ? -1 : 0) || (a[1].p != null ? a[1].p : 999) - (b[1].p != null ? b[1].p : 999) || a[1].a.length - b[1].a.length; }).slice(0, 8).map(function (x) { return x[1]; });
     sec = sonuc.length ? 0 : -1;
     l.innerHTML = sonuc.map(function (v, i) {
       var a = document.createElement("a"); a.href = v.u; a.textContent = v.a;
@@ -580,6 +604,20 @@
   basa.addEventListener("click", function () { window.scrollTo({ top: 0, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" }); });
 })();
 
+/* Kayıtlı pasaporta göre vize (16 Ara): Nereye gitsem? ve Karşılaştır ortak kullanır. VIZE: sayfanın bordo metinleri */
+(function () {
+  var VGRUP = { 'birlesik-krallik': 'gb', irlanda: 'ie', japonya: 'jp', tayland: 'th', meksika: 'mx', 'guney-kore': 'kr', italya: 'it', turkiye: 'tr' };
+  var PASAD = { bordo: 'Bordo pasaportla', yesil: 'Yeşil pasaportla', gri: 'Gri pasaportla', siyah: 'Siyah pasaportla', EU: 'AB pasaportuyla', AZ: 'Azerbaycan pasaportuyla', GB: 'Birleşik Krallık pasaportuyla' };
+  /* Kayıtlı pasaport (ana sayfadaki seçim, localStorage): bordo ya da seçimsizse sayfadaki ayrıntılı bordo bilgisi, değilse ortak rozet kuralı */
+  window.seyyahVizeDurum = function (c, VIZE) {
+    var t = (window.seyyahTercih && window.seyyahTercih.oku()) || {}, uy = t.pasaport, tr = t.tur || 'bordo';
+    if (!uy || (uy === 'TR' && tr === 'bordo') || !window.seyyahVizeRozet) return { v: c.v, m: VIZE[c.v] + (c.vk ? ' ' + c.vk : ''), bas: 'Vize (bordo pasaport)' };
+    var grup = VGRUP[c.uk] || 'schengen', r = window.seyyahVizeRozet(grup, uy, tr), ad = PASAD[uy === 'TR' ? tr : uy] || 'Seçtiğin pasaportla';
+    var v = r[1] === 'vize' ? (grup === 'schengen' || grup === 'it' ? 'sch' : 'ayri') : r[1] === 'bilinmez' ? 'ayri' : /izin|ETA|SAE/.test(r[0]) ? 'izin' : 'yok';
+    return { v: v, m: r[1] === 'ev' ? 'Kendi ülken, vize gerekmez.' : ad + ': ' + r[0] + '.', bas: 'Vize (' + ad.replace(/y?la$/, '').toLocaleLowerCase('tr') + ')' };
+  };
+})();
+
 /* Nereye gitsem? (15 Ara 2026): beş soru → beş şehir. Veri sayfadaki JSON'da (sayfalar.ts nereyeGitsem). */
 (function () {
   var f = document.querySelector('[data-nereye]'), vEl = document.querySelector('script[data-nereye-veri]');
@@ -594,6 +632,7 @@
   function yuzde(i, x) { var s = sira[i], n = 0; while (n < s.length && s[n] < x) n++; return n / Math.max(s.length - 1, 1); }
   var ayIn = f.querySelector('input[name="ay"][value="' + ((new Date().getMonth() + 1) % 12) + '"]'); if (ayIn) ayIn.checked = true;
   function deger(ad) { var i = f.querySelector('input[name="' + ad + '"]:checked'); return i ? i.value : ''; }
+  function vizeDurum(c) { return window.seyyahVizeDurum(c, VIZE); }
   var VIZE = { sch: 'Bordo pasaportla Schengen vizesi gerekir.', yok: 'Bordo pasaportlu Türk vatandaşlarına vize gerekmez.', izin: 'Bordo pasaportla vize gerekmez ama yola çıkmadan elektronik izin alınır.', ayri: 'Bordo pasaportla bu ülkenin kendi vizesi gerekir.' };
   var TUR = { tarih: ' tarihî yapı, müze ya da anıt', doga: ' doğa ve manzara noktası', gece: ' gece hayatı, alışveriş ve moda noktası', sanat: ' müze ya da sanat noktası' };
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
@@ -606,13 +645,15 @@
     var izin = q.vize === 'yok' ? { yok: 1, izin: 1 } : q.vize === 'sch' ? { sch: 1, yok: 1, izin: 1 } : null;
     var K = KALKIS[q.kalkis] || KALKIS.ist, g = +q.gun, cap = +q.but || 0, tol = +q.ucus || 99;
     return V.map(function (c, i) {
-      if (izin && !izin[c.v]) return null;
+      if (izin && !izin[vizeDurum(c).v]) return null;
       if (!c.ll) return null;
       var M = c.m[q.ay], hi = M[0], rain = M[1], cr = M[2];
       if (q.tur === 'deniz' && (hi < 24 || !c.k[2])) return null;
       var km = mesafe(K[1], K[2], c.ll[0], c.ll[1]), kara = km < 250;
       if (km < 60) return null;
-      var h = kara ? 0 : km / 780 + .5;
+      var h = kara ? 0 : km / 780 + .5, hRehber = false;
+      // İstanbul kalkışında şehir rehberindeki uçuş süresi (aktarma ve tren dahil) tahminin yerine geçer: iki sayfa aynı şeyi söylesin
+      if (!kara && K === KALKIS.ist && c.uc) { var um = c.uc.match(/(\d+)\s*sa(?:\s*(\d+)\s*dk)?/); if (um) { h = +um[1] + (um[2] ? +um[2] / 60 : 0); hRehber = true; } }
       if (h > tol + .25) return null;
       if ((g <= 2 && h > 4) || (g <= 4 && h > 8)) return null;
       var ucak = kara ? 0 : Math.round((60 + .09 * km) / 10) * 10;
@@ -629,7 +670,7 @@
       var sehirT = q.tur !== 'deniz' && q.tur !== 'doga';
       var p = (sehirT ? .45 * tur + .15 * hava : .3 * tur + .3 * hava) + .15 * but + .1 * gun + .15 * yol;
       p = kim < 0 ? p : (p + .1 * kim) / 1.1;
-      return { c: c, p: p, hi: hi, rain: rain, cr: cr, kg: kg, g: g, h: h, km: km, kara: kara, ucak: ucak, tE: tE, tO: tO, cap: cap, K: K[0] };
+      return { c: c, p: p, hi: hi, rain: rain, cr: cr, kg: kg, g: g, h: h, hR: hRehber, km: km, kara: kara, ucak: ucak, tE: tE, tO: tO, cap: cap, K: K[0] };
     }).filter(Boolean).sort(function (a, b) { return b.p - a.p; });
   }
   function neden(x, q) {
@@ -638,7 +679,7 @@
     else if (q.tur === 'yemek') r.push(c.mk ? 'Yeme içme dosyasında ' + c.mk + ' mekân var.' : c.k[4] + ' yeme içme noktası var.');
     else r.push(c.n + ' yerin ' + c.k[IX[q.tur]] + ' tanesi' + TUR[q.tur] + '.');
     r.push(AY[q.ay] + ' ayında gündüz ≈ ' + x.hi + '°, ayda ≈ ' + x.rain + ' yağışlı gün' + (x.cr <= 2 ? ', kalabalık az' : x.cr >= 4 ? ', kalabalık yoğun' : '') + '.');
-    r.push(x.kara ? x.K + '\'dan uçak gerekmez, karayoluyla ≈ ' + saat(x.km / 70) + ' saat.' : x.K + '\'dan aktarmasız ≈ ' + saat(x.h) + ' saat uçuş (tahmin; aktarmalı ya da küçük havalimanlıysa daha uzun).');
+    r.push(x.kara ? x.K + '\'dan uçak gerekmez, karayoluyla ≈ ' + saat(x.km / 70) + ' saat.' : (x.hR ? 'İstanbul\'dan ' + x.c.uc.replace(/^≈\s*/, '≈ ') + ' yolculuk.' : x.K + '\'dan aktarmasız ≈ ' + saat(x.h) + ' saat uçuş (tahmin; aktarmalı ya da küçük havalimanlıysa daha uzun).'));
     var ort = !x.cap || x.tO <= x.cap;
     r.push('Uçak dahil kişi başı ≈ ' + para(ort ? x.tO : x.tE) + ' € (' + x.g + ' gün, ' + (ort ? 'orta' : 'ekonomik: hostel, sokak yemeği') + ' tempo' + (x.ucak ? '; gidiş-dönüş uçak kaba tahminle ≈ ' + para(x.ucak) + ' €' : '') + ').');
     if (q.kim === 'aile' && c.k[6]) r.push(c.k[6] + ' yer çocuklarla gezmeye uygun.');
@@ -649,8 +690,7 @@
       else if (x.g > kg[2]) r.push('Şehre ' + ar(kg[0], kg[2]) + ' yeter; kalan günleri yakın yerlerle birleştir.');
       else r.push('Öne çıkanlar ' + ar(kg[0], kg[1]) + ', rahat tempoda ' + kg[2] + ' güne kadar.');
     }
-    r.push(VIZE[c.v]);
-    if (c.vk) r.push(c.vk);
+    r.push(vizeDurum(c).m);
     return r;
   }
   var ESIK = .55;
@@ -680,7 +720,7 @@
   var TUR = [['Tarih, müze, mimari', 0], ['Doğa ve manzara', 1], ['Plaj ve koy', 2], ['Gece, alışveriş', 3], ['Yeme içme', 4], ['Sanat', 5]];
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   function bul(u) { for (var i = 0; i < V.length; i++) if (V[i].u === u) return i; return -1; }
-  function iyiAylar(c) { var r = []; c.m.forEach(function (x, i) { if (x[0] >= 15 && x[0] <= 29 && x[1] <= 12 && x[2] <= 3) r.push(AY[i]); }); return r.length ? r.join(', ') : 'Belirgin bir dönem yok'; }
+  function iyiAylar(c) { var r = []; c.m.forEach(function (x, i) { if (x[0] >= 17 && x[0] <= 28 && x[1] <= 8 && x[2] <= 4) r.push(AY[i]); /* 16 Ara: rahat sıcaklık, az yağış, en yoğun kalabalık değil (eski eşik Roma'da Mart–Kasım veriyordu, rehberle çelişiyordu) */ }); return r.length ? r.join(', ') : 'Belirgin bir dönem yok'; }
   function plan(c) { return c.g && c.g.length ? c.g.join(', ') + ' gün' : '–'; }
   var q = new URLSearchParams(location.search), sa = f.elements.a, sb = f.elements.b, say = f.elements.ay;
   var ia = bul(q.get('a') || ''), ib = bul(q.get('b') || '');
@@ -697,7 +737,8 @@
     var h = '<table class="ks-tablo"><thead><tr><th></th>' + [A, B].map(function (c) {
       return '<th scope="col"><a href="' + c.u + '">' + (c.f ? '<span class="ks-foto" style="--img:url(\'' + c.f + '\')"></span>' : '') + '<b>' + esc(c.a) + '</b><small>' + esc(c.ul) + '</small></a></th>';
     }).join('') + '</tr></thead><tbody>';
-    h += sat('Vize (TR pasaportu)', (VIZE[A.v] || '') + (A.vk ? ' ' + A.vk : ''), (VIZE[B.v] || '') + (B.vk ? ' ' + B.vk : ''));
+    var vA = window.seyyahVizeDurum(A, VIZE), vB = window.seyyahVizeDurum(B, VIZE);
+    h += sat(vA.bas, vA.m, vB.m);
     h += tdK('Günlük bütçe, ekonomik', A.b[0], B.b[0], '≈ ' + A.b[0] + ' €', '≈ ' + B.b[0] + ' €', true);
     h += tdK('Günlük bütçe, orta', A.b[1], B.b[1], '≈ ' + A.b[1] + ' €', '≈ ' + B.b[1] + ' €', true);
     h += sat(AY[m] + ' · gündüz sıcaklık', '≈ ' + MA[0] + '°', '≈ ' + MB[0] + '°');
