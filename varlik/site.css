@@ -647,6 +647,8 @@ html:has(.smenu){scroll-padding-top:76px}
   /* sağ kenar soluk: menünün kaydırılabildiği görünsün */
   .smenu ol{padding-right:24px;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 26px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 26px),transparent)}}
 @media print{.smenu{display:none}}
+/* Telefonda Rotam alt çubukta; şehir menüsünde yer bölümlere kalsın (16 Ara) */
+@media (max-width:760px){.smenu .sm-rota{display:none}.smenu ol{padding-right:40px;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 48px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 48px),transparent)}}
 
 /* Road is Life sitesi bileşenleri: tatil kartpostalı. Belirteçler _belirtec.css'te. Derlemede ikisi birleşip site.css olur. */
 *{box-sizing:border-box}
@@ -1131,7 +1133,7 @@ a.kart:nth-child(even):hover{transform:translateY(-4px) rotate(.8deg)}
 /* Üst menü: Ülkeler paneli */
 .ust-ulke{position:relative}
 /* Açık ülke menüsü yapışkan şehir menüsünün üstünde kalır. */
-.ust-in:has(>.ust-nav>.ust-ulke[open]){position:relative;z-index:70}
+.ust-in:has(>.ust-nav>details[open]){position:relative;z-index:70}
 .ust-ulke .ust-panel{max-height:calc(100vh - 80px);max-height:calc(100dvh - 80px);overflow-y:auto;overscroll-behavior-y:contain}
 .ust-ulke>summary{list-style:none;cursor:pointer;font-weight:700;font-size:.92rem;padding:7px 12px;border-radius:999px;display:inline-flex;align-items:center;gap:6px}
 .ust-ulke>summary::-webkit-details-marker{display:none}
@@ -1446,7 +1448,6 @@ a.kart:nth-child(even):hover{transform:translateY(-4px) rotate(.8deg)}
 /* Editoryal bölümler ve bölge tablosu (15 Ara 2026; sayfalar.ts edNot, edBolumler, konakTablo) */
 .ed-not{max-width:72ch;display:grid;gap:12px;font-size:1.06rem;line-height:1.7}
 .ed-not p{margin:0}
-.ed-not p:first-child::first-letter{font-size:2.6em;font-weight:800;float:left;line-height:.9;margin:4px 8px 0 0;color:var(--sky-ink)}
 .ed-gun{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:14px}
 .ed-gun .kutu{color:inherit;text-decoration:none;gap:6px}
 .ed-gun .kutu h3{margin:0;font-size:1.08rem;font-weight:800}
@@ -1462,6 +1463,78 @@ a.kart:nth-child(even):hover{transform:translateY(-4px) rotate(.8deg)}
 .ed-tablo-not{margin:0 0 22px}
 .ed-tablo td:nth-child(2){white-space:nowrap}
 .ed-tablo td:first-child a{color:inherit}
+.ed-tablo .km{display:block;font-size:.78rem;color:var(--muted);font-weight:400;text-transform:none;letter-spacing:0}
+
+/* Şu an kapalı kutusu (15 Ara 2026; sayfalar.ts kapaliKutu) */
+.kapali-kutu{padding-top:8px;padding-bottom:8px}
+.kapali-ic{border:1px solid #F0C98A;background:#FFF7E8;border-radius:18px;padding:16px 20px;color:#17233B}
+.kapali-ic h2{margin:0 0 4px;font-size:1.1rem;font-weight:800}
+.kapali-ic h2::before{content:"⚠ ";color:#B86E00}
+.kapali-ic p{margin:0 0 8px}
+.kapali-ic ul{margin:0;padding-left:20px;display:grid;gap:4px}
+.kapali-ic a{color:inherit;font-weight:700}
+
+/* Nereye gitsem? (15 Ara 2026) */
+.ara-oner{margin-top:6px}
+.ng-form{display:grid;gap:18px;max-width:860px}
+.ng-s{border:1px solid #E8E5DE;border-radius:18px;background:#fff;padding:16px 18px;margin:0;min-width:0}
+.ng-s legend{float:left;width:100%;font-weight:700;font-size:1.08rem;color:#17233B;padding:0;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.ng-s legend>span{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;background:#FFC83D;font-size:.9rem}
+.ng-s legend small{font-weight:400;color:#596579;font-size:.85rem;flex-basis:100%;padding-left:36px}
+.ng-ops{clear:both;display:flex;flex-wrap:wrap;gap:8px;padding-top:10px}
+.ng-kart .ng-f.ng-bos{min-height:0;height:54px;background:#FAF8F3}
+.ng-ops label{position:relative;cursor:pointer}
+.ng-ops input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.ng-ops span{display:inline-flex;align-items:center;min-height:44px;padding:8px 15px;border:1.5px solid #E8E5DE;border-radius:99px;background:#FAF8F3;color:#17233B;font-size:.95rem}
+.ng-ops input:checked+span{background:#17233B;border-color:#17233B;color:#fff;font-weight:600}
+.ng-ops input:focus-visible+span{outline:3px solid #2164C5;outline-offset:2px}
+.ng-form>.btn{justify-self:start;min-height:48px;font-size:1.05rem}
+.ng-sonuc{margin-top:28px;display:grid;gap:16px;max-width:860px}
+.ng-sonuc>h2{margin:0}
+.ng-az{margin:-8px 0 0;color:#596579}
+.ng-kart{display:grid;grid-template-columns:220px minmax(0,1fr);background:#fff;border:1px solid #E8E5DE;border-radius:18px;overflow:hidden;color:#17233B;text-decoration:none}
+.ng-kart .ng-f{background:#ddd center/cover no-repeat;min-height:180px;position:relative}
+.ng-kart .ng-no{position:absolute;top:10px;left:10px;width:34px;height:34px;border-radius:50%;background:#FFC83D;display:grid;place-items:center;font-weight:800}
+.ng-kart .ng-ic{padding:16px 18px}
+.ng-kart h3{margin:0;font-size:1.45rem}
+.ng-kart h3 small{font-size:.8rem;font-weight:600;color:#596579;margin-left:6px}
+.ng-kart .ng-neden{margin:8px 0 4px;font-weight:700;font-size:.95rem}
+.ng-kart ul{margin:0;padding-left:18px;color:#3b475c;font-size:.95rem;line-height:1.5}
+.ng-kart .ng-ac{display:inline-block;margin-top:10px;font-weight:700;color:#2164C5}
+.ng-nasil{margin-top:28px;max-width:860px;color:#596579}
+.ng-nasil summary{cursor:pointer;font-weight:600;color:#17233B}
+@media(max-width:640px){.ng-kart{grid-template-columns:1fr}.ng-kart .ng-f{min-height:150px}.ng-s{padding:14px}}
+.ed-tablo .uzak{color:var(--muted);font-weight:700}
+
+/* Şehir karşılaştır (15 Ara 2026; sayfalar.ts karsilastir, site.js [data-karsi]) */
+.ks-form{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:14px;max-width:860px;margin-bottom:22px}
+.ks-form label{display:grid;gap:6px;font-weight:700}
+.ks-form select{font:inherit;padding:10px 12px;border:1px solid #D9D4C8;border-radius:12px;background:#fff;color:#17233B}
+.ks-sonuc{max-width:860px}
+.ks-tablo{width:100%;table-layout:fixed}
+.ks-tablo thead th{vertical-align:bottom}
+.ks-tablo thead a{display:grid;gap:4px;color:inherit;text-decoration:none}
+.ks-tablo thead small{color:var(--muted);font-weight:400}
+.ks-foto{display:block;aspect-ratio:16/9;border-radius:12px;background:#E8E5DE var(--img) center/cover}
+.ks-tablo tbody th{font-weight:600;text-align:left;width:34%}
+.ks-tablo td.iyi{font-weight:800;color:var(--sky-ink)}
+.ks-tablo td.iyi::after{content:" ✓"}
+.ks-not{max-width:860px;margin-top:16px}
+.ks-tablo{border-collapse:separate;border-spacing:0;background:#fff;border:1px solid #E8E5DE;border-radius:18px;overflow:hidden;color:#17233B;font-size:.95rem}
+.ks-tablo th,.ks-tablo td{padding:10px 12px;border-bottom:1px solid #F0EDE6;vertical-align:top;text-align:left}
+.ks-tablo tbody tr:last-child th,.ks-tablo tbody tr:last-child td{border-bottom:0}
+@media (max-width:640px){.ks-tablo{font-size:.86rem}.ks-tablo th,.ks-tablo td{padding:8px}.ks-tablo tbody th{width:30%}}
+
+/* Menü sadeleştirme (16 Ara): ülkeler kıtaya göre iki sütun; telefonda üst çubukta yalnız logo,
+   Ülkeler ve Rotam alt çubuktan açılır (aynı düğme iki yerde olmasın) */
+.ust-gruplu{grid-template-columns:repeat(2,minmax(150px,1fr));min-width:340px}
+.ust-grup{grid-column:1/-1;margin:10px 10px 2px;font-size:.7rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.ust-grup:first-child{margin-top:2px}
+.alt-link a{color:inherit;font-weight:600}
+@media (max-width:760px){
+  .ust-ulke>summary,.ust-nav a.cta{display:none}
+  .ust-ulke .ust-panel{position:fixed;top:64px;left:12px;right:12px;min-width:0;max-height:calc(100dvh - 160px)}
+}
 
 /* Nerede kalınır ve Ulaşım sayfaları (Şehir menüsü Aşama 2, 24 Kas 2026).
    Planlayıcının metinleri (metin-arac.ts: konakAlt, havalimani, kararlar, hatlar, ulAlt) burada da okunur.

@@ -579,3 +579,140 @@
   window.addEventListener("scroll", bak, { passive: true }); bak();
   basa.addEventListener("click", function () { window.scrollTo({ top: 0, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" }); });
 })();
+
+/* Nereye gitsem? (15 Ara 2026): beş soru → beş şehir. Veri sayfadaki JSON'da (sayfalar.ts nereyeGitsem). */
+(function () {
+  var f = document.querySelector('[data-nereye]'), vEl = document.querySelector('script[data-nereye-veri]');
+  if (!f || !vEl) return;
+  var V = JSON.parse(vEl.textContent), out = document.getElementById('ng-sonuc');
+  var AY = ['Ocak','Şubat','Mart','Nisan','Mayıs','Haziran','Temmuz','Ağustos','Eylül','Ekim','Kasım','Aralık'];
+  var IX = { tarih: 0, doga: 1, deniz: 2, gece: 3, yemek: 4, sanat: 5 };
+  var oran = V.map(function (c) { return c.k.map(function (x) { return x / Math.max(c.n, 1); }); });
+  var sira = [0,1,2,3,4,5].map(function (i) { return oran.map(function (o) { return o[i]; }).sort(function (a, b) { return a - b; }); });
+  var siraA = [0,1,2,3,4,5].map(function (i) { return V.map(function (c) { return c.k[i]; }).sort(function (a, b) { return a - b; }); });
+  function yuzdeA(i, x) { var s = siraA[i], n = 0; while (n < s.length && s[n] < x) n++; return n / Math.max(s.length - 1, 1); }
+  function yuzde(i, x) { var s = sira[i], n = 0; while (n < s.length && s[n] < x) n++; return n / Math.max(s.length - 1, 1); }
+  var ayIn = f.querySelector('input[name="ay"][value="' + ((new Date().getMonth() + 1) % 12) + '"]'); if (ayIn) ayIn.checked = true;
+  function deger(ad) { var i = f.querySelector('input[name="' + ad + '"]:checked'); return i ? i.value : ''; }
+  var VIZE = { sch: 'Bordo pasaportla Schengen vizesi gerekir.', yok: 'Bordo pasaportlu Türk vatandaşlarına vize gerekmez.', izin: 'Bordo pasaportla vize gerekmez ama yola çıkmadan elektronik izin alınır.', ayri: 'Bordo pasaportla bu ülkenin kendi vizesi gerekir.' };
+  var TUR = { tarih: ' tarihî yapı, müze ya da anıt', doga: ' doğa ve manzara noktası', gece: ' gece hayatı, alışveriş ve moda noktası', sanat: ' müze ya da sanat noktası' };
+  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  var KALKIS = { ist: ['İstanbul', 41.26, 28.74], esb: ['Ankara', 40.13, 32.99], adb: ['İzmir', 38.29, 27.16], ayt: ['Antalya', 36.9, 30.8] };
+  function mesafe(a, b, c, d) { var r = Math.PI / 180, x = Math.sin((c - a) * r / 2), y = Math.sin((d - b) * r / 2); return 12742 * Math.asin(Math.sqrt(x * x + Math.cos(a * r) * Math.cos(c * r) * y * y)); }
+  function saat(h) { return (Math.round(h * 2) / 2).toString().replace('.', ','); }
+  function para(x) { return String(Math.round(x / 10) * 10).replace(/\B(?=(\d{3})+(?!\d))/g, '.'); }
+  /* Sert eleme: deniz için sıcak ay ve plaj, uçuş toleransı, kısa gezide uzun yol, bütçeyi çok aşan yer. Kalanlar puanlanır. */
+  function hesapla(q) {
+    var izin = q.vize === 'yok' ? { yok: 1, izin: 1 } : q.vize === 'sch' ? { sch: 1, yok: 1, izin: 1 } : null;
+    var K = KALKIS[q.kalkis] || KALKIS.ist, g = +q.gun, cap = +q.but || 0, tol = +q.ucus || 99;
+    return V.map(function (c, i) {
+      if (izin && !izin[c.v]) return null;
+      if (!c.ll) return null;
+      var M = c.m[q.ay], hi = M[0], rain = M[1], cr = M[2];
+      if (q.tur === 'deniz' && (hi < 24 || !c.k[2])) return null;
+      var km = mesafe(K[1], K[2], c.ll[0], c.ll[1]), kara = km < 250;
+      if (km < 60) return null;
+      var h = kara ? 0 : km / 780 + .5;
+      if (h > tol + .25) return null;
+      if ((g <= 2 && h > 4) || (g <= 4 && h > 8)) return null;
+      var ucak = kara ? 0 : Math.round((60 + .09 * km) / 10) * 10;
+      var E = c.b[0], O = c.b[1], tE = E * g + ucak, tO = O * g + ucak;
+      if (cap && tE > cap * 1.15) return null;
+      var but = !cap ? 1 : tO <= cap ? 1 : tE <= cap ? .7 : .25;
+      var t = q.tur === 'deniz' ? (hi >= 28 ? 1 : hi >= 26 ? .85 : .6) : q.tur === 'doga' ? (hi < 8 ? .1 : hi < 14 ? .4 : hi < 18 ? .75 : hi <= 28 ? 1 : hi <= 32 ? .6 : .3) : (hi < 5 ? .3 : hi < 10 ? .6 : hi < 15 ? .8 : hi <= 28 ? 1 : hi <= 32 ? .6 : .3);
+      var hava = Math.max(0, t - .3 * Math.min(rain, 15) / 15 - .05 * Math.max(0, cr - 3));
+      var tur = q.tur === 'deniz' ? Math.min(c.k[2], 4) / 4 : .55 * yuzde(IX[q.tur], oran[i][IX[q.tur]]) + .45 * yuzdeA(IX[q.tur], c.k[IX[q.tur]]);
+      /* İdeal gün editörün "Kaç gün?" tablosundan (temel alt–üst, rahat üst); tablo yoksa nötr */
+      var kg = c.kg, gun = !kg ? .85 : g < kg[0] ? .6 : g > kg[2] + 2 ? .4 : g > kg[2] ? .7 : 1;
+      var yol = 1 - Math.min(.6, 2 * h / (g * 10));
+      var n = Math.max(c.n, 1), kim = q.kim === 'aile' ? Math.min(1, 3 * (c.k[6] || 0) / n) : q.kim === 'cift' ? Math.min(1, 8 * (c.k[7] || 0) / n) : q.kim === 'grup' ? yuzde(3, oran[i][3]) : -1;
+      var sehirT = q.tur !== 'deniz' && q.tur !== 'doga';
+      var p = (sehirT ? .45 * tur + .15 * hava : .3 * tur + .3 * hava) + .15 * but + .1 * gun + .15 * yol;
+      p = kim < 0 ? p : (p + .1 * kim) / 1.1;
+      return { c: c, p: p, hi: hi, rain: rain, cr: cr, kg: kg, g: g, h: h, km: km, kara: kara, ucak: ucak, tE: tE, tO: tO, cap: cap, K: K[0] };
+    }).filter(Boolean).sort(function (a, b) { return b.p - a.p; });
+  }
+  function neden(x, q) {
+    var c = x.c, r = [];
+    if (q.tur === 'deniz') r.push(c.k[2] + ' plaj ve koy dosyada.');
+    else if (q.tur === 'yemek') r.push(c.mk ? 'Yeme içme dosyasında ' + c.mk + ' mekân var.' : c.k[4] + ' yeme içme noktası var.');
+    else r.push(c.n + ' yerin ' + c.k[IX[q.tur]] + ' tanesi' + TUR[q.tur] + '.');
+    r.push(AY[q.ay] + ' ayında gündüz ≈ ' + x.hi + '°, ayda ≈ ' + x.rain + ' yağışlı gün' + (x.cr <= 2 ? ', kalabalık az' : x.cr >= 4 ? ', kalabalık yoğun' : '') + '.');
+    r.push(x.kara ? x.K + '\'dan uçak gerekmez, karayoluyla ≈ ' + saat(x.km / 70) + ' saat.' : x.K + '\'dan aktarmasız ≈ ' + saat(x.h) + ' saat uçuş (tahmin; aktarmalı ya da küçük havalimanlıysa daha uzun).');
+    var ort = !x.cap || x.tO <= x.cap;
+    r.push('Uçak dahil kişi başı ≈ ' + para(ort ? x.tO : x.tE) + ' € (' + x.g + ' gün, ' + (ort ? 'orta' : 'ekonomik: hostel, sokak yemeği') + ' tempo' + (x.ucak ? '; gidiş-dönüş uçak kaba tahminle ≈ ' + para(x.ucak) + ' €' : '') + ').');
+    if (q.kim === 'aile' && c.k[6]) r.push(c.k[6] + ' yer çocuklarla gezmeye uygun.');
+    if (q.kim === 'cift' && c.k[7]) r.push(c.k[7] + ' yer çiftler için önerilir.');
+    var kg = x.kg, ar = function (a, b) { return a === b ? a + ' gün' : a + '–' + b + ' gün'; };
+    if (kg) {
+      if (x.g < kg[0]) r.push('Öne çıkanlar için en az ' + ar(kg[0], kg[1]) + ' önerilir; ' + x.g + ' günde seçerek gezersin.');
+      else if (x.g > kg[2]) r.push('Şehre ' + ar(kg[0], kg[2]) + ' yeter; kalan günleri yakın yerlerle birleştir.');
+      else r.push('Öne çıkanlar ' + ar(kg[0], kg[1]) + ', rahat tempoda ' + kg[2] + ' güne kadar.');
+    }
+    r.push(VIZE[c.v]);
+    if (c.vk) r.push(c.vk);
+    return r;
+  }
+  var ESIK = .55;
+  f.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var q = { kalkis: deger('kalkis'), gun: deger('gun'), ay: +deger('ay'), but: deger('but'), vize: deger('vize'), ucus: deger('ucus'), kim: deger('kim'), tur: deger('tur') };
+    var hepsi = hesapla(q).filter(function (x) { return x.p >= ESIK; }), iyi = [], ulke = {};
+    for (var i = 0; i < hepsi.length && iyi.length < 5; i++) { var u = hepsi[i].c.ul; if ((ulke[u] || 0) >= 2) continue; ulke[u] = (ulke[u] || 0) + 1; iyi.push(hepsi[i]); }
+    var sec = iyi.length >= 5 ? iyi : iyi.slice(0, Math.min(3, iyi.length));
+    if (!sec.length) { out.innerHTML = '<p>Bu seçimlere iyi uyan bir yer bulamadık. Bütçeyi, uçuş süresini, ayı ya da tatil türünü değiştirmeyi dene' + (q.tur === 'deniz' ? '; ' + AY[q.ay] + ' ayında denize girilecek kadar sıcak, kısa uçuşlu yer az' : '') + '.</p>'; out.scrollIntoView({ behavior: 'smooth', block: 'start' }); return; }
+    out.innerHTML = '<h2>' + (sec.length >= 5 ? 'Sana en uygun 5 yer' : sec.length === 3 ? 'Sana gerçekten uyan 3 yer' : 'Bu seçimlere tam uyan ' + sec.length + ' yer var') + '</h2>' + (sec.length < 5 ? '<p class="ng-az">Daha fazla yer göstermek için zayıf seçenek eklemedik.</p>' : '') + sec.map(function (x, n) {
+      var c = x.c;
+      return '<a class="ng-kart" href="' + c.u + '"><div class="ng-f' + (c.f ? '' : ' ng-bos') + '"' + (c.f ? ' style="background-image:url(\'' + c.f + '\')"' : '') + '><span class="ng-no">' + (n + 1) + '</span></div><div class="ng-ic"><h3>' + esc(c.a) + '<small>' + esc(c.ul) + '</small></h3><p class="ng-neden">' + esc(c.a) + ' sana neden uygun?</p><ul>' + neden(x, q).map(function (s) { return '<li>' + esc(s) + '</li>'; }).join('') + '</ul><span class="ng-ac">Dosyayı aç →</span></div></a>';
+    }).join('');
+    out.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  });
+})();
+
+/* Şehir karşılaştır (15 Ara 2026): iki şehir yan yana. Veri sayfadaki JSON'da (sayfalar.ts karsilastir). Paylaşım: ?a=&b=&ay= */
+(function () {
+  var f = document.querySelector('[data-karsi]'), vEl = document.querySelector('script[data-karsi-veri]');
+  if (!f || !vEl) return;
+  var V = JSON.parse(vEl.textContent), out = document.getElementById('ks-sonuc');
+  var AY = ['Ocak','Şubat','Mart','Nisan','Mayıs','Haziran','Temmuz','Ağustos','Eylül','Ekim','Kasım','Aralık'];
+  var VIZE = { sch: 'Schengen vizesi', yok: 'Vize gerekmez', izin: 'Vize yok, elektronik izin gerekebilir', ayri: 'Ayrı vize gerekir' };
+  var KAL = ['', 'çok az', 'az', 'orta', 'yoğun', 'çok yoğun'];
+  var TUR = [['Tarih, müze, mimari', 0], ['Doğa ve manzara', 1], ['Plaj ve koy', 2], ['Gece, alışveriş', 3], ['Yeme içme', 4], ['Sanat', 5]];
+  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function bul(u) { for (var i = 0; i < V.length; i++) if (V[i].u === u) return i; return -1; }
+  function iyiAylar(c) { var r = []; c.m.forEach(function (x, i) { if (x[0] >= 15 && x[0] <= 29 && x[1] <= 12 && x[2] <= 3) r.push(AY[i]); }); return r.length ? r.join(', ') : 'Belirgin bir dönem yok'; }
+  function plan(c) { return c.g && c.g.length ? c.g.join(', ') + ' gün' : '–'; }
+  var q = new URLSearchParams(location.search), sa = f.elements.a, sb = f.elements.b, say = f.elements.ay;
+  var ia = bul(q.get('a') || ''), ib = bul(q.get('b') || '');
+  if (ia < 0) ia = Math.max(0, V.findIndex(function (c) { return c.a === 'Roma'; }));
+  if (ib < 0) ib = Math.max(0, V.findIndex(function (c) { return c.a === 'Paris'; }));
+  sa.value = String(ia); sb.value = String(ib);
+  var ay = q.has('ay') ? +q.get('ay') : new Date().getMonth(); say.value = String(ay >= 0 && ay < 12 ? ay : 0);
+  function ciz() {
+    var A = V[+sa.value], B = V[+sb.value], m = +say.value;
+    var sat = function (ad, fa, fb, sinif) { return '<tr' + (sinif ? ' class="' + sinif + '"' : '') + '><th scope="row">' + ad + '</th><td>' + fa + '</td><td>' + fb + '</td></tr>'; };
+    var kim = function (x, y, dusukIyi) { return x === y ? ['', ''] : (dusukIyi ? x < y : x > y) ? [' class="iyi"', ''] : ['', ' class="iyi"']; };
+    var tdK = function (ad, xa, xb, ma, mb, dusukIyi) { var k = kim(xa, xb, dusukIyi); return '<tr><th scope="row">' + ad + '</th><td' + k[0] + '>' + ma + '</td><td' + k[1] + '>' + mb + '</td></tr>'; };
+    var MA = A.m[m], MB = B.m[m];
+    var h = '<table class="ks-tablo"><thead><tr><th></th>' + [A, B].map(function (c) {
+      return '<th scope="col"><a href="' + c.u + '">' + (c.f ? '<span class="ks-foto" style="--img:url(\'' + c.f + '\')"></span>' : '') + '<b>' + esc(c.a) + '</b><small>' + esc(c.ul) + '</small></a></th>';
+    }).join('') + '</tr></thead><tbody>';
+    h += sat('Vize (TR pasaportu)', (VIZE[A.v] || '') + (A.vk ? ' ' + A.vk : ''), (VIZE[B.v] || '') + (B.vk ? ' ' + B.vk : ''));
+    h += tdK('Günlük bütçe, ekonomik', A.b[0], B.b[0], '≈ ' + A.b[0] + ' €', '≈ ' + B.b[0] + ' €', true);
+    h += tdK('Günlük bütçe, orta', A.b[1], B.b[1], '≈ ' + A.b[1] + ' €', '≈ ' + B.b[1] + ' €', true);
+    h += sat(AY[m] + ' · gündüz sıcaklık', '≈ ' + MA[0] + '°', '≈ ' + MB[0] + '°');
+    h += tdK(AY[m] + ' · yağışlı gün', MA[1], MB[1], '≈ ' + MA[1] + ' gün', '≈ ' + MB[1] + ' gün', true);
+    h += tdK(AY[m] + ' · kalabalık', MA[2], MB[2], KAL[MA[2]] || '', KAL[MB[2]] || '', true);
+    h += sat('Gitmek için iyi aylar', iyiAylar(A), iyiAylar(B), 'ks-uzun');
+    h += sat('Hazır rota planı', plan(A), plan(B));
+    h += tdK('Rehberdeki yer', A.n, B.n, A.n + ' yer', B.n + ' yer', false);
+    h += tdK('Yeme içme mekânı', A.mk, B.mk, A.mk ? A.mk + ' mekân' : '–', B.mk ? B.mk + ' mekân' : '–', false);
+    TUR.forEach(function (t) { var xa = A.k[t[1]], xb = B.k[t[1]]; h += tdK(t[0], xa, xb, xa ? xa + ' yer' : '–', xb ? xb + ' yer' : '–', false); });
+    h += '</tbody></table><div class="dugmeler">' + [A, B].map(function (c) { return '<a class="btn ikinci" href="' + c.u + '">' + esc(c.a) + ' rehberi →</a>'; }).join('') + '</div>';
+    out.innerHTML = h;
+    var p = new URLSearchParams({ a: A.u, b: B.u, ay: String(m) });
+    history.replaceState(null, '', location.pathname + '?' + p.toString());
+  }
+  f.addEventListener('change', ciz);
+  ciz();
+})();
